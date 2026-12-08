@@ -66,11 +66,12 @@ export function adventureMap({ main }) {
   music('main');
 }
 
-export async function islandPage({ main, go }, n) {
+export async function islandPage({ main, go, stale }, n) {
   const x = ISLANDS.find(i => i.n === +n);
   if (!x) return go('adventure');
   if (!open(x.ch[0])) { toast(t('lockedIsland')); return go('adventure'); }
   const ix = await loadIndex();
+  if (stale()) return;
   main.innerHTML = `<div class="back-row"><button class="sec-btn" data-go="adventure">${icon('back')}${t('toMap')}</button><div class="grow"><div class="kicker">${t('island', x.n)}</div><h1>${esc(L(x.name))}</h1></div>${gemsRow()}</div>
     <p class="muted" style="margin:6px 0 14px">${t('bonusHint')}</p>
     <section class="episodes">${x.ch.map(c => {
@@ -80,11 +81,12 @@ export async function islandPage({ main, go }, n) {
   music(x.music);
 }
 
-export async function episodePage({ main, go, setCleanup }, n) {
+export async function episodePage({ main, go, setCleanup, stale }, n) {
   const ch = +n, isl = islandOf(ch);
   if (!isl) return go('adventure');
   if (!open(ch)) { toast(t('lockedEp')); return go('island/' + isl.n); }
   const [ix, chapter] = await Promise.all([loadIndex(), loadChapter(ch), loadWords()]);
+  if (stale()) return;
   const meta = ix.chapters.find(c => c.id === ch), P = chapter.pages.length;
   const cut = i => Math.round((P * i) / PARTS);
   let step = 0, first = 0, total = 0, stop = null, gone = false;

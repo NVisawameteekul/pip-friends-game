@@ -37,7 +37,7 @@ Push this folder to a repository, then in the repository open Settings, Pages, a
 
 ## Sound
 
-- **Story narration** is recorded, one MP3 per chapter: `audio/story/en/chNN.mp3` and `audio/story/th/chNN.mp3`. `data/book/timing-en.json` and `timing-th.json` hold the start and end of every paragraph, which is how the reader highlights the paragraph being read, turns the page in time and jumps when a paragraph is tapped. A language without recordings (Chinese, for now) is read by the device's own voice.
+- **Story narration** is recorded, one MP3 per chapter and language: `audio/story/en/chNN.mp3`, `audio/story/th/chNN.mp3` and `audio/story/zh/chNN.mp3`. `data/book/timing-en.json`, `timing-th.json` and `timing-zh.json` hold the start and end of every paragraph, which is how the reader highlights the paragraph being read, turns the page in time and jumps when a paragraph is tapped. English and Thai are the cast recordings. Chinese is made with text-to-speech voices, a storyteller plus a voice for each character, by `tools/zh_cast.py` (the cast table is at the top of that file). A chapter without a recording is read by the device's own voice.
 - **Music and sound effects** are synthesised in the browser until real files are installed. To install a file, put it in `audio/music/` or `audio/sfx/` and name it in `audio/manifest.json`:
 
   ```json
@@ -66,7 +66,7 @@ assets/book/d, p      page art: Drawing and Painterly, 310 pages each
 assets/cards, ui      collectable cards, map and island pictures
 audio/                narration, music, effects
 tools/                scripts that build the data (not needed to run the game)
-docs/voice-samples/   Chinese narrator samples awaiting a choice
+docs/voice-samples/   Chinese narrator samples (voice A was chosen) and one sample per character
 ```
 
 ## Rebuilding the data
@@ -83,6 +83,16 @@ python3 tools/align_audio.py --lang en --audio <folder with Pip_ChapterNN_EN.mp3
 
 ```bash
 python3 tools/align_audio.py --lang th --audio <folder with Pip_ChapterNN_TH.mp3> --copy
+```
+
+Chinese narration (each character has a voice; see the notes at the top of the tool):
+
+```bash
+python3 tools/zh_cast.py plan <work folder>
+```
+
+```bash
+python3 tools/zh_cast.py build <work folder> --install
 ```
 
 `import_content.py` needs `pypinyin`; `align_audio.py` needs `ffmpeg`. The Chinese story text lives in `tools/zh/` (one file per chapter, with the name glossary in `tools/zh/GLOSSARY.md`) and can be edited by hand before re-running the import.

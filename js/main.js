@@ -12,6 +12,7 @@ import { bindParentGate } from './parent.js';
 
 const main = $('#main');
 let cleanup = null;            // teardown for the page being left
+let nav = 0;                   // counts navigations, so a page that finishes loading late can tell it was left
 export const go = hash => { if (location.hash === '#' + hash) route(); else location.hash = hash; };
 const QUESTIONS = 8;
 
@@ -79,10 +80,11 @@ function subjectPage(id) {
     <section class="levels">${[1, 2, 3].map(lv => `<button class="card level-card" data-go="quiz/${id}/${lv}"><span class="pill">${t('level', lv)}</span><b>${t('lv' + lv)}</b><small class="muted">${t('questions', QUESTIONS)}</small>${stars(best[lv] || 0)}</button>`).join('')}</section>`;
   music('main');
 }
-async function playPage(id, lv) {
+async function playPage(id, lv, stale) {
   const s = SUBJECTS.find(x => x.id === id); lv = Math.min(3, Math.max(1, +lv || 1));
   if (!s) return go('quiz');
   await loadWords();
+  if (stale()) return;
   document.body.classList.add('immersive'); music('quiz');
   const stop = runRound(main, {
     questions: makeRound([id], lv, QUESTIONS), title: `${t(id)} · ${t('lv' + lv)}`,
@@ -101,6 +103,7 @@ async function playPage(id, lv) {
 // ---------- router ----------
 const GATED = { adventure: 'adventure', island: 'adventure', episode: 'adventure', cards: 'adventure', story: 'story', read: 'story', kart: 'kart' };
 async function route() {
+  const me = ++nav, stale = () => me !== nav;
   if (cleanup) { try { cleanup(); } catch { /* ignore */ } cleanup = null; }
   stopVoice(); closeDialog();
   document.body.classList.remove('immersive');
@@ -109,10 +112,10 @@ async function route() {
   if (view === 'cards' ? !(state.parent.adventure || state.parent.kart) : GATED[view] && !state.parent[GATED[view]]) return go('quiz');
   const section = { '': 'quiz', island: 'adventure', episode: 'adventure', read: 'story' }[view] ?? view;
   shell(section);
-  const ctx = { main, go, setCleanup: fn => { cleanup = fn; } };
+  const ctx = { main, go, stale, setCleanup: fn => { if (!stale()) cleanup = fn; else { try { fn(); } catch { /* ignore */ } } } };
   if (view === '' || (view === 'quiz' && !a)) home();
   else if (view === 'quiz' && !b) subjectPage(a);
-  else if (view === 'quiz') await playPage(a, b);
+  else if (view === 'quiz') await playPage(a, b, stale);
   else if (view === 'adventure') adventureMap(ctx);
   else if (view === 'island') islandPage(ctx, a);
   else if (view === 'episode') await episodePage(ctx, a);
@@ -121,6 +124,7 @@ async function route() {
   else if (view === 'read') await readerPage(ctx, a);
   else if (view === 'kart') kartPage(ctx);
   else return go('quiz');
+  if (stale()) return;
   main.focus({ preventScroll: true }); window.scrollTo(0, 0);
 }
 

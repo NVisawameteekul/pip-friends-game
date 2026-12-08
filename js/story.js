@@ -182,8 +182,9 @@ export function mountPages(host, opts) {
 }
 
 // ---------- Storytelling mode ----------
-export async function shelfPage({ main }) {
+export async function shelfPage({ main, stale }) {
   const ix = await loadIndex(), r = state.reader, lang = getLang();
+  if (stale()) return;
   const mark = ix.chapters.find(c => c.id === r.ch) || ix.chapters[0];
   const card = c => `<button class="card chapter-card" data-go="read/${c.id}"><img loading="lazy" src="assets/book/${r.style}/${c.cover}.webp" alt=""><span><small>${t('chapter', c.id)}</small><b>${esc(chapterTitle(c))}</b></span></button>`;
   main.innerHTML = `<div class="back-row"><div><div class="kicker">${icon('book')}${t('family')}</div><h1>${t('bookTitle')}</h1></div></div>
@@ -191,10 +192,12 @@ export async function shelfPage({ main }) {
     ${ix.parts.map(p => `<div class="section-head"><h2>${esc(L(p.title))}</h2></div><div class="shelf">${ix.chapters.filter(c => c.id >= p.from && c.id <= p.to).map(card).join('')}</div>`).join('')}`;
   music('story');
 }
-export async function readerPage({ main, go, setCleanup }, n) {
+export async function readerPage({ main, go, setCleanup, stale }, n) {
   const ix = await loadIndex(), meta = ix.chapters.find(c => c.id === +n);
+  if (stale()) return;
   if (!meta) return go('story');
   const chapter = await loadChapter(meta.id), r = state.reader;
+  if (stale()) return;
   const start = r.ch === meta.id ? r.page : 0;
   r.ch = meta.id; r.page = start; save();
   document.body.classList.add('immersive'); music('story');
