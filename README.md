@@ -95,4 +95,6 @@ python3 tools/zh_cast.py plan <work folder>
 python3 tools/zh_cast.py build <work folder> --install
 ```
 
+The story text has been trimmed: "said Pip" style lines are left out wherever the speaker is already clear, in all three languages, and the recordings were cut to match (`tools/trim_tags.py`). Run it again after a fresh import, before recording or aligning narration.
+
 `import_content.py` needs `pypinyin`; `align_audio.py` needs `ffmpeg`. The Chinese story text lives in `tools/zh/` (one file per chapter, with the name glossary in `tools/zh/GLOSSARY.md`) and can be edited by hand before re-running the import.
