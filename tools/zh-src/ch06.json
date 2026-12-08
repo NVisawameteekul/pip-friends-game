@@ -1,0 +1,787 @@
+{
+ "chapter": 6,
+ "title": {
+  "en": "The Misty River and the Lighthouse",
+  "th": "แม่น้ำหมอกกับประภาคาร"
+ },
+ "pages": [
+  [
+   {
+    "s": "narrator",
+    "en": "The friends remembered Elder Turtle’s advice. They did not swim around the fifth island, where the Great Tide swirled. The Silver Ribbon ended at the beach, so they landed and stepped right onto the island.",
+    "th": "เพื่อนๆ จำคำแนะนำของปู่เต่าได้ พวกเขาไม่ว่ายอ้อมเกาะที่ห้า ตรงที่กระแสน้ำใหญ่หมุนวนอยู่ สายริบบิ้นเงินพามาสุดทางที่ชายหาด พวกเขาจึงขึ้นฝั่ง แล้วก้าวขึ้นไปบนเกาะเลย"
+   },
+   {
+    "s": "narrator",
+    "en": "Pop! Coral’s feet touched down beside Pip’s.",
+    "th": "ป๊อก! เท้าของคอรัลแตะพื้นข้างๆ เท้าของพิพ"
+   },
+   {
+    "s": "narrator",
+    "en": "Coral unrolled Elder Turtle’s map. In the very middle of the island was a drawing of a tall tower.",
+    "th": "คอรัลคลี่แผนที่ของปู่เต่าออกมา ตรงกลางเกาะพอดี มีรูปหอคอยสูงวาดไว้"
+   },
+   {
+    "s": "narrator",
+    "en": "They climbed a grassy hill and looked. There it was. A great lighthouse, red and white, standing right in the centre of the island, just like the map said. The grass swayed in the breeze, like little green waves. Far behind them, the sea sparkled in the sun.",
+    "th": "พวกเขาปีนขึ้นเนินหญ้าแล้วมองไป นั่นไง! ประภาคารหลังใหญ่ สีแดงสลับขาว ตั้งอยู่ตรงกลางเกาะพอดี เหมือนที่แผนที่บอกเลย หญ้าพลิ้วไหวไปตามสายลม เหมือนคลื่นสีเขียวเล็กๆ ไกลออกไปข้างหลัง ทะเลส่องประกายระยิบระยับอยู่กลางแดด"
+   },
+   {
+    "s": "coral",
+    "en": "“That’s the great lighthouse,”",
+    "th": "“นั่นคือประภาคารหลังใหญ่”"
+   },
+   {
+    "s": "narrator",
+    "en": "said Coral.",
+    "th": "คอรัลบอก"
+   },
+   {
+    "s": "coral",
+    "en": "“Everyone, listen. If we ever get lost, let’s meet at that great lighthouse.”",
+    "th": "“ทุกคนฟังนะ ถ้าเราหลงกันเมื่อไร มาเจอกันที่ประภาคารหลังใหญ่นั่นนะ”"
+   },
+   {
+    "s": "pip",
+    "en": "“Meet at the lighthouse,”",
+    "th": "“เจอกันที่ประภาคาร”"
+   },
+   {
+    "s": "narrator",
+    "en": "said Pip.",
+    "th": "พิพพูด"
+   }
+  ],
+  [
+   {
+    "s": "otto",
+    "en": "“Meet at the lighthouse,”",
+    "th": "“เจอกันที่ประภาคาร”"
+   },
+   {
+    "s": "narrator",
+    "en": "said Otto, hugging his coconut.",
+    "th": "ออตโต้พูด พลางกอดลูกมะพร้าวของเขาไว้"
+   },
+   {
+    "s": "narrator",
+    "en": "Everyone nodded.",
+    "th": "ทุกคนพยักหน้า"
+   },
+   {
+    "s": "narrator",
+    "en": "Can you say it too? If we get lost, we meet at the lighthouse!",
+    "th": "หนูพูดตามได้ไหมจ๊ะ ถ้าเราหลงกัน เราจะไปเจอกันที่ประภาคาร!"
+   },
+   {
+    "s": "narrator",
+    "en": "Then the ground went THUMP. Thump. THUMP.",
+    "th": "แล้วพื้นดินก็ดัง ตึง! ตึง ตึง!"
+   },
+   {
+    "s": "narrator",
+    "en": "Far away, some very big shapes were moving between the trees. They had long necks and long tails. Some were as tall as houses. Some had spikes on their backs.",
+    "th": "ไกลออกไป มีตัวอะไรใหญ่ๆ กำลังเดินอยู่ระหว่างต้นไม้ พวกมันมีคอยาวและหางยาว บางตัวสูงเท่าบ้าน บางตัวมีหนามอยู่บนหลัง"
+   },
+   {
+    "s": "narrator",
+    "en": "Otto’s fur stood straight up. He dropped his coconut.",
+    "th": "ขนของออตโต้ตั้งชันขึ้นมาเลย เขาทำลูกมะพร้าวหล่นลงพื้น"
+   },
+   {
+    "s": "otto",
+    "en": "“Monster!”",
+    "th": "“สัตว์ประหลาด!”"
+   },
+   {
+    "s": "narrator",
+    "en": "shouted Otto.",
+    "th": "ออตโต้ตะโกน"
+   }
+  ],
+  [
+   {
+    "s": "coral",
+    "en": "“Calm down, Otto,”",
+    "th": "“ใจเย็นๆ ออตโต้”"
+   },
+   {
+    "s": "narrator",
+    "en": "said Coral.",
+    "th": "คอรัลบอก"
+   },
+   {
+    "s": "coral",
+    "en": "“These creatures are called dinosaurs.”",
+    "th": "“สัตว์พวกนี้เรียกว่าไดโนเสาร์”"
+   },
+   {
+    "s": "otto",
+    "en": "“Dino what?”",
+    "th": "“ไดโน อะไรนะ”"
+   },
+   {
+    "s": "narrator",
+    "en": "asked Otto.",
+    "th": "ออตโต้ถาม"
+   },
+   {
+    "s": "coral",
+    "en": "“Dinosaurs,”",
+    "th": "“ไดโนเสาร์”"
+   },
+   {
+    "s": "narrator",
+    "en": "said Coral.",
+    "th": "คอรัลบอก"
+   },
+   {
+    "s": "coral",
+    "en": "“There are plant eating ones and meat eating ones. The plant eating ones munch leaves, like that long necked one over there. The meat eating ones are different. For example, there is the T...”",
+    "th": "“มีทั้งพวกที่กินพืช แล้วก็พวกที่กินเนื้อ พวกกินพืชจะเคี้ยวใบไม้ง่ำๆ เหมือนตัวคอยาวตรงโน้นไง ส่วนพวกกินเนื้อไม่เหมือนกันนะ ตัวอย่างเช่น มีตัวที...”"
+   },
+   {
+    "s": "narrator",
+    "en": "ROOOOAAAR!",
+    "th": "โฮกกกกก!"
+   },
+   {
+    "s": "narrator",
+    "en": "The roaring sound came from just behind them. Coral slowly turned around.",
+    "th": "เสียงคำรามดังมาจากข้างหลังพวกเขานี่เอง คอรัลค่อยๆ หันกลับไปมอง"
+   },
+   {
+    "s": "narrator",
+    "en": "There, behind a tree, was a big green head with lots of teeth and two tiny little arms.",
+    "th": "ตรงนั้น หลังต้นไม้ มีหัวสีเขียวโตๆ ฟันเต็มปาก กับแขนเล็กจิ๋วสองข้าง"
+   },
+   {
+    "s": "coral",
+    "en": "“T Rex!”",
+    "th": "“ทีเร็กซ์!”"
+   },
+   {
+    "s": "narrator",
+    "en": "shouted Coral.",
+    "th": "คอรัลตะโกน"
+   },
+   {
+    "s": "coral",
+    "en": "“RUN!”",
+    "th": "“วิ่ง!”"
+   },
+   {
+    "s": "narrator",
+    "en": "All of them ran! Pip and Coral’s little legs went zip zip zip. Otto grabbed his coconut and ran too.",
+    "th": "ทุกคนวิ่งหนี! ขาเล็กๆ ของพิพกับคอรัลวิ่ง ปรู๊ด ปรู๊ด ปรู๊ด ออตโต้คว้าลูกมะพร้าวแล้ววิ่งตามไปด้วย"
+   },
+   {
+    "s": "narrator",
+    "en": "The T Rex tried to follow. But its tiny arms could not move the branches out of the way, and it got tangled in a bush. It roared again, but it sounded more grumpy than scary.",
+    "th": "ทีเร็กซ์พยายามวิ่งตามมา แต่แขนเล็กจิ๋วของมันปัดกิ่งไม้ออกไม่ได้ มันเลยติดอยู่ในพุ่มไม้ มันคำรามอีกครั้ง แต่ฟังดูหงุดหงิดมากกว่าน่ากลัว"
+   }
+  ],
+  [
+   {
+    "s": "narrator",
+    "en": "They ran and ran until they reached a wide river.",
+    "th": "พวกเขาวิ่ง วิ่ง วิ่ง จนมาถึงแม่น้ำกว้างสายหนึ่ง"
+   },
+   {
+    "s": "pip",
+    "en": "“Phew,”",
+    "th": "“เฮ้อ”"
+   },
+   {
+    "s": "narrator",
+    "en": "puffed Pip.",
+    "th": "พิพหอบ"
+   },
+   {
+    "s": "pip",
+    "en": "“I don’t think it’s following us anymore.”",
+    "th": "“ผมว่ามันไม่ตามมาแล้วล่ะ”"
+   },
+   {
+    "s": "coral",
+    "en": "“But we must cross this river,”",
+    "th": "“แต่เราต้องข้ามแม่น้ำนี้ไปนะ”"
+   },
+   {
+    "s": "narrator",
+    "en": "said Coral,",
+    "th": "คอรัลบอก"
+   },
+   {
+    "s": "coral",
+    "en": "“and we don’t want to see that T Rex again.”",
+    "th": "“แล้วเราก็ไม่อยากเจอทีเร็กซ์ตัวนั้นอีกด้วย”"
+   },
+   {
+    "s": "pip",
+    "en": "“Let’s build a canoe!”",
+    "th": "“มาสร้างเรือแคนูกันเถอะ!”"
+   },
+   {
+    "s": "narrator",
+    "en": "said Pip.",
+    "th": "พิพบอก"
+   },
+   {
+    "s": "pip",
+    "en": "“We built a bridge. We can build a boat!”",
+    "th": "“เราเคยสร้างสะพานมาแล้ว เราสร้างเรือได้แน่!”"
+   },
+   {
+    "s": "narrator",
+    "en": "So they built a canoe from a hollow log, with two flat branches for paddles.",
+    "th": "แล้วพวกเขาก็สร้างเรือแคนูจากขอนไม้กลวง กับกิ่งไม้แบนๆ สองอันไว้เป็นไม้พาย"
+   }
+  ],
+  [
+   {
+    "s": "narrator",
+    "en": "They used their canoe to continue their journey along the river. Paddle, paddle, paddle. Pip and Coral paddled together, left, right, left, right.",
+    "th": "พวกเขาพายเรือแคนูไปตามแม่น้ำ เพื่อเดินทางต่อ พาย พาย พาย พิพกับคอรัลพายไปพร้อมกัน ซ้าย ขวา ซ้าย ขวา"
+   },
+   {
+    "s": "otto",
+    "en": "“This is fun!”",
+    "th": "“สนุกจัง!”"
+   },
+   {
+    "s": "narrator",
+    "en": "said Otto, trailing his paw in the water.",
+    "th": "ออตโต้พูด พลางเอาอุ้งมือลากเล่นไปในน้ำ"
+   },
+   {
+    "s": "narrator",
+    "en": "But suddenly, a powerful current grabbed the canoe. The water went swirly and fast. And a thick, grey mist rolled in from everywhere, like a giant cloud sitting on the river.",
+    "th": "แต่ทันใดนั้น กระแสน้ำแรงๆ ก็ดึงเรือแคนูไว้ น้ำหมุนวนและไหลเร็วมาก แล้วหมอกสีเทาหนาๆ ก็ลอยเข้ามาจากทุกทาง เหมือนก้อนเมฆยักษ์มานั่งทับอยู่บนแม่น้ำ"
+   },
+   {
+    "s": "narrator",
+    "en": "They could barely see anything! Even the front of the canoe vanished in the mist.",
+    "th": "พวกเขาแทบมองไม่เห็นอะไรเลย! แม้แต่หัวเรือแคนูก็หายไปในหมอก"
+   },
+   {
+    "s": "pip",
+    "en": "“Hold on!”",
+    "th": "“จับไว้แน่นๆ!”"
+   },
+   {
+    "s": "narrator",
+    "en": "shouted Pip.",
+    "th": "พิพตะโกน"
+   },
+   {
+    "s": "narrator",
+    "en": "The canoe rocked left. It rocked right. Coral was swept by the strong current and fell from the canoe.",
+    "th": "เรือแคนูโยกไปทางซ้าย โยกไปทางขวา กระแสน้ำแรงๆ พัดคอรัล จนเธอตกจากเรือแคนู"
+   },
+   {
+    "s": "narrator",
+    "en": "SPLASH!",
+    "th": "ตูม!"
+   },
+   {
+    "s": "narrator",
+    "en": "As soon as Coral was in the water, her little legs went away, and her sparkly pink tail went swish. She could swim. But the current was pulling her fast, away from the canoe.",
+    "th": "พอคอรัลลงไปในน้ำปุ๊บ ขาเล็กๆ ของเธอก็หายไป แล้วหางสีชมพูวิบวับของเธอก็สะบัด ฟิ้ว เธอว่ายน้ำได้ แต่กระแสน้ำดึงเธอไปเร็วมาก ห่างออกไปจากเรือแคนู"
+   }
+  ],
+  [
+   {
+    "s": "coral",
+    "en": "“Pip! Otto!”",
+    "th": "“พิพ! ออตโต้!”"
+   },
+   {
+    "s": "narrator",
+    "en": "Coral called.",
+    "th": "คอรัลร้องเรียก"
+   },
+   {
+    "s": "pip",
+    "en": "“Coral!”",
+    "th": "“คอรัล!”"
+   },
+   {
+    "s": "narrator",
+    "en": "shouted Pip.",
+    "th": "พิพตะโกน"
+   },
+   {
+    "s": "pip",
+    "en": "“Where are you?”",
+    "th": "“เธออยู่ไหน”"
+   },
+   {
+    "s": "narrator",
+    "en": "The mist was so thick. It was white and grey and everywhere.",
+    "th": "หมอกหนามาก ทั้งขาวทั้งเทา อยู่เต็มไปหมด"
+   },
+   {
+    "s": "coral",
+    "en": "“Where is everyone?”",
+    "th": "“ทุกคนอยู่ไหนกัน”"
+   },
+   {
+    "s": "narrator",
+    "en": "Coral shouted. Her voice sounded small.",
+    "th": "คอรัลตะโกน เสียงของเธอฟังดูเล็กนิดเดียว"
+   },
+   {
+    "s": "narrator",
+    "en": "Nobody answered. There was only the sound of the rushing water. Whoosh, whoosh, whoosh.",
+    "th": "ไม่มีใครตอบเลย มีแต่เสียงน้ำไหลแรง ซู่ ซู่ ซู่"
+   },
+   {
+    "s": "narrator",
+    "en": "The strong mist separated the friends. Pip and Otto were in the canoe, going one way. Coral was in the river, going another way.",
+    "th": "หมอกหนาทำให้เพื่อนๆ พลัดหลงกัน พิพกับออตโต้อยู่ในเรือแคนู ลอยไปทางหนึ่ง คอรัลอยู่ในแม่น้ำ ลอยไปอีกทางหนึ่ง"
+   },
+   {
+    "s": "narrator",
+    "en": "Coral was all alone.",
+    "th": "คอรัลอยู่ตัวคนเดียว"
+   }
+  ],
+  [
+   {
+    "s": "narrator",
+    "en": "Coral became worried. Her heart went thump, thump, thump. She wanted her friends. She wanted her mum and dad.",
+    "th": "คอรัลเริ่มกังวล หัวใจของเธอเต้น ตึกตัก ตึกตัก ตึกตัก เธออยากเจอเพื่อนๆ เธออยากเจอแม่กับพ่อ"
+   },
+   {
+    "s": "narrator",
+    "en": "But then she remembered her parents’ rule. Never give up when facing a challenge.",
+    "th": "แต่แล้วเธอก็นึกถึงกฎของพ่อแม่ขึ้นมาได้ เจอเรื่องยากเมื่อไร อย่ายอมแพ้"
+   },
+   {
+    "s": "coral",
+    "en": "“Stay calm and find the solution,”",
+    "th": "“ใจเย็นไว้ แล้วหาทางแก้”"
+   },
+   {
+    "s": "narrator",
+    "en": "Coral said to herself.",
+    "th": "คอรัลบอกกับตัวเอง"
+   },
+   {
+    "s": "narrator",
+    "en": "She took a big breath in. And a big breath out. In. And out. Her heart slowed down.",
+    "th": "เธอหายใจเข้าลึกๆ แล้วหายใจออกยาวๆ เข้า แล้วก็ออก หัวใจของเธอเต้นช้าลง"
+   },
+   {
+    "s": "narrator",
+    "en": "Can you take a big breath with Coral? In. And out.",
+    "th": "หนูหายใจลึกๆ ไปพร้อมกับคอรัลได้ไหมจ๊ะ เข้า แล้วก็ออก"
+   },
+   {
+    "s": "coral",
+    "en": "“Okay,”",
+    "th": "“เอาล่ะ”"
+   },
+   {
+    "s": "narrator",
+    "en": "said Coral.",
+    "th": "คอรัลพูด"
+   },
+   {
+    "s": "coral",
+    "en": "“I can’t see. But I can still swim. I’ll follow the river.”",
+    "th": "“ฉันมองไม่เห็น แต่ฉันยังว่ายน้ำได้ ฉันจะว่ายตามแม่น้ำไป”"
+   }
+  ],
+  [
+   {
+    "s": "narrator",
+    "en": "She continued swimming along the river. It led her into the mouth of a dark cave. At the edge, the water was shallow, so Coral stepped out. Pop! Pop! Her little legs came back.",
+    "th": "เธอว่ายตามแม่น้ำต่อไป แม่น้ำพาเธอไปถึงปากถ้ำมืดๆ แห่งหนึ่ง ตรงขอบถ้ำน้ำตื้น คอรัลเลยก้าวขึ้นมา ป๊อก! ป๊อก! ขาเล็กๆ ของเธอกลับมาแล้ว"
+   },
+   {
+    "s": "narrator",
+    "en": "Coral did not want to go in. It was very dark inside. But the river behind her was too fast and too misty. There seemed to be no other way.",
+    "th": "คอรัลไม่อยากเข้าไปเลย ข้างในมืดมาก แต่แม่น้ำข้างหลังก็ไหลเร็วเกินไป หมอกก็หนาเกินไป ดูเหมือนจะไม่มีทางอื่นแล้ว"
+   },
+   {
+    "s": "narrator",
+    "en": "On a rock by the entrance, she found an old lantern with a big round button. She pressed the button. Click! A warm orange light glowed.",
+    "th": "บนก้อนหินข้างทางเข้า เธอเจอตะเกียงเก่าๆ อันหนึ่ง มีปุ่มกลมใหญ่อยู่ เธอกดปุ่ม แกร๊ก! แสงสีส้มอุ่นๆ ก็สว่างขึ้นมา"
+   },
+   {
+    "s": "narrator",
+    "en": "She entered and kept walking.",
+    "th": "เธอเดินเข้าไป แล้วเดินต่อไปเรื่อยๆ"
+   },
+   {
+    "s": "narrator",
+    "en": "Drip, drip. Squeak, squeak. Flap, flap.",
+    "th": "ติ๋ง ติ๋ง จี๊ด จี๊ด พึ่บ พั่บ"
+   },
+   {
+    "s": "narrator",
+    "en": "Coral heard noises. She was scared. But she found her courage and kept going, one step at a time.",
+    "th": "คอรัลได้ยินเสียงต่างๆ เธอกลัว แต่เธอรวบรวมความกล้า แล้วเดินต่อไปทีละก้าว"
+   }
+  ],
+  [
+   {
+    "s": "narrator",
+    "en": "At last, Coral walked into a big chamber. And there, in the middle, was a bright yellow car with a bottom shaped like a boat and four big round wheels.",
+    "th": "ในที่สุด คอรัลก็เดินมาถึงห้องถ้ำกว้างใหญ่ ตรงกลางห้องมีรถสีเหลืองสดคันหนึ่ง ข้างใต้เป็นรูปเรือ มีล้อกลมโตสี่ล้อ"
+   },
+   {
+    "s": "narrator",
+    "en": "She had found an amphibious car, a special vehicle that could travel both on land and in water.",
+    "th": "เธอเจอรถสะเทินน้ำสะเทินบก เป็นรถพิเศษที่วิ่งได้ทั้งบนบกและในน้ำ"
+   },
+   {
+    "s": "narrator",
+    "en": "Coral climbed inside and read the instruction card carefully.",
+    "th": "คอรัลปีนขึ้นไปนั่งข้างใน แล้วอ่านแผ่นวิธีใช้อย่างตั้งใจ"
+   },
+   {
+    "s": "coral",
+    "en": "“Green button, start. Blue lever, water mode,”",
+    "th": "“ปุ่มสีเขียว ติดเครื่อง คันโยกสีฟ้า โหมดน้ำ”"
+   },
+   {
+    "s": "narrator",
+    "en": "Coral read out loud.",
+    "th": "คอรัลอ่านออกเสียง"
+   },
+   {
+    "s": "narrator",
+    "en": "Vroom! And then Coral drove! Out of the cave, over a hill, and splash, across the river. Chug, chug, chug.",
+    "th": "บรื้น! แล้วคอรัลก็ขับรถออกไป! ออกจากถ้ำ ข้ามเนินเขา แล้วก็ ตูม ข้ามแม่น้ำ ปุ๊ด ปุ๊ด ปุ๊ด"
+   }
+  ],
+  [
+   {
+    "s": "narrator",
+    "en": "Through the thinning mist, she saw a bright light going round and round. Coral arrived at the great lighthouse. Not long after that, Pip and Otto also arrived in the canoe.",
+    "th": "ผ่านหมอกที่เริ่มจางลง เธอเห็นแสงสว่างจ้าหมุนไปรอบๆ คอรัลมาถึงประภาคารหลังใหญ่ อีกไม่นาน พิพกับออตโต้ก็พายเรือแคนูมาถึงเหมือนกัน"
+   },
+   {
+    "s": "coral",
+    "en": "“Everyone is safe!”",
+    "th": "“ทุกคนปลอดภัย!”"
+   },
+   {
+    "s": "narrator",
+    "en": "Coral shouted.",
+    "th": "คอรัลตะโกน"
+   },
+   {
+    "s": "narrator",
+    "en": "They hugged and hugged. All of them were so happy to see that everyone was safe.",
+    "th": "พวกเขากอดกัน กอดแล้วกอดอีก ทุกคนดีใจมากที่เห็นว่าทุกคนปลอดภัย"
+   },
+   {
+    "s": "pip",
+    "en": "“We followed the lighthouse light,”",
+    "th": "“เราตามแสงไฟประภาคารมา”"
+   },
+   {
+    "s": "narrator",
+    "en": "said Pip.",
+    "th": "พิพบอก"
+   },
+   {
+    "s": "pip",
+    "en": "“We remembered!”",
+    "th": "“เราจำได้!”"
+   },
+   {
+    "s": "coral",
+    "en": "“I was scared,”",
+    "th": "“ฉันกลัวนะ”"
+   },
+   {
+    "s": "narrator",
+    "en": "said Coral,",
+    "th": "คอรัลบอก"
+   },
+   {
+    "s": "coral",
+    "en": "“but I stayed calm and found a way.”",
+    "th": "“แต่ฉันใจเย็นไว้ แล้วก็หาทางจนเจอ”"
+   },
+   {
+    "s": "otto",
+    "en": "“A car that swims?”",
+    "th": "“รถที่ว่ายน้ำได้เหรอ”"
+   },
+   {
+    "s": "narrator",
+    "en": "giggled Otto.",
+    "th": "ออตโต้หัวเราะคิกคัก"
+   },
+   {
+    "s": "otto",
+    "en": "“Can I ride in it?”",
+    "th": "“ผมขอนั่งด้วยได้ไหม”"
+   },
+   {
+    "s": "coral",
+    "en": "“Next time,”",
+    "th": "“คราวหน้านะ”"
+   },
+   {
+    "s": "narrator",
+    "en": "said Coral.",
+    "th": "คอรัลบอก"
+   },
+   {
+    "s": "narrator",
+    "en": "Then they looked at the map, and Coral took out the gold compass. The needle pointed north. They went towards the northern side of the island, which led them to the ocean, where the Silver Ribbon began again.",
+    "th": "แล้วพวกเขาก็ดูแผนที่ คอรัลหยิบเข็มทิศทองคำออกมา เข็มชี้ไปทางทิศเหนือ พวกเขาเดินไปทางด้านเหนือของเกาะ ทางนั้นพาพวกเขาไปถึงทะเล ตรงที่สายริบบิ้นเงินเริ่มต้นอีกครั้ง"
+   }
+  ],
+  [
+   {
+    "s": "narrator",
+    "en": "While following the calm silver water towards the sixth island, the friends encountered a massive iceberg. It was white and blue and so cold that Otto’s whiskers sparkled with frost.",
+    "th": "ระหว่างที่ล่องไปตามน้ำสีเงินที่สงบ ไปยังเกาะที่หก เพื่อนๆ ก็เจอภูเขาน้ำแข็งก้อนมหึมา มันมีสีขาวกับสีฟ้า และหนาวมาก จนหนวดของออตโต้มีน้ำแข็งเกาะระยิบระยับ"
+   },
+   {
+    "s": "narrator",
+    "en": "Nearby, a group of penguins was being chased by an orca!",
+    "th": "ใกล้ๆ นั้น มีฝูงเพนกวินกำลังถูกวาฬออร์ก้าไล่ตาม!"
+   },
+   {
+    "s": "all",
+    "en": "“Help! Help!”",
+    "th": "“ช่วยด้วย! ช่วยด้วย!”"
+   },
+   {
+    "s": "narrator",
+    "en": "the penguins cried.",
+    "th": "พวกเพนกวินร้อง"
+   },
+   {
+    "s": "narrator",
+    "en": "The orca was very big, very grumpy and very bossy. He swam in circles around the little penguins, huffing and puffing.",
+    "th": "วาฬออร์ก้าตัวใหญ่มาก ขี้หงุดหงิดมาก แล้วก็ชอบสั่งมาก มันว่ายวนรอบๆ เพนกวินตัวเล็กๆ พ่นลมฟึดฟัด"
+   },
+   {
+    "s": "pip",
+    "en": "“We have to help them,”",
+    "th": "“เราต้องช่วยพวกเขานะ”"
+   },
+   {
+    "s": "narrator",
+    "en": "said Pip.",
+    "th": "พิพพูด"
+   },
+   {
+    "s": "coral",
+    "en": "“But the orca is much bigger than us,”",
+    "th": "“แต่วาฬออร์ก้าตัวใหญ่กว่าเราเยอะเลย”"
+   },
+   {
+    "s": "narrator",
+    "en": "said Coral.",
+    "th": "คอรัลพูด"
+   },
+   {
+    "s": "coral",
+    "en": "“Wait, let’s think first. We need help from someone bigger and stronger.”",
+    "th": "“เดี๋ยวก่อน มาคิดกันก่อน เราต้องหาใครสักคนที่ตัวใหญ่กว่าและแข็งแรงกว่ามาช่วย”"
+   },
+   {
+    "s": "narrator",
+    "en": "Far off, Pip saw a long spiral tusk sticking out of the water.",
+    "th": "ไกลออกไป พิพเห็นงายาวเป็นเกลียวโผล่ขึ้นมาจากน้ำ"
+   }
+  ],
+  [
+   {
+    "s": "narrator",
+    "en": "It was a mighty Narwhal!",
+    "th": "นั่นคือนาร์วาลผู้ยิ่งใหญ่!"
+   },
+   {
+    "s": "pip",
+    "en": "“Please help us rescue the penguins!”",
+    "th": "“ช่วยพวกเราช่วยเพนกวินหน่อยครับ!”"
+   },
+   {
+    "s": "narrator",
+    "en": "called Pip.",
+    "th": "พิพร้องเรียก"
+   },
+   {
+    "s": "narrator",
+    "en": "The Narwhal agreed. He swam over, big and strong and calm.",
+    "th": "นาร์วาลตกลง เขาว่ายเข้ามา ตัวใหญ่ แข็งแรง และใจเย็น"
+   },
+   {
+    "s": "narrator",
+    "en": "Together, they made a plan. The friends gathered the penguins close behind the iceberg. Coral splashed with her tail and Pip kicked up a froth. Otto called out to keep everyone together. The Narwhal swam right up to the orca and stood guard, tall and proud with his long tusk.",
+    "th": "พวกเขาช่วยกันวางแผน เพื่อนๆ พาพวกเพนกวินมารวมกันอยู่หลังภูเขาน้ำแข็ง คอรัลใช้หางตีน้ำกระจาย พิพเตะน้ำจนเป็นฟองฟู่ ออตโต้ร้องเรียกให้ทุกคนอยู่ด้วยกัน นาร์วาลว่ายตรงไปหาวาฬออร์ก้า แล้วเฝ้าอยู่ตรงนั้น ยืดตัวสูงอย่างภูมิใจ กับงายาวๆ ของเขา"
+   },
+   {
+    "s": "narrator",
+    "en": "The orca looked at the Narwhal. He looked at all the splashing friends. He decided chasing was no fun anymore.",
+    "th": "วาฬออร์ก้ามองนาร์วาล มองเพื่อนๆ ที่ตีน้ำกระจายกันอยู่ แล้วมันก็คิดว่า ไล่ตามไม่สนุกแล้ว"
+   },
+   {
+    "s": "orca",
+    "en": "“Hmph!”",
+    "th": "“ฮึ่ม!”"
+   },
+   {
+    "s": "narrator",
+    "en": "said the orca, and swam away.",
+    "th": "วาฬออร์ก้าพูด แล้วก็ว่ายหนีไป"
+   },
+   {
+    "s": "narrator",
+    "en": "They had saved the penguins!",
+    "th": "พวกเขาช่วยพวกเพนกวินไว้ได้แล้ว!"
+   }
+  ],
+  [
+   {
+    "s": "narrator",
+    "en": "A penguin elder waddled forward. He had a grey face and a very polite bow.",
+    "th": "ผู้เฒ่าเพนกวินตัวหนึ่งเดินเตาะแตะออกมา เขามีหน้าสีเทา และโค้งคำนับอย่างสุภาพมาก"
+   },
+   {
+    "s": "penguin_elder",
+    "en": "“As a token of our gratitude, please accept this delicious salmon!”",
+    "th": "“เพื่อเป็นการขอบคุณ ขอให้เด็กๆ รับปลาแซลมอนแสนอร่อยนี้ไว้ด้วยนะ!”"
+   },
+   {
+    "s": "narrator",
+    "en": "said the penguin elder.",
+    "th": "ผู้เฒ่าเพนกวินพูด"
+   },
+   {
+    "s": "narrator",
+    "en": "The friends shared the food with the penguins and the Narwhal. Everyone had a piece. Otto said it was the best fish in the whole ocean.",
+    "th": "เพื่อนๆ แบ่งอาหารกินกับพวกเพนกวินและนาร์วาล ทุกคนได้กันคนละชิ้น ออตโต้บอกว่านี่เป็นปลาที่อร่อยที่สุดในทะเลเลย"
+   },
+   {
+    "s": "narrator",
+    "en": "Among the rescued penguins was a baby penguin. He was small and fluffy, and around his neck was a cosy purple scarf.",
+    "th": "ในฝูงเพนกวินที่ถูกช่วยไว้ มีลูกเพนกวินอยู่ตัวหนึ่ง ตัวเล็ก ขนฟู ที่คอพันผ้าพันคอสีม่วงอุ่นๆ ไว้"
+   },
+   {
+    "s": "nori",
+    "en": "“Thank you for helping us,”",
+    "th": "“ขอบคุณที่ช่วยพวกเรานะครับ”"
+   },
+   {
+    "s": "narrator",
+    "en": "said the baby penguin softly.",
+    "th": "ลูกเพนกวินพูดเบาๆ"
+   },
+   {
+    "s": "nori",
+    "en": "“My name is Nori.”",
+    "th": "“ผมชื่อโนริครับ”"
+   },
+   {
+    "s": "otto",
+    "en": "“I like your scarf,”",
+    "th": "“ผมชอบผ้าพันคอของนายนะ”"
+   },
+   {
+    "s": "narrator",
+    "en": "said Otto.",
+    "th": "ออตโต้บอก"
+   },
+   {
+    "s": "nori",
+    "en": "“My grandma knitted it for me,”",
+    "th": "“คุณยายถักให้ผมครับ”"
+   },
+   {
+    "s": "narrator",
+    "en": "said Nori, touching it gently.",
+    "th": "โนริพูด พลางแตะผ้าพันคอเบาๆ"
+   },
+   {
+    "s": "nori",
+    "en": "“It keeps me warm, and it reminds me of her.”",
+    "th": "“มันทำให้ผมอุ่น แล้วก็ทำให้ผมคิดถึงคุณยายด้วย”"
+   }
+  ],
+  [
+   {
+    "s": "narrator",
+    "en": "Pip smiled.",
+    "th": "พิพยิ้ม"
+   },
+   {
+    "s": "pip",
+    "en": "“You’re welcome! Would you like to join our adventure?”",
+    "th": "“ไม่เป็นไรเลย! มาผจญภัยไปกับพวกเราไหม”"
+   },
+   {
+    "s": "narrator",
+    "en": "said Pip.",
+    "th": "พิพชวน"
+   },
+   {
+    "s": "narrator",
+    "en": "Nori’s little flippers flapped.",
+    "th": "ครีบเล็กๆ ของโนริกระพือ พั่บ พั่บ"
+   },
+   {
+    "s": "nori",
+    "en": "“Yes! I’d love to!”",
+    "th": "“ไปครับ! ผมอยากไปมากเลย!”"
+   },
+   {
+    "s": "narrator",
+    "en": "said Nori.",
+    "th": "โนริบอก"
+   },
+   {
+    "s": "narrator",
+    "en": "Then he stopped and looked at the penguin elder.",
+    "th": "แล้วเขาก็หยุด หันไปมองผู้เฒ่าเพนกวิน"
+   },
+   {
+    "s": "nori",
+    "en": "“May I go, please?”",
+    "th": "“ผมขอไปได้ไหมครับ”"
+   },
+   {
+    "s": "narrator",
+    "en": "asked Nori.",
+    "th": "โนริถาม"
+   },
+   {
+    "s": "narrator",
+    "en": "The penguin elder smiled.",
+    "th": "ผู้เฒ่าเพนกวินยิ้ม"
+   },
+   {
+    "s": "penguin_elder",
+    "en": "“You may, little one. Your grandma would be proud. Stay with your friends and keep your scarf on,”",
+    "th": "“ไปได้สิ เจ้าตัวน้อย คุณยายของเจ้าต้องภูมิใจแน่ๆ อยู่กับเพื่อนๆ ไว้นะ แล้วก็พันผ้าพันคอไว้ด้วยล่ะ”"
+   },
+   {
+    "s": "narrator",
+    "en": "said the penguin elder.",
+    "th": "ผู้เฒ่าเพนกวินพูด"
+   },
+   {
+    "s": "narrator",
+    "en": "Nori joined the team. Now there were four friends.",
+    "th": "โนริเข้าร่วมทีม ตอนนี้มีเพื่อนสี่คนแล้ว"
+   },
+   {
+    "s": "narrator",
+    "en": "Lesson: Stay calm when you are lost, help those in danger, ask for help when you need it, and be thankful for kindness.",
+    "th": "บทเรียน ใจเย็นไว้เมื่อหลงทาง ช่วยคนที่ตกอยู่ในอันตราย ขอความช่วยเหลือเมื่อต้องการ และขอบคุณเมื่อมีคนใจดีกับเรา"
+   }
+  ]
+ ]
+}

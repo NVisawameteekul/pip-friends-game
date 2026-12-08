@@ -1,0 +1,752 @@
+{
+ "chapter": 18,
+ "title": {
+  "en": "The Target Toss",
+  "th": "โยนให้เข้าเป้า"
+ },
+ "pages": [
+  [
+   {
+    "s": "narrator",
+    "en": "For the third event, the demons carried out three round woven baskets. They put one basket close by. They put one basket in the middle. And they put one basket far, far away, near the edge of the field.",
+    "th": "การแข่งขันรายการที่สาม พวกปีศาจยกตะกร้าสานทรงกลมออกมาสามใบ วางใบหนึ่งไว้ใกล้ๆ วางใบหนึ่งไว้ตรงกลาง แล้ววางอีกใบไว้ไกลแสนไกล ใกล้ขอบสนามโน่นเลย"
+   },
+   {
+    "s": "parrot",
+    "en": "“The third event is the Target Toss! Squawk!”",
+    "th": "“รายการที่สามคือโยนถุงลงเป้า! แคว้ก!”"
+   },
+   {
+    "s": "narrator",
+    "en": "said Coach Parrot.",
+    "th": "โค้ชนกแก้วบอก"
+   },
+   {
+    "s": "narrator",
+    "en": "She flew along the line of players and dropped beanbags into their hands. Plop, plop, plop. They were small and soft and squishy, in blue for the Adventurers and gold for the Island Guardians.",
+    "th": "เธอบินไปตามแถวผู้เล่น แล้วหย่อนถุงถั่วลงในมือทุกคน ปุ๊ ปุ๊ ปุ๊ ถุงถั่วเล็กๆ นุ่มนิ่มบีบได้ สีฟ้าสำหรับนักผจญภัย และสีทองสำหรับผู้พิทักษ์เกาะ"
+   },
+   {
+    "s": "parrot",
+    "en": "“Every player gets three soft beanbags. Throw them into the baskets to score points for your team. The farther the basket, the more points you get,”",
+    "th": "“ผู้เล่นทุกคนได้ถุงถั่วนุ่มๆ คนละสามถุง โยนลงตะกร้าเพื่อเก็บคะแนนให้ทีม ตะกร้ายิ่งไกล ก็ยิ่งได้คะแนนเยอะ”"
+   },
+   {
+    "s": "narrator",
+    "en": "said Coach Parrot.",
+    "th": "โค้ชนกแก้วบอก"
+   }
+  ],
+  [
+   {
+    "s": "narrator",
+    "en": "Otto squeezed his beanbag. Squish.",
+    "th": "ออตโต้บีบถุงถั่วของเขา ยุบ"
+   },
+   {
+    "s": "otto",
+    "en": "“It feels like a little cushion,”",
+    "th": "“เหมือนหมอนอิงใบจิ๋วเลย”"
+   },
+   {
+    "s": "narrator",
+    "en": "giggled Otto.",
+    "th": "ออตโต้หัวเราะคิกคัก"
+   },
+   {
+    "s": "coral",
+    "en": "“It’s soft so that nobody gets hurt,”",
+    "th": "“มันนุ่มจะได้ไม่มีใครเจ็บไง”"
+   },
+   {
+    "s": "narrator",
+    "en": "said Coral.",
+    "th": "คอรัลบอก"
+   },
+   {
+    "s": "pip",
+    "en": "“It’s not a snack, Otto,”",
+    "th": "“ไม่ใช่ขนมนะออตโต้”"
+   },
+   {
+    "s": "narrator",
+    "en": "said Pip, before Otto could ask.",
+    "th": "พิพรีบบอกก่อนที่ออตโต้จะทันถาม"
+   },
+   {
+    "s": "otto",
+    "en": "“I know. I wasn’t going to ask,”",
+    "th": "“รู้แล้วน่า ผมไม่ได้จะถามสักหน่อย”"
+   },
+   {
+    "s": "narrator",
+    "en": "said Otto, hiding a grin.",
+    "th": "ออตโต้บอก แอบซ่อนยิ้ม"
+   },
+   {
+    "s": "narrator",
+    "en": "Pip held up his three beanbags. He looked at the far basket. It looked very, very far away.",
+    "th": "พิพชูถุงถั่วสามถุงของเขาขึ้นมา เขามองไปที่ตะกร้าใบไกล มันดูไกลมากๆ เลย"
+   },
+   {
+    "s": "pip",
+    "en": "“Hmm. This is harder than it looks,”",
+    "th": "“อืม ยากกว่าที่คิดแฮะ”"
+   },
+   {
+    "s": "narrator",
+    "en": "said Pip.",
+    "th": "พิพบอก"
+   },
+   {
+    "s": "narrator",
+    "en": "Nori looked at the baskets with his head tilted to one side.",
+    "th": "โนริเอียงหัวไปข้างหนึ่ง มองดูตะกร้า"
+   },
+   {
+    "s": "nori",
+    "en": "“Maybe someone on our team can show us how,”",
+    "th": "“บางทีอาจมีใครในทีมเราสอนได้นะ”"
+   },
+   {
+    "s": "narrator",
+    "en": "said Nori softly.",
+    "th": "โนริพูดเบาๆ"
+   },
+   {
+    "s": "narrator",
+    "en": "Everybody turned to look at Kaia.",
+    "th": "ทุกคนหันไปมองไคอา"
+   }
+  ],
+  [
+   {
+    "s": "narrator",
+    "en": "Kaia Frostbow smiled. She was the best at aiming in the whole Royal Guard. She could hit a tiny target with her silver bow from very far away.",
+    "th": "ไคอา ฟรอสต์โบว์ยิ้ม เธอเล็งเก่งที่สุดในบรรดาองครักษ์ทั้งหมด เธอยิงธนูเงินโดนเป้าเล็กจิ๋วได้จากไกลแสนไกล"
+   },
+   {
+    "s": "kaia",
+    "en": "“I can help. Throwing well isn’t about being strong. It’s about being calm,”",
+    "th": "“พี่ช่วยได้นะ การโยนให้เก่งไม่ได้อยู่ที่ความแรง แต่อยู่ที่ใจเย็น”"
+   },
+   {
+    "s": "narrator",
+    "en": "said Kaia.",
+    "th": "ไคอาบอก"
+   },
+   {
+    "s": "narrator",
+    "en": "She stood in front of the team.",
+    "th": "เธอมายืนอยู่หน้าทีม"
+   },
+   {
+    "s": "kaia",
+    "en": "“First, stand still. Feet apart, nice and steady,”",
+    "th": "“ข้อแรก ยืนนิ่งๆ แยกเท้าออกนิดหนึ่ง ให้มั่นคง”"
+   },
+   {
+    "s": "narrator",
+    "en": "said Kaia.",
+    "th": "ไคอาบอก"
+   },
+   {
+    "s": "narrator",
+    "en": "The team stood still. Moku stood still. Nori stood still. Otto stood almost still, wiggling just a tiny bit.",
+    "th": "ทั้งทีมยืนนิ่ง โมกุยืนนิ่ง โนริยืนนิ่ง ออตโต้ยืนเกือบนิ่ง ดุ๊กดิ๊กนิดเดียวเอง"
+   },
+   {
+    "s": "kaia",
+    "en": "“Second, look at the target. Only the target,”",
+    "th": "“ข้อสอง มองเป้า มองแค่เป้าอย่างเดียว”"
+   },
+   {
+    "s": "narrator",
+    "en": "said Kaia.",
+    "th": "ไคอาบอก"
+   },
+   {
+    "s": "narrator",
+    "en": "Everyone stared at the middle basket. Otto stared so hard that his eyes went crossed. Coral giggled.",
+    "th": "ทุกคนจ้องตะกร้าใบกลาง ออตโต้จ้องแรงจนตาเหล่ คอรัลหัวเราะคิกคัก"
+   }
+  ],
+  [
+   {
+    "s": "kaia",
+    "en": "“Third, breathe. In, and out,”",
+    "th": "“ข้อสาม หายใจ เข้า แล้วก็ออก”"
+   },
+   {
+    "s": "narrator",
+    "en": "said Kaia.",
+    "th": "ไคอาบอก"
+   },
+   {
+    "s": "narrator",
+    "en": "Everyone breathed in. Everyone breathed out. Moku’s breath was so big it blew Nori’s scarf sideways.",
+    "th": "ทุกคนหายใจเข้า ทุกคนหายใจออก ลมหายใจของโมกุแรงมาก จนผ้าพันคอของโนริปลิวไปข้างหนึ่ง"
+   },
+   {
+    "s": "moku",
+    "en": "“Sorry,”",
+    "th": "“ขอโทษ”"
+   },
+   {
+    "s": "narrator",
+    "en": "said Moku.",
+    "th": "โมกุบอก"
+   },
+   {
+    "s": "kaia",
+    "en": "“Fourth, throw gently. Like you’re giving the beanbag to a friend,”",
+    "th": "“ข้อสี่ โยนเบาๆ เหมือนกำลังส่งถุงถั่วให้เพื่อน”"
+   },
+   {
+    "s": "narrator",
+    "en": "said Kaia.",
+    "th": "ไคอาบอก"
+   },
+   {
+    "s": "narrator",
+    "en": "She swung her arm softly. The beanbag flew in a gentle curve through the air and landed right in the middle basket. PLOP!",
+    "th": "เธอเหวี่ยงแขนเบาๆ ถุงถั่วลอยโค้งไปในอากาศอย่างนุ่มนวล แล้วตกลงไปในตะกร้าใบกลางพอดี ปุ๊!"
+   },
+   {
+    "s": "narrator",
+    "en": "A little gasp went through the team. Moku’s eyes went as round as plates.",
+    "th": "ทั้งทีมอ้าปากค้างเบาๆ ตาของโมกุโตกลมเหมือนจานข้าว"
+   },
+   {
+    "s": "coral",
+    "en": "“Stand still, look, breathe, throw gently,”",
+    "th": "“ยืนนิ่ง มองเป้า หายใจ โยนเบาๆ”"
+   },
+   {
+    "s": "narrator",
+    "en": "said Coral, writing it all down.",
+    "th": "คอรัลพูด พลางจดทุกอย่างลงไป"
+   },
+   {
+    "s": "all",
+    "en": "“Stand still, look, breathe, throw gently,”",
+    "th": "“ยืนนิ่ง มองเป้า หายใจ โยนเบาๆ”"
+   },
+   {
+    "s": "narrator",
+    "en": "said the whole team together.",
+    "th": "ทั้งทีมพูดพร้อมกัน"
+   }
+  ],
+  [
+   {
+    "s": "narrator",
+    "en": "On the other side, Suriya was ready to throw. He wanted to score the most points of anybody. And the far basket gave the most points.",
+    "th": "อีกฝั่งหนึ่ง สุริยะพร้อมจะโยนแล้ว เขาอยากได้คะแนนเยอะที่สุดกว่าใครๆ และตะกร้าใบไกลก็ได้คะแนนเยอะที่สุด"
+   },
+   {
+    "s": "suriya",
+    "en": "“I’ll throw it the hardest!”",
+    "th": "“ข้าจะโยนให้แรงที่สุดเลย!”"
+   },
+   {
+    "s": "narrator",
+    "en": "said Suriya.",
+    "th": "สุริยะบอก"
+   },
+   {
+    "s": "narrator",
+    "en": "He wound his arm around and around like a windmill. His face scrunched up. Then he threw with all his might.",
+    "th": "เขาหมุนแขนไปรอบๆ รอบแล้วรอบเล่าเหมือนกังหันลม หน้าย่นไปหมด แล้วเขาก็โยนสุดแรงเกิด"
+   },
+   {
+    "s": "narrator",
+    "en": "WHOOOOSH!",
+    "th": "ฟิ้ววววว!"
+   },
+   {
+    "s": "narrator",
+    "en": "The beanbag flew high into the sky. Higher, higher, higher. It flew right over the far basket. It flew right over the edge of the field. It flew all the way to the harbour wall and landed, PLOP, right on top of a sleepy seagull’s head.",
+    "th": "ถุงถั่วลอยขึ้นสูงไปบนฟ้า สูงขึ้น สูงขึ้น สูงขึ้น ลอยข้ามตะกร้าใบไกลไปเลย ลอยข้ามขอบสนามไปเลย ลอยไปจนถึงกำแพงท่าเรือ แล้วตกลงไป ปุ๊! บนหัวนกนางนวลที่กำลังง่วงนอนพอดี"
+   },
+   {
+    "s": "seagull",
+    "en": "“SQUAWK!”",
+    "th": "“แคว้ก!”"
+   },
+   {
+    "s": "narrator",
+    "en": "said the seagull.",
+    "th": "นกนางนวลร้อง"
+   }
+  ],
+  [
+   {
+    "s": "narrator",
+    "en": "The crowd burst out laughing. Even Suriya laughed a little bit, although his cheeks went red.",
+    "th": "ผู้ชมหัวเราะกันลั่น แม้แต่สุริยะก็หัวเราะนิดหน่อย ถึงแก้มจะแดงก็เถอะ"
+   },
+   {
+    "s": "suriya",
+    "en": "“Oops. Too hard,”",
+    "th": "“อุ๊ย แรงไป”"
+   },
+   {
+    "s": "narrator",
+    "en": "said Suriya.",
+    "th": "สุริยะบอก"
+   },
+   {
+    "s": "narrator",
+    "en": "Chandra walked over and stood beside her brother. She did not laugh at him. She put a gentle hand on his shoulder.",
+    "th": "จันทราเดินมายืนข้างพี่ชาย เธอไม่หัวเราะเยาะเขาเลย เธอวางมือบนไหล่ของเขาเบาๆ"
+   },
+   {
+    "s": "chandra",
+    "en": "“Try again. Aim carefully instead of throwing harder,”",
+    "th": "“ลองใหม่สิ เล็งดีๆ แทนที่จะโยนให้แรงขึ้น”"
+   },
+   {
+    "s": "narrator",
+    "en": "said Chandra.",
+    "th": "จันทราบอก"
+   },
+   {
+    "s": "narrator",
+    "en": "Suriya looked at his second beanbag. He looked at the far basket. He took a big breath. In, and out.",
+    "th": "สุริยะมองถุงถั่วถุงที่สอง เขามองตะกร้าใบไกล แล้วสูดหายใจลึกๆ เข้า แล้วก็ออก"
+   },
+   {
+    "s": "narrator",
+    "en": "The seagull flew over and dropped the beanbag back on the grass by Suriya’s feet, then gave him a very cross look.",
+    "th": "นกนางนวลบินมา แล้วทิ้งถุงถั่วคืนลงบนหญ้าข้างเท้าสุริยะ แล้วก็ค้อนใส่เขาหนึ่งที หน้าบึ้งมาก"
+   },
+   {
+    "s": "suriya",
+    "en": "“Thank you, seagull. Sorry, seagull,”",
+    "th": "“ขอบใจนะนกนางนวล ขอโทษนะนกนางนวล”"
+   },
+   {
+    "s": "narrator",
+    "en": "said Suriya.",
+    "th": "สุริยะบอก"
+   }
+  ],
+  [
+   {
+    "s": "narrator",
+    "en": "This time, Suriya did not wind his arm like a windmill. He did not scrunch up his face.",
+    "th": "คราวนี้ สุริยะไม่หมุนแขนเหมือนกังหันลมแล้ว เขาไม่ทำหน้าย่นด้วย"
+   },
+   {
+    "s": "narrator",
+    "en": "He stood still. He watched the far basket very carefully. He moved his feet a little to the left. He lifted his arm a little bit higher. He took one more breath.",
+    "th": "เขายืนนิ่งๆ เขามองตะกร้าใบไกลอย่างตั้งใจ เขาขยับเท้าไปทางซ้ายนิดหนึ่ง เขายกแขนสูงขึ้นอีกหน่อย แล้วสูดหายใจอีกครั้ง"
+   },
+   {
+    "s": "narrator",
+    "en": "Then he tossed the beanbag. Not too hard. Not too soft. Just right.",
+    "th": "แล้วเขาก็โยนถุงถั่วออกไป ไม่แรงไป ไม่เบาไป กำลังดีเลย"
+   },
+   {
+    "s": "narrator",
+    "en": "The beanbag flew through the air in a lovely curve. It went up, up, and then down, down, down.",
+    "th": "ถุงถั่วลอยโค้งสวยไปในอากาศ ขึ้นไป ขึ้นไป แล้วก็ลงมา ลงมา ลงมา"
+   },
+   {
+    "s": "narrator",
+    "en": "PLOP!",
+    "th": "ปุ๊!"
+   },
+   {
+    "s": "narrator",
+    "en": "It landed right inside the far basket. The whole field gasped.",
+    "th": "มันตกลงไปในตะกร้าใบไกลพอดีเป๊ะ คนทั้งสนามอ้าปากค้าง"
+   },
+   {
+    "s": "all",
+    "en": "“He did it!”",
+    "th": "“เขาทำได้!”"
+   },
+   {
+    "s": "narrator",
+    "en": "cheered the crowd.",
+    "th": "ผู้ชมโห่ร้องเชียร์"
+   }
+  ],
+  [
+   {
+    "s": "narrator",
+    "en": "Chandra raised both arms in the air. She was so happy that she forgot to be calm and did a little dance. Suriya stared at the basket. Then he stared at his own hand.",
+    "th": "จันทรายกแขนทั้งสองข้างขึ้นสูง เธอดีใจมากจนลืมทำตัวใจเย็น แล้วก็เต้นรำนิดหน่อย สุริยะจ้องตะกร้า แล้วก็จ้องมือตัวเอง"
+   },
+   {
+    "s": "suriya",
+    "en": "“Aiming works better than throwing hard,”",
+    "th": "“เล็งดีๆ ได้ผลกว่าโยนแรงๆ อีก”"
+   },
+   {
+    "s": "narrator",
+    "en": "said Suriya, amazed.",
+    "th": "สุริยะพูดอย่างทึ่ง"
+   },
+   {
+    "s": "narrator",
+    "en": "On the Adventurers’ side, Pip clapped his hands.",
+    "th": "ฝั่งทีมนักผจญภัย พิพปรบมือ"
+   },
+   {
+    "s": "pip",
+    "en": "“Good throw, Suriya!”",
+    "th": "“โยนเก่งมากเลย สุริยะ!”"
+   },
+   {
+    "s": "narrator",
+    "en": "called Pip.",
+    "th": "พิพร้องบอก"
+   },
+   {
+    "s": "narrator",
+    "en": "Suriya looked across in surprise. The other team was clapping for him. He waved back with a big sunny grin.",
+    "th": "สุริยะมองมาอย่างแปลกใจ ทีมฝั่งโน้นปรบมือให้เขาด้วย เขาโบกมือตอบพร้อมยิ้มกว้างสดใสเหมือนแสงแดด"
+   },
+   {
+    "s": "suriya",
+    "en": "“Thank you, Pip!”",
+    "th": "“ขอบใจนะ พิพ!”"
+   },
+   {
+    "s": "narrator",
+    "en": "called Suriya.",
+    "th": "สุริยะร้องตอบ"
+   },
+   {
+    "s": "coral",
+    "en": "“See? Everybody can learn something new, even the Demon King,”",
+    "th": "“เห็นไหม ใครๆ ก็เรียนรู้เรื่องใหม่ได้ แม้แต่ราชาปีศาจ”"
+   },
+   {
+    "s": "narrator",
+    "en": "said Coral.",
+    "th": "คอรัลบอก"
+   },
+   {
+    "s": "narrator",
+    "en": "Then it was the Adventurers’ turn again. Next in line was Otto.",
+    "th": "แล้วก็ถึงตาของนักผจญภัยอีกครั้ง คนต่อไปในแถวคือออตโต้"
+   }
+  ],
+  [
+   {
+    "s": "narrator",
+    "en": "Otto stepped up to the line with his three beanbags. He was excited. He knew all the steps. Stand still, look, breathe, throw gently.",
+    "th": "ออตโต้ก้าวมาที่เส้นพร้อมถุงถั่วสามถุง เขาตื่นเต้นมาก เขารู้ทุกขั้นตอนแล้ว ยืนนิ่ง มองเป้า หายใจ โยนเบาๆ"
+   },
+   {
+    "s": "narrator",
+    "en": "But Otto was so excited that he forgot all the steps. He wiggled. He looked at the crowd. He threw his first beanbag quickly, without even looking.",
+    "th": "แต่ออตโต้ตื่นเต้นมากจนลืมทุกขั้นตอนไปหมด เขาดุ๊กดิ๊ก เขามองไปทางผู้ชม เขาโยนถุงแรกอย่างรีบร้อน ไม่ได้มองเลยด้วยซ้ำ"
+   },
+   {
+    "s": "narrator",
+    "en": "It landed on the grass, plop, a long way from the middle basket.",
+    "th": "มันตกลงบนหญ้า ปุ๊ ห่างจากตะกร้าใบกลางไปไกลเลย"
+   },
+   {
+    "s": "otto",
+    "en": "“Oh no. Missed,”",
+    "th": "“โอ๊ะ ไม่นะ พลาด”"
+   },
+   {
+    "s": "narrator",
+    "en": "said Otto.",
+    "th": "ออตโต้บอก"
+   },
+   {
+    "s": "narrator",
+    "en": "He threw his second beanbag a bit harder. It bounced off the edge of the basket, BOINK, and rolled away across the grass.",
+    "th": "เขาโยนถุงที่สองแรงขึ้นอีกนิด มันเด้งขอบตะกร้า ดึ๋ง! แล้วกลิ้งหายไปบนหญ้า"
+   },
+   {
+    "s": "otto",
+    "en": "“Missed again!”",
+    "th": "“พลาดอีกแล้ว!”"
+   },
+   {
+    "s": "narrator",
+    "en": "said Otto.",
+    "th": "ออตโต้บอก"
+   }
+  ],
+  [
+   {
+    "s": "narrator",
+    "en": "Otto stomped his little foot. His whiskers drooped. His tail drooped. Even his ears drooped. He felt hot and cross inside, like a kettle about to whistle.",
+    "th": "ออตโต้กระทืบเท้าเล็กๆ หนวดของเขาตก หางของเขาตก แม้แต่หูก็ตกด้วย ข้างในเขารู้สึกร้อนและหงุดหงิด เหมือนกาน้ำที่กำลังจะเดือดหวีด"
+   },
+   {
+    "s": "otto",
+    "en": "“I’m no good at this. I want to stop,”",
+    "th": "“ผมไม่เก่งเรื่องนี้เลย ผมอยากเลิกแล้ว”"
+   },
+   {
+    "s": "narrator",
+    "en": "said Otto.",
+    "th": "ออตโต้บอก"
+   },
+   {
+    "s": "narrator",
+    "en": "He only had one beanbag left. He looked down at it sadly. Everybody was watching. Some of the Island Guardians were throwing beautifully, plop, plop, into the baskets.",
+    "th": "เขาเหลือถุงถั่วแค่ถุงเดียว เขาก้มมองมันอย่างเศร้าๆ ทุกคนกำลังดูอยู่ ผู้พิทักษ์เกาะบางคนโยนได้สวยมาก ปุ๊ ปุ๊ ลงตะกร้า"
+   },
+   {
+    "s": "narrator",
+    "en": "Pip wanted to run over and say lots of things all at once. But Nori got there first. He waddled over quietly and stood beside Otto. He did not say anything for a moment. He just stood close, so Otto would know he was not alone.",
+    "th": "พิพอยากวิ่งไปพูดอะไรเยอะแยะพร้อมกันหมด แต่โนริไปถึงก่อน เขาเดินเตาะแตะเงียบๆ ไปยืนข้างออตโต้ เขายังไม่พูดอะไรสักพัก แค่ยืนอยู่ใกล้ๆ ให้ออตโต้รู้ว่าเขาไม่ได้อยู่คนเดียว"
+   }
+  ],
+  [
+   {
+    "s": "narrator",
+    "en": "Nori tucked his flipper under Otto’s arm.",
+    "th": "โนริสอดครีบเข้าไปใต้แขนออตโต้"
+   },
+   {
+    "s": "nori",
+    "en": "“Every try teaches you something. You’re getting closer,”",
+    "th": "“ทุกครั้งที่ลอง ก็ได้เรียนรู้อะไรบางอย่าง นายใกล้เข้าไปทุกทีแล้วนะ”"
+   },
+   {
+    "s": "narrator",
+    "en": "said Nori softly.",
+    "th": "โนริพูดเบาๆ"
+   },
+   {
+    "s": "otto",
+    "en": "“Am I?”",
+    "th": "“จริงเหรอ”"
+   },
+   {
+    "s": "narrator",
+    "en": "asked Otto, sniffing.",
+    "th": "ออตโต้ถาม พลางสูดน้ำมูก"
+   },
+   {
+    "s": "nori",
+    "en": "“Your first throw was too short. Your second throw was too long. So the next one goes in between,”",
+    "th": "“ถุงแรกของนายสั้นไป ถุงที่สองยาวไป งั้นถุงต่อไปก็อยู่ตรงกลางไง”"
+   },
+   {
+    "s": "narrator",
+    "en": "said Nori.",
+    "th": "โนริบอก"
+   },
+   {
+    "s": "narrator",
+    "en": "Otto thought about that. Too short. Too long. In between. That made sense.",
+    "th": "ออตโต้คิดตาม สั้นไป ยาวไป ตรงกลาง ก็จริงนะ"
+   },
+   {
+    "s": "nori",
+    "en": "“And remember what Kaia said,”",
+    "th": "“แล้วอย่าลืมที่พี่ไคอาสอนนะ”"
+   },
+   {
+    "s": "narrator",
+    "en": "said Nori.",
+    "th": "โนริบอก"
+   },
+   {
+    "s": "narrator",
+    "en": "Otto took a big breath. He changed his stance. He planted both feet on the grass, nice and steady. He stopped wiggling. He looked only at the middle basket. He stuck his tongue out a tiny bit, the way he did when he was opening a very hard coconut.",
+    "th": "ออตโต้สูดหายใจเฮือกใหญ่ เขาเปลี่ยนท่ายืน วางเท้าทั้งสองข้างบนหญ้าให้มั่นคง เขาหยุดดุ๊กดิ๊ก เขามองแค่ตะกร้าใบกลาง เขาแลบลิ้นออกมานิดหนึ่ง เหมือนเวลาที่เขากำลังแกะมะพร้าวลูกที่แข็งมากๆ"
+   }
+  ],
+  [
+   {
+    "s": "otto",
+    "en": "“Stand still. Look. Breathe. Throw gently,”",
+    "th": "“ยืนนิ่ง มองเป้า หายใจ โยนเบาๆ”"
+   },
+   {
+    "s": "narrator",
+    "en": "whispered Otto.",
+    "th": "ออตโต้กระซิบ"
+   },
+   {
+    "s": "narrator",
+    "en": "He swung his arm softly, like he was giving a present to a friend. Everybody held their breath.",
+    "th": "เขาเหวี่ยงแขนเบาๆ เหมือนกำลังส่งของขวัญให้เพื่อน ทุกคนกลั้นหายใจ"
+   },
+   {
+    "s": "narrator",
+    "en": "The beanbag flew up in a little curve. Not too short. Not too long. In between.",
+    "th": "ถุงถั่วลอยโค้งขึ้นไปนิดหนึ่ง ไม่สั้นไป ไม่ยาวไป อยู่ตรงกลางพอดี"
+   },
+   {
+    "s": "narrator",
+    "en": "PLOP!",
+    "th": "ปุ๊!"
+   },
+   {
+    "s": "narrator",
+    "en": "It landed right in the middle basket.",
+    "th": "มันตกลงไปในตะกร้าใบกลางพอดีเลย"
+   },
+   {
+    "s": "otto",
+    "en": "“I DID IT!”",
+    "th": "“ผมทำได้แล้ว!”"
+   },
+   {
+    "s": "narrator",
+    "en": "shouted Otto.",
+    "th": "ออตโต้ตะโกน"
+   },
+   {
+    "s": "narrator",
+    "en": "The whole team cheered.",
+    "th": "ทั้งทีมโห่ร้องเชียร์"
+   },
+   {
+    "s": "narrator",
+    "en": "Otto jumped so high he did a backflip. Then he ran and hugged Nori so tightly that Nori’s scarf went all crooked.",
+    "th": "ออตโต้กระโดดสูงจนตีลังกากลับหลัง แล้ววิ่งไปกอดโนริแน่นมาก จนผ้าพันคอของโนริเบี้ยวไปหมด"
+   },
+   {
+    "s": "nori",
+    "en": "“You did it,”",
+    "th": "“นายทำได้แล้ว”"
+   },
+   {
+    "s": "narrator",
+    "en": "said Nori, smiling.",
+    "th": "โนริบอก พลางยิ้ม"
+   },
+   {
+    "s": "otto",
+    "en": "“WE did it,”",
+    "th": "“พวกเราทำได้ต่างหาก”"
+   },
+   {
+    "s": "narrator",
+    "en": "giggled Otto.",
+    "th": "ออตโต้หัวเราะคิกคัก"
+   }
+  ],
+  [
+   {
+    "s": "narrator",
+    "en": "At last, only one player was left to throw. It was Kaia. She stood still, looked, breathed, and threw gently. PLOP! Right into the far basket.",
+    "th": "ในที่สุด ก็เหลือผู้เล่นคนสุดท้ายที่ยังไม่ได้โยน นั่นคือไคอา เธอยืนนิ่ง มองเป้า หายใจ แล้วโยนเบาๆ ปุ๊! ลงตะกร้าใบไกลพอดี"
+   },
+   {
+    "s": "narrator",
+    "en": "Then Coach Parrot flew from basket to basket, counting carefully.",
+    "th": "แล้วโค้ชนกแก้วก็บินจากตะกร้าใบหนึ่งไปอีกใบหนึ่ง นับอย่างตั้งใจ"
+   },
+   {
+    "s": "parrot",
+    "en": "“One, two, three, four, five,”",
+    "th": "“หนึ่ง สอง สาม สี่ ห้า”"
+   },
+   {
+    "s": "narrator",
+    "en": "counted Coach Parrot.",
+    "th": "โค้ชนกแก้วนับ"
+   },
+   {
+    "s": "narrator",
+    "en": "Both teams leaned in. The scores were very, very close.",
+    "th": "ทั้งสองทีมชะโงกตัวเข้ามาดู คะแนนสูสีกันมากๆ"
+   },
+   {
+    "s": "narrator",
+    "en": "Coach Parrot flew up to the scoreboard.",
+    "th": "โค้ชนกแก้วบินขึ้นไปที่กระดานคะแนน"
+   },
+   {
+    "s": "parrot",
+    "en": "“The Island Guardians win the Target Toss, by just a few points! Squawk!”",
+    "th": "“ผู้พิทักษ์เกาะชนะการโยนถุงลงเป้า ชนะไปนิดเดียวเท่านั้น! แคว้ก!”"
+   },
+   {
+    "s": "narrator",
+    "en": "said Coach Parrot.",
+    "th": "โค้ชนกแก้วประกาศ"
+   },
+   {
+    "s": "narrator",
+    "en": "She hung a shiny shell on the Island Guardians’ side. Now the Adventurers had two shells, and the Island Guardians had one. Suriya hugged his sister.",
+    "th": "เธอแขวนเปลือกหอยแวววาวไว้ฝั่งผู้พิทักษ์เกาะ ตอนนี้ทีมนักผจญภัยมีเปลือกหอยสองอัน ผู้พิทักษ์เกาะมีหนึ่งอัน สุริยะกอดน้องสาวไว้แน่น"
+   }
+  ],
+  [
+   {
+    "s": "narrator",
+    "en": "Otto’s whiskers drooped. He looked at the middle basket, where his last beanbag was still sitting, and he felt a little better.",
+    "th": "หนวดของออตโต้ตก เขามองไปที่ตะกร้าใบกลาง ถุงถั่วถุงสุดท้ายของเขายังวางอยู่ในนั้น แล้วเขาก็รู้สึกดีขึ้นนิดหนึ่ง"
+   },
+   {
+    "s": "otto",
+    "en": "“We didn’t win this time. But I got better,”",
+    "th": "“ครั้งนี้เราไม่ชนะ แต่ผมเก่งขึ้นนะ”"
+   },
+   {
+    "s": "narrator",
+    "en": "said Otto.",
+    "th": "ออตโต้บอก"
+   },
+   {
+    "s": "coral",
+    "en": "“Losing is how we learn. Next time, we’ll practise even more,”",
+    "th": "“แพ้ก็ทำให้เราได้เรียนรู้ คราวหน้า เราจะฝึกให้มากกว่านี้อีก”"
+   },
+   {
+    "s": "narrator",
+    "en": "said Coral.",
+    "th": "คอรัลบอก"
+   },
+   {
+    "s": "narrator",
+    "en": "Pip walked over to Suriya and held out his hand.",
+    "th": "พิพเดินไปหาสุริยะ แล้วยื่นมือออกไป"
+   },
+   {
+    "s": "pip",
+    "en": "“Well done, Suriya. You practised, and it worked. We’ll practise too,”",
+    "th": "“เก่งมากเลย สุริยะ คุณฝึกจนได้ผลจริงๆ พวกเราก็จะฝึกเหมือนกัน”"
+   },
+   {
+    "s": "narrator",
+    "en": "said Pip.",
+    "th": "พิพบอก"
+   },
+   {
+    "s": "suriya",
+    "en": "“I missed, tried again, and got better,”",
+    "th": "“ข้าโยนพลาด แล้วลองใหม่ จนเก่งขึ้น”"
+   },
+   {
+    "s": "narrator",
+    "en": "said Suriya proudly.",
+    "th": "สุริยะพูดอย่างภูมิใจ"
+   },
+   {
+    "s": "chandra",
+    "en": "“That is the best kind of winning,”",
+    "th": "“นั่นแหละ การชนะที่ดีที่สุด”"
+   },
+   {
+    "s": "narrator",
+    "en": "said Chandra, smiling at her brother and then at Otto.",
+    "th": "จันทราบอก พลางยิ้มให้พี่ชาย แล้วก็ยิ้มให้ออตโต้"
+   },
+   {
+    "s": "narrator",
+    "en": "Lesson: Perseverance means we keep practising, learn from our mistakes, and get better step by step.",
+    "th": "บทเรียน ความพากเพียร คือการฝึกต่อไปเรื่อยๆ เรียนรู้จากความผิดพลาด และเก่งขึ้นทีละก้าว"
+   }
+  ]
+ ]
+}

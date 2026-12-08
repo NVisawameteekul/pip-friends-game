@@ -1,0 +1,922 @@
+{
+ "chapter": 7,
+ "title": {
+  "en": "The Giant's Underground Train",
+  "th": "รถไฟใต้ดินของยักษ์"
+ },
+ "pages": [
+  [
+   {
+    "s": "narrator",
+    "en": "The Silver Ribbon brought the four friends to the sixth island. Pip, Coral, Otto and little Nori in his purple scarf.",
+    "th": "สายริบบิ้นเงินพาเพื่อนทั้งสี่มาถึงเกาะที่หก มีพิพ คอรัล ออตโต้ แล้วก็โนริตัวน้อย ที่พันผ้าพันคอสีม่วง"
+   },
+   {
+    "s": "narrator",
+    "en": "Pip stepped ashore. Pop! Coral landed beside him on two feet. Nori waddled up the sand beside them. Waddle, waddle.",
+    "th": "พิพก้าวขึ้นฝั่ง ป๊อก! คอรัลลงมายืนสองขาข้างๆ เขา โนริเดินเตาะแตะขึ้นมาบนทรายข้างๆ พวกเขา เตาะแตะ เตาะแตะ"
+   },
+   {
+    "s": "nori",
+    "en": "“Everything here is so big,”",
+    "th": "“ทุกอย่างที่นี่ใหญ่จังเลย”"
+   },
+   {
+    "s": "narrator",
+    "en": "whispered Nori.",
+    "th": "โนริกระซิบ"
+   },
+   {
+    "s": "narrator",
+    "en": "He was right. The island was home to giant creatures and dinosaurs!",
+    "th": "โนริพูดถูก เกาะนี้เป็นบ้านของสัตว์ยักษ์และไดโนเสาร์!"
+   },
+   {
+    "s": "narrator",
+    "en": "The trees were as tall as mountains. The flowers were as big as umbrellas. A ladybird flew past, and it was the size of a beach ball.",
+    "th": "ต้นไม้สูงเท่าภูเขา ดอกไม้ใหญ่เท่าร่ม เต่าทองตัวหนึ่งบินผ่านไป ตัวมันใหญ่เท่าลูกบอลชายหาดเลย"
+   },
+   {
+    "s": "coral",
+    "en": "“Look down,”",
+    "th": "“ดูข้างล่างสิ”"
+   },
+   {
+    "s": "narrator",
+    "en": "said Coral.",
+    "th": "คอรัลบอก"
+   },
+   {
+    "s": "narrator",
+    "en": "The friends looked down. They were all standing inside one enormous footprint. It was so big that all four of them fit inside it.",
+    "th": "เพื่อนๆ ก้มลงมอง พวกเขายืนอยู่ในรอยเท้าขนาดมหึมารอยหนึ่ง รอยเท้าใหญ่มาก จนพวกเขาทั้งสี่คนเข้าไปอยู่ข้างในได้หมด"
+   }
+  ],
+  [
+   {
+    "s": "otto",
+    "en": "“Whose foot is this?”",
+    "th": "“นี่รอยเท้าใครเนี่ย”"
+   },
+   {
+    "s": "narrator",
+    "en": "asked Otto.",
+    "th": "ออตโต้ถาม"
+   },
+   {
+    "s": "otto",
+    "en": "“It must wear really big shoes.”",
+    "th": "“ต้องใส่รองเท้าใหญ่มากๆ แน่เลย”"
+   },
+   {
+    "s": "coral",
+    "en": "“Giants,”",
+    "th": "“ยักษ์ไง”"
+   },
+   {
+    "s": "narrator",
+    "en": "said Coral.",
+    "th": "คอรัลบอก"
+   },
+   {
+    "s": "coral",
+    "en": "“The map says giants live on this island.”",
+    "th": "“แผนที่บอกว่ามียักษ์อาศัยอยู่บนเกาะนี้”"
+   },
+   {
+    "s": "narrator",
+    "en": "Far away, a long necked dinosaur was munching the top of a tree. Crunch, crunch. It looked down at the friends, blinked slowly, and went back to its lunch.",
+    "th": "ไกลออกไป ไดโนเสาร์คอยาวตัวหนึ่งกำลังเคี้ยวยอดไม้อยู่ กร้วม กร้วม มันก้มลงมองเพื่อนๆ กะพริบตาช้าๆ แล้วก็หันกลับไปกินข้าวกลางวันต่อ"
+   },
+   {
+    "s": "coral",
+    "en": "“That one is a plant eating one,”",
+    "th": "“ตัวนั้นเป็นพวกกินพืชนะ”"
+   },
+   {
+    "s": "narrator",
+    "en": "said Coral.",
+    "th": "คอรัลบอก"
+   },
+   {
+    "s": "coral",
+    "en": "“It’s friendly.”",
+    "th": "“มันใจดี”"
+   },
+   {
+    "s": "otto",
+    "en": "“Good,”",
+    "th": "“ดีเลย”"
+   },
+   {
+    "s": "narrator",
+    "en": "said Otto.",
+    "th": "ออตโต้พูด"
+   },
+   {
+    "s": "otto",
+    "en": "“Because I am not a plant.”",
+    "th": "“เพราะผมไม่ใช่ต้นไม้”"
+   },
+   {
+    "s": "narrator",
+    "en": "Nori giggled quietly behind his flipper. It was the first time the others had heard him laugh. It was a soft, happy sound, like a little bell.",
+    "th": "โนริหัวเราะคิกคักเบาๆ อยู่หลังครีบ เป็นครั้งแรกที่เพื่อนๆ ได้ยินเขาหัวเราะ เสียงหัวเราะของเขานุ่มๆ และมีความสุข เหมือนกระดิ่งเล็กๆ"
+   }
+  ],
+  [
+   {
+    "s": "narrator",
+    "en": "As they explored, they discovered an entrance leading underground.",
+    "th": "ระหว่างที่สำรวจไปเรื่อยๆ พวกเขาก็เจอทางเข้าที่ลงไปใต้ดิน"
+   },
+   {
+    "s": "narrator",
+    "en": "It was a big round hole in the side of a grassy hill. Stone steps went down, down, down, around and around. At the bottom, a warm yellow light was glowing.",
+    "th": "มันเป็นรูกลมใหญ่ อยู่ข้างเนินหญ้า มีบันไดหินลงไป ลงไป ลงไป วนไป วนไป ข้างล่างสุดมีแสงสีเหลืองอุ่นๆ ส่องอยู่"
+   },
+   {
+    "s": "otto",
+    "en": "“Should we go down there?”",
+    "th": "“เราจะลงไปข้างล่างกันดีไหม”"
+   },
+   {
+    "s": "narrator",
+    "en": "asked Otto.",
+    "th": "ออตโต้ถาม"
+   },
+   {
+    "s": "narrator",
+    "en": "Pip really wanted to go. His little legs were already on the first step. But he stopped and turned around.",
+    "th": "พิพอยากไปมากๆ ขาเล็กๆ ของเขาก้าวลงบันไดขั้นแรกไปแล้ว แต่เขาหยุด แล้วหันกลับมา"
+   },
+   {
+    "s": "pip",
+    "en": "“What do you all think?”",
+    "th": "“ทุกคนคิดว่ายังไงกัน”"
+   },
+   {
+    "s": "narrator",
+    "en": "asked Pip.",
+    "th": "พิพถาม"
+   },
+   {
+    "s": "narrator",
+    "en": "Coral smiled. Pip was learning to ask.",
+    "th": "คอรัลยิ้ม พิพกำลังหัดถามความเห็นเพื่อนๆ"
+   },
+   {
+    "s": "coral",
+    "en": "“Let’s go together,”",
+    "th": "“ไปด้วยกันเถอะ”"
+   },
+   {
+    "s": "narrator",
+    "en": "said Coral,",
+    "th": "คอรัลบอก"
+   },
+   {
+    "s": "coral",
+    "en": "“and stay close. Be careful in unfamiliar places.”",
+    "th": "“แล้วอยู่ใกล้ๆ กันไว้นะ ไปที่ที่ไม่คุ้นเคยต้องระวังตัว”"
+   },
+   {
+    "s": "nori",
+    "en": "“I’m a little bit scared,”",
+    "th": "“ผมกลัวนิดหน่อยครับ”"
+   },
+   {
+    "s": "narrator",
+    "en": "said Nori softly.",
+    "th": "โนริพูดเบาๆ"
+   }
+  ],
+  [
+   {
+    "s": "narrator",
+    "en": "Coral’s braid beads glowed softly, like a little night light.",
+    "th": "ลูกปัดบนเปียของคอรัลเรืองแสงอ่อนๆ เหมือนไฟดวงเล็กตอนกลางคืน"
+   },
+   {
+    "s": "pip",
+    "en": "“You can hold my hand,”",
+    "th": "“จับมือผมไว้ก็ได้นะ”"
+   },
+   {
+    "s": "narrator",
+    "en": "said Pip.",
+    "th": "พิพบอก"
+   },
+   {
+    "s": "pip",
+    "en": "“We’ll go slowly.”",
+    "th": "“เราจะค่อยๆ ไปกัน”"
+   },
+   {
+    "s": "narrator",
+    "en": "So Nori held Pip’s hand, and the four friends went down into the tunnels. Step, step, step.",
+    "th": "โนริจึงจับมือพิพไว้ แล้วเพื่อนทั้งสี่ก็เดินลงไปในอุโมงค์ ก้าว ก้าว ก้าว"
+   },
+   {
+    "s": "narrator",
+    "en": "The tunnels were wide and round, like giant pipes. Little lanterns hung on the walls. The air smelled of earth and warm stones.",
+    "th": "อุโมงค์กว้างและกลม เหมือนท่อยักษ์ มีตะเกียงเล็กๆ แขวนอยู่บนผนัง อากาศมีกลิ่นดินกับกลิ่นหินอุ่นๆ"
+   },
+   {
+    "s": "narrator",
+    "en": "Then they heard a sound.",
+    "th": "แล้วพวกเขาก็ได้ยินเสียงอะไรบางอย่าง"
+   },
+   {
+    "s": "narrator",
+    "en": "Chirp, chirp. Chirp, chirp.",
+    "th": "กริก กริก กริก กริก"
+   },
+   {
+    "s": "otto",
+    "en": "“Is that a bird?”",
+    "th": "“นั่นนกหรือเปล่า”"
+   },
+   {
+    "s": "narrator",
+    "en": "asked Otto.",
+    "th": "ออตโต้ถาม"
+   },
+   {
+    "s": "coral",
+    "en": "“Birds don’t live underground,”",
+    "th": "“นกไม่ได้อยู่ใต้ดินนะ”"
+   },
+   {
+    "s": "narrator",
+    "en": "said Coral.",
+    "th": "คอรัลบอก"
+   },
+   {
+    "s": "narrator",
+    "en": "Chirp, chirp. CHIRP, CHIRP! The sound was getting closer and louder.",
+    "th": "กริก กริก กริก กริก! เสียงนั้นใกล้เข้ามา และดังขึ้นเรื่อยๆ"
+   },
+   {
+    "s": "narrator",
+    "en": "The friends came around a corner and saw something that made them all gasp.",
+    "th": "เพื่อนๆ เดินเลี้ยวหัวมุมไป แล้วก็เห็นอะไรบางอย่าง จนทุกคนอ้าปากค้าง"
+   }
+  ],
+  [
+   {
+    "s": "narrator",
+    "en": "There, waiting in an underground station, was a special train.",
+    "th": "ตรงนั้น ที่สถานีใต้ดิน มีรถไฟพิเศษจอดรออยู่"
+   },
+   {
+    "s": "narrator",
+    "en": "It was long and green and shiny. The front of it had two big round eyes for headlights and two long feelers waving on top. Its carriages had little bendy legs on the sides.",
+    "th": "รถไฟยาว สีเขียว เป็นมันวาว ข้างหน้ามีตากลมโตสองดวงเป็นไฟหน้า และมีหนวดยาวสองเส้นโบกไปมาอยู่ข้างบน ตู้รถไฟมีขาเล็กๆ งอได้อยู่ด้านข้าง"
+   },
+   {
+    "s": "narrator",
+    "en": "It was called the Cricket Train.",
+    "th": "มันชื่อรถไฟจิ้งหรีด"
+   },
+   {
+    "s": "narrator",
+    "en": "CHIRP, CHIRP! went the Cricket Train. That was its whistle.",
+    "th": "กริก กริก! รถไฟจิ้งหรีดร้อง นั่นแหละเสียงหวูดของมัน"
+   },
+   {
+    "s": "narrator",
+    "en": "A small cricket in a little blue cap hopped out. He was the conductor.",
+    "th": "จิ้งหรีดตัวเล็กๆ ใส่หมวกสีฟ้าใบน้อย กระโดดออกมา เขาเป็นพนักงานรถไฟ"
+   },
+   {
+    "s": "cricket_conductor",
+    "en": "“All aboard the Cricket Train!”",
+    "th": "“เชิญขึ้นรถไฟจิ้งหรีดได้เลย!”"
+   },
+   {
+    "s": "narrator",
+    "en": "said the conductor.",
+    "th": "พนักงานรถไฟพูด"
+   },
+   {
+    "s": "cricket_conductor",
+    "en": "“Going deeper, deeper, deeper underground!”",
+    "th": "“เราจะลงไปลึก ลึก ลึก ใต้ดิน!”"
+   },
+   {
+    "s": "otto",
+    "en": "“A train shaped like a bug!”",
+    "th": "“รถไฟรูปแมลง!”"
+   },
+   {
+    "s": "narrator",
+    "en": "said Otto.",
+    "th": "ออตโต้พูด"
+   },
+   {
+    "s": "otto",
+    "en": "“Hee hee! This island is so silly!”",
+    "th": "“ฮิ ฮิ! เกาะนี้ตลกจังเลย!”"
+   },
+   {
+    "s": "nori",
+    "en": "“Can we really ride it?”",
+    "th": "“เราขึ้นได้จริงๆ เหรอครับ”"
+   },
+   {
+    "s": "narrator",
+    "en": "asked Nori.",
+    "th": "โนริถาม"
+   }
+  ],
+  [
+   {
+    "s": "cricket_conductor",
+    "en": "“Everyone may ride the Cricket Train,”",
+    "th": "“ใครๆ ก็ขึ้นรถไฟจิ้งหรีดได้”"
+   },
+   {
+    "s": "narrator",
+    "en": "said the conductor.",
+    "th": "พนักงานรถไฟพูด"
+   },
+   {
+    "s": "cricket_conductor",
+    "en": "“Big or small, short or tall.”",
+    "th": "“ตัวใหญ่หรือตัวเล็ก ตัวเตี้ยหรือตัวสูง”"
+   },
+   {
+    "s": "narrator",
+    "en": "The friends climbed aboard and found seats by the window. The seats were soft and green, like moss. Outside the window, the little lanterns glowed on the tunnel walls.",
+    "th": "เพื่อนๆ ปีนขึ้นรถไฟ แล้วหาที่นั่งริมหน้าต่าง ที่นั่งนุ่มและเป็นสีเขียว เหมือนตะไคร่น้ำ นอกหน้าต่าง ตะเกียงเล็กๆ ส่องแสงอยู่บนผนังอุโมงค์"
+   },
+   {
+    "s": "narrator",
+    "en": "CHIRP, CHIRP! The Cricket Train began to move. It did not roll like other trains. It hopped! Boing, boing, boing, along the tracks.",
+    "th": "กริก กริก! รถไฟจิ้งหรีดเริ่มออกวิ่ง มันไม่ได้แล่นเหมือนรถไฟขบวนอื่น มันกระโดด! ดึ๋ง ดึ๋ง ดึ๋ง ไปตามราง"
+   },
+   {
+    "s": "pip",
+    "en": "“Whee!”",
+    "th": "“เย้!”"
+   },
+   {
+    "s": "narrator",
+    "en": "shouted Pip.",
+    "th": "พิพตะโกน"
+   },
+   {
+    "s": "coral",
+    "en": "“Whoa!”",
+    "th": "“ว้าย!”"
+   },
+   {
+    "s": "narrator",
+    "en": "shouted Coral, holding on.",
+    "th": "คอรัลร้อง พลางจับไว้แน่น"
+   },
+   {
+    "s": "otto",
+    "en": "“This is the best train ever!”",
+    "th": "“นี่เป็นรถไฟที่ดีที่สุดเลย!”"
+   },
+   {
+    "s": "narrator",
+    "en": "giggled Otto.",
+    "th": "ออตโต้หัวเราะคิกคัก"
+   },
+   {
+    "s": "narrator",
+    "en": "Nori held on to his purple scarf and smiled.",
+    "th": "โนริจับผ้าพันคอสีม่วงของเขาไว้ แล้วยิ้ม"
+   },
+   {
+    "s": "narrator",
+    "en": "They travelled deeper underground, past glowing rocks and sparkling crystal caves.",
+    "th": "พวกเขาเดินทางลึกลงไปใต้ดิน ผ่านก้อนหินเรืองแสง และถ้ำคริสตัลระยิบระยับ"
+   }
+  ],
+  [
+   {
+    "s": "narrator",
+    "en": "During their journey, the Cricket Train stopped at a quiet station. Nori looked out of the window. Then he looked back down the train.",
+    "th": "ระหว่างทาง รถไฟจิ้งหรีดจอดที่สถานีเงียบๆ แห่งหนึ่ง โนริมองออกไปนอกหน้าต่าง แล้วเขาก็หันกลับไปมองท้ายขบวน"
+   },
+   {
+    "s": "nori",
+    "en": "“Someone is in the last carriage,”",
+    "th": "“มีใครอยู่ในตู้สุดท้ายครับ”"
+   },
+   {
+    "s": "narrator",
+    "en": "said Nori softly.",
+    "th": "โนริพูดเบาๆ"
+   },
+   {
+    "s": "nori",
+    "en": "“I think they are sad.”",
+    "th": "“ผมว่าเขากำลังเสียใจอยู่”"
+   },
+   {
+    "s": "narrator",
+    "en": "The others had not noticed. But Nori always noticed when someone needed help.",
+    "th": "คนอื่นๆ ไม่ทันสังเกต แต่โนริสังเกตเห็นทุกครั้ง เวลามีใครต้องการความช่วยเหลือ"
+   },
+   {
+    "s": "narrator",
+    "en": "The friends walked to the last carriage. And there, squeezed into the corner, was a giant. A baby giant.",
+    "th": "เพื่อนๆ เดินไปที่ตู้สุดท้าย ตรงนั้น เบียดอยู่ในมุม มียักษ์ตนหนึ่ง เป็นยักษ์เด็ก"
+   },
+   {
+    "s": "narrator",
+    "en": "He was tall for a baby giant. If they stood side by side, the top of Pip’s head would reach Moku’s chest. But he was curled up as small as he could, hiding his face behind his big hands.",
+    "th": "เขาตัวสูงมาก ทั้งที่ยังเป็นยักษ์เด็ก ถ้ายืนข้างกัน หัวของพิพจะสูงแค่อกของโมกุ แต่เขากลับขดตัวให้เล็กที่สุดเท่าที่ทำได้ เอามือใหญ่ๆ ปิดหน้าไว้"
+   }
+  ],
+  [
+   {
+    "s": "narrator",
+    "en": "The baby giant was hiding because some other giants had been bullying him.",
+    "th": "ยักษ์เด็กแอบอยู่ตรงนั้น เพราะยักษ์ตัวอื่นๆ มารังแกเขา"
+   },
+   {
+    "s": "narrator",
+    "en": "Pip wanted to say hello in his loud, happy voice. But Nori touched his hand.",
+    "th": "พิพอยากทักทายด้วยเสียงดังๆ สดใส แต่โนริแตะมือเขาไว้"
+   },
+   {
+    "s": "nori",
+    "en": "“Gently,”",
+    "th": "“เบาๆ นะครับ”"
+   },
+   {
+    "s": "narrator",
+    "en": "Nori whispered.",
+    "th": "โนริกระซิบ"
+   },
+   {
+    "s": "narrator",
+    "en": "So Nori went first. He waddled up close, very slowly.",
+    "th": "โนริจึงเข้าไปก่อน เขาเดินเตาะแตะเข้าไปใกล้ๆ ช้ามากๆ"
+   },
+   {
+    "s": "nori",
+    "en": "“Hello! Why are you hiding here?”",
+    "th": "“สวัสดีครับ ทำไมมาแอบอยู่ตรงนี้ล่ะ”"
+   },
+   {
+    "s": "narrator",
+    "en": "Nori asked gently.",
+    "th": "โนริถามอย่างอ่อนโยน"
+   },
+   {
+    "s": "narrator",
+    "en": "The baby giant peeked out between his fingers. His eyes were big and brown and wet with tears.",
+    "th": "ยักษ์เด็กแอบมองลอดนิ้วมือออกมา ดวงตาของเขาโตๆ สีน้ำตาล และเปียกไปด้วยน้ำตา"
+   },
+   {
+    "s": "moku",
+    "en": "“I’m Moku,”",
+    "th": "“ผม ชื่อ โมกุ”"
+   },
+   {
+    "s": "narrator",
+    "en": "he said, very slowly.",
+    "th": "เขาพูดช้ามากๆ"
+   },
+   {
+    "s": "narrator",
+    "en": "He did not say anything else for a long time. The friends waited. Sometimes friends just wait. The train hummed softly while they waited.",
+    "th": "แล้วเขาก็ไม่พูดอะไรอีกเลยอยู่นาน เพื่อนๆ รอ บางครั้งเพื่อนก็แค่รออยู่ข้างๆ รถไฟส่งเสียงฮัมเบาๆ ระหว่างที่พวกเขารอ"
+   }
+  ],
+  [
+   {
+    "s": "narrator",
+    "en": "Moku looked sad.",
+    "th": "โมกุดูเศร้า"
+   },
+   {
+    "s": "moku",
+    "en": "“My friends are not being nice to me,”",
+    "th": "“เพื่อนๆ ไม่ใจดีกับผม”"
+   },
+   {
+    "s": "narrator",
+    "en": "said Moku slowly.",
+    "th": "โมกุพูดช้าๆ"
+   },
+   {
+    "s": "moku",
+    "en": "“They make fun of me because I’m different.”",
+    "th": "“พวกเขาล้อผม เพราะผมไม่เหมือนคนอื่น”"
+   },
+   {
+    "s": "otto",
+    "en": "“Different how?”",
+    "th": "“ไม่เหมือนยังไงเหรอ”"
+   },
+   {
+    "s": "narrator",
+    "en": "asked Otto.",
+    "th": "ออตโต้ถาม"
+   },
+   {
+    "s": "narrator",
+    "en": "Moku opened one of his big hands. In the middle of it was a tiny blue flower. He held it so gently that not one petal was bent.",
+    "th": "โมกุแบมือใหญ่ๆ ข้างหนึ่งออก ตรงกลางมือมีดอกไม้สีฟ้าดอกจิ๋ว เขาถือมันไว้เบามากๆ จนไม่มีกลีบไหนพับเลยสักกลีบ"
+   },
+   {
+    "s": "moku",
+    "en": "“Other giants like stomping,”",
+    "th": "“ยักษ์คนอื่น ชอบกระทืบเท้า”"
+   },
+   {
+    "s": "narrator",
+    "en": "said Moku.",
+    "th": "โมกุพูด"
+   },
+   {
+    "s": "moku",
+    "en": "“Loud games. Knocking things down. I like flowers. Quiet things. I talk slow.”",
+    "th": "“ชอบเล่นเกมเสียงดัง ชอบชนของให้ล้ม ผมชอบดอกไม้ ชอบของเงียบๆ ผมพูดช้า”"
+   },
+   {
+    "s": "narrator",
+    "en": "He sniffed. A tear rolled down his big round cheek.",
+    "th": "เขาสูดจมูก น้ำตาหยดหนึ่งไหลลงมาบนแก้มกลมๆ ใหญ่ๆ ของเขา"
+   },
+   {
+    "s": "moku",
+    "en": "“They laugh. They say a giant should be big and loud. Not soft,”",
+    "th": "“พวกเขาหัวเราะ พวกเขาบอกว่า ยักษ์ต้องตัวใหญ่ เสียงดัง ไม่ใช่อ่อนโยน”"
+   },
+   {
+    "s": "narrator",
+    "en": "said Moku.",
+    "th": "โมกุพูด"
+   },
+   {
+    "s": "narrator",
+    "en": "Pip felt sorry for him. His heart felt heavy, like a stone.",
+    "th": "พิพสงสารเขา หัวใจของพิพหนักอึ้ง เหมือนก้อนหิน"
+   }
+  ],
+  [
+   {
+    "s": "pip",
+    "en": "“That isn’t nice,”",
+    "th": "“แบบนั้นไม่ดีเลย”"
+   },
+   {
+    "s": "narrator",
+    "en": "said Pip.",
+    "th": "พิพพูด"
+   },
+   {
+    "s": "pip",
+    "en": "“Nobody should be treated that way.”",
+    "th": "“ไม่ควรมีใครโดนทำแบบนั้น”"
+   },
+   {
+    "s": "nori",
+    "en": "“Not ever,”",
+    "th": "“ไม่ควรเลยครับ”"
+   },
+   {
+    "s": "narrator",
+    "en": "said Nori softly.",
+    "th": "โนริพูดเบาๆ"
+   },
+   {
+    "s": "narrator",
+    "en": "Otto looked at the little blue flower.",
+    "th": "ออตโต้มองดอกไม้สีฟ้าดอกเล็ก"
+   },
+   {
+    "s": "otto",
+    "en": "“I think it’s really cool that you can hold a flower that tiny with hands that big,”",
+    "th": "“ผมว่าเท่มากเลยนะ ที่นายถือดอกไม้เล็กจิ๋วขนาดนั้นได้ ด้วยมือใหญ่ขนาดนี้”"
+   },
+   {
+    "s": "narrator",
+    "en": "said Otto.",
+    "th": "ออตโต้พูด"
+   },
+   {
+    "s": "otto",
+    "en": "“I can’t even hold a coconut without dropping it.”",
+    "th": "“ผมยังถือลูกมะพร้าวไม่ให้หล่นไม่ได้เลย”"
+   },
+   {
+    "s": "narrator",
+    "en": "As if to show them, Otto’s coconut slipped out of his paws. Bonk!",
+    "th": "เหมือนจะทำให้ดู ลูกมะพร้าวของออตโต้ก็หลุดจากอุ้งมือ ป๊อก!"
+   },
+   {
+    "s": "narrator",
+    "en": "Moku looked at the coconut. Then he made a small sound. It was almost a laugh.",
+    "th": "โมกุมองลูกมะพร้าว แล้วเขาก็ทำเสียงเบาๆ ออกมา เกือบจะเป็นเสียงหัวเราะแล้ว"
+   },
+   {
+    "s": "otto",
+    "en": "“See?”",
+    "th": "“เห็นไหม”"
+   },
+   {
+    "s": "narrator",
+    "en": "said Otto.",
+    "th": "ออตโต้พูด"
+   },
+   {
+    "s": "otto",
+    "en": "“Being gentle is a special skill.”",
+    "th": "“ความอ่อนโยนเป็นความสามารถพิเศษนะ”"
+   },
+   {
+    "s": "narrator",
+    "en": "Moku wiped his eyes with the back of his big hand.",
+    "th": "โมกุเอาหลังมือใหญ่ๆ เช็ดน้ำตา"
+   }
+  ],
+  [
+   {
+    "s": "narrator",
+    "en": "Coral added,",
+    "th": "คอรัลพูดต่อว่า"
+   },
+   {
+    "s": "coral",
+    "en": "“You don’t have to be alone. We can be your friends.”",
+    "th": "“เธอไม่ต้องอยู่คนเดียวนะ เราเป็นเพื่อนเธอได้”"
+   },
+   {
+    "s": "narrator",
+    "en": "Otto smiled.",
+    "th": "ออตโต้ยิ้ม"
+   },
+   {
+    "s": "otto",
+    "en": "“You can join our adventure!”",
+    "th": "“มาผจญภัยกับพวกเราสิ!”"
+   },
+   {
+    "s": "narrator",
+    "en": "said Otto.",
+    "th": "ออตโต้ชวน"
+   },
+   {
+    "s": "narrator",
+    "en": "Moku looked surprised.",
+    "th": "โมกุทำหน้าแปลกใจ"
+   },
+   {
+    "s": "moku",
+    "en": "“Me?”",
+    "th": "“ผม เหรอ”"
+   },
+   {
+    "s": "narrator",
+    "en": "asked Moku.",
+    "th": "โมกุถาม"
+   },
+   {
+    "s": "narrator",
+    "en": "Just then, the Cricket Train stopped with a bump. CHIRP? said the train, sounding puzzled.",
+    "th": "ตอนนั้นเอง รถไฟจิ้งหรีดก็หยุดกึก กริก? รถไฟร้อง ฟังดูงงๆ"
+   },
+   {
+    "s": "narrator",
+    "en": "The conductor hopped out.",
+    "th": "พนักงานรถไฟกระโดดออกมา"
+   },
+   {
+    "s": "cricket_conductor",
+    "en": "“Oh dear! A rock has fallen on the tracks. We can’t go any further,”",
+    "th": "“แย่แล้ว! มีหินหล่นลงมาขวางราง เราไปต่อไม่ได้แล้ว”"
+   },
+   {
+    "s": "narrator",
+    "en": "said the conductor.",
+    "th": "พนักงานรถไฟพูด"
+   },
+   {
+    "s": "narrator",
+    "en": "The rock was very big. Pip pushed. Coral pushed. Otto and Nori pushed. It did not move one little bit.",
+    "th": "ก้อนหินใหญ่มาก พิพดัน คอรัลดัน ออตโต้กับโนริก็ดัน มันไม่ขยับเลยสักนิด"
+   },
+   {
+    "s": "narrator",
+    "en": "They all looked at Moku.",
+    "th": "ทุกคนหันไปมองโมกุ"
+   },
+   {
+    "s": "pip",
+    "en": "“Moku,”",
+    "th": "“โมกุ”"
+   },
+   {
+    "s": "narrator",
+    "en": "said Pip,",
+    "th": "พิพเรียก"
+   },
+   {
+    "s": "pip",
+    "en": "“could you help us?”",
+    "th": "“ช่วยพวกเราหน่อยได้ไหม”"
+   }
+  ],
+  [
+   {
+    "s": "narrator",
+    "en": "Moku stood up slowly. He walked to the rock. With one big hand, he lifted it gently and set it down by the wall. He did not throw it. He did not smash it. In his other hand, the little blue flower was still perfect.",
+    "th": "โมกุค่อยๆ ลุกขึ้น เขาเดินไปที่ก้อนหิน ใช้มือใหญ่ๆ ข้างเดียวยกมันขึ้นเบาๆ แล้ววางลงข้างผนัง เขาไม่ได้โยน เขาไม่ได้ทุบ ในมืออีกข้าง ดอกไม้สีฟ้าดอกเล็กยังสวยครบทุกกลีบ"
+   },
+   {
+    "s": "all",
+    "en": "“Hooray for Moku!”",
+    "th": "“เย้! โมกุเก่งที่สุด!”"
+   },
+   {
+    "s": "narrator",
+    "en": "cheered the friends. Nori clapped his flippers softly, and the conductor tipped his little blue cap.",
+    "th": "เพื่อนๆ ส่งเสียงเชียร์ โนริตบครีบเบาๆ แล้วพนักงานรถไฟก็แตะหมวกสีฟ้าใบน้อยของเขาทำความเคารพ"
+   },
+   {
+    "s": "pip",
+    "en": "“You’re strong,”",
+    "th": "“นายแข็งแรง”"
+   },
+   {
+    "s": "narrator",
+    "en": "said Pip,",
+    "th": "พิพบอก"
+   },
+   {
+    "s": "pip",
+    "en": "“and you’re gentle. That’s the best kind of strong.”",
+    "th": "“แล้วนายก็อ่อนโยนด้วย นั่นแหละความแข็งแรงที่ดีที่สุด”"
+   },
+   {
+    "s": "narrator",
+    "en": "The friends encouraged Moku and helped him feel confident again.",
+    "th": "เพื่อนๆ ให้กำลังใจโมกุ และช่วยให้เขากลับมามั่นใจในตัวเองอีกครั้ง"
+   },
+   {
+    "s": "narrator",
+    "en": "They showed him that being big and strong was not the only thing that made him special. Having a kind heart was important too.",
+    "th": "พวกเขาทำให้โมกุเห็นว่า การตัวใหญ่และแข็งแรงไม่ใช่สิ่งเดียวที่ทำให้เขาพิเศษ การมีใจดีก็สำคัญเหมือนกัน"
+   },
+   {
+    "s": "narrator",
+    "en": "Moku stood a little taller.",
+    "th": "โมกุยืดตัวขึ้นอีกนิด"
+   }
+  ],
+  [
+   {
+    "s": "narrator",
+    "en": "Moku was very happy. A big smile spread across his big face, slowly, like the sun coming up.",
+    "th": "โมกุดีใจมาก รอยยิ้มกว้างๆ ค่อยๆ ปรากฏบนหน้าใหญ่ๆ ของเขา ช้าๆ เหมือนพระอาทิตย์ขึ้น"
+   },
+   {
+    "s": "moku",
+    "en": "“Thank you!”",
+    "th": "“ขอบคุณ!”"
+   },
+   {
+    "s": "narrator",
+    "en": "said Moku.",
+    "th": "โมกุพูด"
+   },
+   {
+    "s": "moku",
+    "en": "“I’d love to join your team!”",
+    "th": "“ผมอยากเข้าทีม มากเลย!”"
+   },
+   {
+    "s": "otto",
+    "en": "“Yay!”",
+    "th": "“เย้!”"
+   },
+   {
+    "s": "narrator",
+    "en": "cheered Otto, doing a little hop.",
+    "th": "ออตโต้ส่งเสียงเชียร์ แล้วกระโดดดึ๋งเบาๆ"
+   },
+   {
+    "s": "nori",
+    "en": "“Welcome, Moku,”",
+    "th": "“ยินดีต้อนรับนะครับ โมกุ”"
+   },
+   {
+    "s": "narrator",
+    "en": "said Nori softly.",
+    "th": "โนริพูดเบาๆ"
+   },
+   {
+    "s": "coral",
+    "en": "“Welcome to the team,”",
+    "th": "“ยินดีต้อนรับเข้าทีมนะ”"
+   },
+   {
+    "s": "narrator",
+    "en": "said Coral.",
+    "th": "คอรัลบอก"
+   },
+   {
+    "s": "narrator",
+    "en": "Moku became the newest member of the group. Now there were five friends. Pip, Coral, Otto, Nori and Moku.",
+    "th": "โมกุเป็นสมาชิกคนใหม่ล่าสุดของกลุ่ม ตอนนี้มีเพื่อนห้าคนแล้ว พิพ คอรัล ออตโต้ โนริ และโมกุ"
+   },
+   {
+    "s": "narrator",
+    "en": "Moku was too big for the seats. So he sat on the floor of the carriage, and Pip and Coral sat beside him. Otto settled on one knee, and Nori curled up on the other.",
+    "th": "โมกุตัวใหญ่เกินกว่าจะนั่งเก้าอี้ได้ เขาจึงนั่งบนพื้นตู้รถไฟ พิพกับคอรัลนั่งข้างๆ เขา ออตโต้นั่งบนเข่าข้างหนึ่ง และโนริขดตัวอยู่บนเข่าอีกข้าง"
+   },
+   {
+    "s": "cricket_conductor",
+    "en": "“Next stop, sunshine!”",
+    "th": "“ป้ายหน้า แสงแดด!”"
+   },
+   {
+    "s": "narrator",
+    "en": "said the conductor.",
+    "th": "พนักงานรถไฟพูด"
+   }
+  ],
+  [
+   {
+    "s": "narrator",
+    "en": "CHIRP, CHIRP! The Cricket Train hopped up, up, up through the tunnels, and then out into the bright daylight. The sun felt warm on their faces, and they all blinked.",
+    "th": "กริก กริก! รถไฟจิ้งหรีดกระโดดขึ้น ขึ้น ขึ้น ผ่านอุโมงค์ แล้วก็ออกมาสู่แสงแดดจ้า แดดอุ่นๆ ส่องหน้าพวกเขา ทุกคนกะพริบตาปริบๆ"
+   },
+   {
+    "s": "narrator",
+    "en": "Moku tucked the little blue flower behind his ear. It looked very nice there.",
+    "th": "โมกุเอาดอกไม้สีฟ้าดอกเล็กทัดไว้หลังหู ดูน่ารักมาก"
+   },
+   {
+    "s": "pip",
+    "en": "“Moku,”",
+    "th": "“โมกุ”"
+   },
+   {
+    "s": "narrator",
+    "en": "said Pip,",
+    "th": "พิพเรียก"
+   },
+   {
+    "s": "pip",
+    "en": "“do you know what makes you special?”",
+    "th": "“รู้ไหมว่าอะไรทำให้นายพิเศษ”"
+   },
+   {
+    "s": "narrator",
+    "en": "Moku thought for a while.",
+    "th": "โมกุคิดอยู่นาน"
+   },
+   {
+    "s": "moku",
+    "en": "“Big?”",
+    "th": "“ตัวใหญ่ เหรอ”"
+   },
+   {
+    "s": "narrator",
+    "en": "said Moku.",
+    "th": "โมกุตอบ"
+   },
+   {
+    "s": "pip",
+    "en": "“Kind,”",
+    "th": "“ใจดีต่างหาก”"
+   },
+   {
+    "s": "narrator",
+    "en": "said Pip.",
+    "th": "พิพบอก"
+   },
+   {
+    "s": "pip",
+    "en": "“That’s the best part.”",
+    "th": "“นั่นแหละส่วนที่ดีที่สุด”"
+   },
+   {
+    "s": "narrator",
+    "en": "Moku nodded slowly. He liked that answer very much.",
+    "th": "โมกุพยักหน้าช้าๆ เขาชอบคำตอบนั้นมากๆ"
+   },
+   {
+    "s": "narrator",
+    "en": "Being different is not something to hide. Being different is something to celebrate.",
+    "th": "การไม่เหมือนใคร ไม่ใช่เรื่องที่ต้องซ่อน การไม่เหมือนใคร เป็นเรื่องที่น่าภูมิใจ"
+   },
+   {
+    "s": "narrator",
+    "en": "Lesson: Never bully others, include everyone, stand up for friends, and celebrate being different.",
+    "th": "บทเรียน อย่ารังแกคนอื่น ชวนทุกคนมาเล่นด้วยกัน ปกป้องเพื่อน และภูมิใจที่เราไม่เหมือนใคร"
+   }
+  ]
+ ]
+}

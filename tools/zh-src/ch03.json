@@ -1,0 +1,912 @@
+{
+ "chapter": 3,
+ "title": {
+  "en": "Lava Land",
+  "th": "แดนลาวา"
+ },
+ "pages": [
+  [
+   {
+    "s": "narrator",
+    "en": "As the three friends followed the Silver Ribbon, they arrived at the second island. It had a huge volcano.",
+    "th": "สามเพื่อนว่ายตามสายริบบิ้นเงินไป จนมาถึงเกาะที่สอง บนเกาะมีภูเขาไฟลูกมหึมา"
+   },
+   {
+    "s": "narrator",
+    "en": "The island looked very different from Coconut Island. The sand was black. The rocks were dark grey. And in the middle stood a giant mountain with a puff of smoke on top, like a hat.",
+    "th": "เกาะนี้ไม่เหมือนเกาะมะพร้าวเลย ทรายเป็นสีดำ ก้อนหินเป็นสีเทาเข้ม ตรงกลางมีภูเขายักษ์ตั้งอยู่ บนยอดมีควันลอยขึ้นมาปุ๊ยหนึ่ง เหมือนสวมหมวกอยู่"
+   },
+   {
+    "s": "narrator",
+    "en": "Pip stepped onto the black sand. Pop! Coral’s tail became two feet beside him.",
+    "th": "พิพก้าวขึ้นบนทรายสีดำ ป๊อก! หางของคอรัลกลายเป็นเท้าสองข้างอยู่ข้างๆ เขา"
+   },
+   {
+    "s": "coral",
+    "en": "“It’s a volcano,”",
+    "th": "“นั่นภูเขาไฟ”"
+   },
+   {
+    "s": "narrator",
+    "en": "whispered Coral.",
+    "th": "คอรัลกระซิบ"
+   },
+   {
+    "s": "coral",
+    "en": "“A mountain with fire inside.”",
+    "th": "“ภูเขาที่มีไฟอยู่ข้างใน”"
+   },
+   {
+    "s": "otto",
+    "en": "“Fire inside a mountain?”",
+    "th": "“ไฟอยู่ในภูเขาเหรอ”"
+   },
+   {
+    "s": "narrator",
+    "en": "asked Otto, holding his coconut tight.",
+    "th": "ออตโต้ถาม แล้วกอดลูกมะพร้าวไว้แน่น"
+   },
+   {
+    "s": "otto",
+    "en": "“Is it cooking something?”",
+    "th": "“มันกำลังทำกับข้าวอยู่เหรอ”"
+   },
+   {
+    "s": "narrator",
+    "en": "Pip giggled.",
+    "th": "พิพหัวเราะคิกคัก"
+   },
+   {
+    "s": "pip",
+    "en": "“Maybe it’s cooking the biggest soup in the world.”",
+    "th": "“อาจจะกำลังต้มซุปหม้อที่ใหญ่ที่สุดในโลกก็ได้”"
+   },
+   {
+    "s": "narrator",
+    "en": "Then the ground shook, shook, shook.",
+    "th": "แล้วพื้นดินก็สั่น สั่น สั่น"
+   },
+   {
+    "s": "narrator",
+    "en": "BOOM! BOOM!",
+    "th": "ตูม! ตูม!"
+   }
+  ],
+  [
+   {
+    "s": "narrator",
+    "en": "The little pebbles on the ground bounced up and down. Bounce, bounce, bounce. Otto’s coconut wobbled on his tummy.",
+    "th": "ก้อนกรวดเล็กๆ บนพื้นเด้งขึ้นเด้งลง ดึ๋ง ดึ๋ง ดึ๋ง ลูกมะพร้าวบนพุงของออตโต้โยกไปมา"
+   },
+   {
+    "s": "pip",
+    "en": "“Whoa!”",
+    "th": "“โอ้โห!”"
+   },
+   {
+    "s": "narrator",
+    "en": "said Pip, holding on to a rock.",
+    "th": "พิพร้อง แล้วเกาะก้อนหินไว้"
+   },
+   {
+    "s": "coral",
+    "en": "“Everyone stay close,”",
+    "th": "“ทุกคนอยู่ใกล้ๆ กันนะ”"
+   },
+   {
+    "s": "narrator",
+    "en": "said Coral.",
+    "th": "คอรัลบอก"
+   },
+   {
+    "s": "coral",
+    "en": "“Hold hands.”",
+    "th": "“จับมือกันไว้”"
+   },
+   {
+    "s": "narrator",
+    "en": "The three friends held hands. Hand, paw, hand. They stood very still and waited.",
+    "th": "สามเพื่อนจับมือกัน มือ อุ้งเท้า มือ พวกเขายืนนิ่งๆ แล้วรอ"
+   },
+   {
+    "s": "narrator",
+    "en": "BOOM! went the volcano one more time. Then it was quiet again, except for a soft rumbling sound, like a sleeping giant snoring.",
+    "th": "ตูม! ภูเขาไฟดังอีกครั้ง แล้วก็เงียบไป เหลือแค่เสียงครืดคราดเบาๆ เหมือนยักษ์นอนกรนอยู่"
+   },
+   {
+    "s": "otto",
+    "en": "“I don’t think it’s making soup,”",
+    "th": "“ผมว่ามันไม่ได้ต้มซุปหรอก”"
+   },
+   {
+    "s": "narrator",
+    "en": "said Otto in a small voice.",
+    "th": "ออตโต้พูดเสียงเบาหวิว"
+   },
+   {
+    "s": "coral",
+    "en": "“Let’s be very careful here,”",
+    "th": "“ที่นี่เราต้องระวังมากๆ นะ”"
+   },
+   {
+    "s": "narrator",
+    "en": "said Coral.",
+    "th": "คอรัลบอก"
+   },
+   {
+    "s": "coral",
+    "en": "“Remember the rule. Be careful when exploring unfamiliar places.”",
+    "th": "“จำกฎไว้ ระวังตัวเวลาไปสำรวจที่ที่ไม่รู้จัก”"
+   }
+  ],
+  [
+   {
+    "s": "narrator",
+    "en": "The friends walked carefully along the path. The air grew warmer and warmer.",
+    "th": "เพื่อนๆ เดินไปตามทางอย่างระวัง อากาศร้อนขึ้น ร้อนขึ้นเรื่อยๆ"
+   },
+   {
+    "s": "pip",
+    "en": "“Phew, it’s hot,”",
+    "th": "“เฮ้อ ร้อนจัง”"
+   },
+   {
+    "s": "narrator",
+    "en": "said Pip, fanning himself with his hand.",
+    "th": "พิพพูดพลางเอามือพัดตัวเอง"
+   },
+   {
+    "s": "otto",
+    "en": "“My whiskers feel crispy,”",
+    "th": "“หนวดผมกรอบไปหมดแล้ว”"
+   },
+   {
+    "s": "narrator",
+    "en": "said Otto.",
+    "th": "ออตโต้บอก"
+   },
+   {
+    "s": "narrator",
+    "en": "Then they came around a big rock and stopped.",
+    "th": "แล้วพวกเขาก็เดินอ้อมก้อนหินก้อนใหญ่ แล้วก็หยุดกึก"
+   },
+   {
+    "s": "narrator",
+    "en": "In front of them was a river. But it was not a river of water. It was a river of hot, glowing lava. It was orange and red and very bright, and it moved slowly, bubbling as it went. The glow made their faces orange.",
+    "th": "ข้างหน้ามีแม่น้ำสายหนึ่ง แต่ไม่ใช่แม่น้ำที่เป็นน้ำ มันเป็นแม่น้ำลาวาร้อนๆ ที่ส่องแสง สีส้มสีแดงสว่างจ้ามาก มันไหลช้าๆ แล้วก็เดือดปุดๆ ไปตลอดทาง แสงทำให้หน้าของทุกคนกลายเป็นสีส้ม"
+   },
+   {
+    "s": "narrator",
+    "en": "Blup. Blup. Blup.",
+    "th": "ปุด ปุด ปุด"
+   },
+   {
+    "s": "narrator",
+    "en": "Hot lava flowed down the mountain and blocked their path.",
+    "th": "ลาวาร้อนๆ ไหลลงมาจากภูเขา ขวางทางพวกเขาไว้"
+   },
+   {
+    "s": "coral",
+    "en": "“Oh no! How will we cross?”",
+    "th": "“แย่แล้ว! เราจะข้ามไปยังไงดี”"
+   },
+   {
+    "s": "narrator",
+    "en": "Coral asked.",
+    "th": "คอรัลถาม"
+   }
+  ],
+  [
+   {
+    "s": "narrator",
+    "en": "Pip looked at the lava. It was not very wide in some places. He thought maybe he could jump.",
+    "th": "พิพมองลาวา บางที่ก็ไม่ได้กว้างมาก เขาคิดว่าเขาอาจจะกระโดดข้ามได้"
+   },
+   {
+    "s": "pip",
+    "en": "“I think I can jump over it!”",
+    "th": "“ผมว่าผมกระโดดข้ามได้นะ!”"
+   },
+   {
+    "s": "narrator",
+    "en": "said Pip.",
+    "th": "พิพบอก"
+   },
+   {
+    "s": "pip",
+    "en": "“Let’s go!”",
+    "th": "“ไปกันเลย!”"
+   },
+   {
+    "s": "coral",
+    "en": "“No, Pip!”",
+    "th": "“ไม่ได้นะ พิพ!”"
+   },
+   {
+    "s": "narrator",
+    "en": "said Coral quickly.",
+    "th": "คอรัลรีบบอก"
+   },
+   {
+    "s": "coral",
+    "en": "“Wait, let’s think first. Lava is much too hot. We must never touch it, and we must never try to jump over it.”",
+    "th": "“เดี๋ยวนะ คิดก่อนดีกว่า ลาวาร้อนเกินไปมากๆ เราต้องไม่จับมันเด็ดขาด แล้วก็ต้องไม่พยายามกระโดดข้ามเด็ดขาดด้วย”"
+   },
+   {
+    "s": "narrator",
+    "en": "Pip stopped. He looked at the glowing lava again. It was very, very hot. Even from far away he could feel it on his face.",
+    "th": "พิพหยุด เขามองลาวาที่ส่องแสงอีกครั้ง มันร้อนมาก ร้อนมากๆ ขนาดยืนอยู่ไกลๆ ยังรู้สึกร้อนที่หน้าเลย"
+   },
+   {
+    "s": "pip",
+    "en": "“You’re right,”",
+    "th": "“คอรัลพูดถูก”"
+   },
+   {
+    "s": "narrator",
+    "en": "said Pip.",
+    "th": "พิพบอก"
+   },
+   {
+    "s": "pip",
+    "en": "“That was a rushing idea. I’m glad you stopped me.”",
+    "th": "“เมื่อกี้ผมใจร้อนไปหน่อย ดีใจนะที่เธอห้ามผมไว้”"
+   },
+   {
+    "s": "coral",
+    "en": "“Let’s step back and think together,”",
+    "th": "“ถอยออกมาก่อน แล้วมาคิดด้วยกันนะ”"
+   },
+   {
+    "s": "narrator",
+    "en": "said Coral.",
+    "th": "คอรัลบอก"
+   }
+  ],
+  [
+   {
+    "s": "narrator",
+    "en": "The three friends sat down on a cool rock, far away from the lava. They put on their thinking faces.",
+    "th": "สามเพื่อนนั่งลงบนก้อนหินเย็นๆ ไกลจากลาวา แล้วทำหน้าครุ่นคิด"
+   },
+   {
+    "s": "narrator",
+    "en": "Pip scrunched up his nose. Coral tapped her chin. Otto wiggled his whiskers.",
+    "th": "พิพย่นจมูก คอรัลเคาะคาง ออตโต้กระดิกหนวด"
+   },
+   {
+    "s": "narrator",
+    "en": "Otto looked around. He looked left. He looked right. Then he saw something.",
+    "th": "ออตโต้มองไปรอบๆ มองซ้าย มองขวา แล้วเขาก็เห็นอะไรบางอย่าง"
+   },
+   {
+    "s": "narrator",
+    "en": "Further along the river, two tall rocks stood very close together, one on each side. Between them, far down below, was only a thin line of lava. The rocks were high and wide and safe.",
+    "th": "ถัดไปตามแม่น้ำ มีหินสูงสองก้อนตั้งอยู่ใกล้กันมาก ฝั่งละก้อน ระหว่างหินสองก้อน ลึกลงไปข้างล่างโน่น มีลาวาแค่เส้นบางๆ หินสองก้อนนั้นสูง กว้าง และปลอดภัย"
+   },
+   {
+    "s": "otto",
+    "en": "“Look over there!”",
+    "th": "“ดูตรงโน้นสิ!”"
+   },
+   {
+    "s": "narrator",
+    "en": "said Otto, pointing.",
+    "th": "ออตโต้พูดพลางชี้"
+   },
+   {
+    "s": "otto",
+    "en": "“We need to build a bridge!”",
+    "th": "“เราต้องสร้างสะพาน!”"
+   },
+   {
+    "s": "pip",
+    "en": "“A bridge?”",
+    "th": "“สะพานเหรอ”"
+   },
+   {
+    "s": "narrator",
+    "en": "said Pip.",
+    "th": "พิพถาม"
+   },
+   {
+    "s": "pip",
+    "en": "“Over the lava?”",
+    "th": "“ข้ามลาวาเนี่ยนะ”"
+   },
+   {
+    "s": "otto",
+    "en": "“Not low down, near the hot part,”",
+    "th": "“ไม่ใช่ข้างล่างใกล้ๆ ตรงที่ร้อนนะ”"
+   },
+   {
+    "s": "narrator",
+    "en": "said Otto.",
+    "th": "ออตโต้บอก"
+   }
+  ],
+  [
+   {
+    "s": "otto",
+    "en": "“High up, from that rock to that rock. Where the gap is small and safe.”",
+    "th": "“ข้างบนโน่น จากหินก้อนนั้นไปหินก้อนนั้น ตรงที่ช่องแคบๆ และปลอดภัย”"
+   },
+   {
+    "s": "narrator",
+    "en": "Coral walked over to look, very slowly and carefully. She stayed well back from the edge.",
+    "th": "คอรัลเดินไปดู ช้าๆ และระวังมาก เธออยู่ห่างจากขอบไว้เยอะๆ"
+   },
+   {
+    "s": "coral",
+    "en": "“Otto, that’s a clever idea,”",
+    "th": "“ออตโต้ ความคิดฉลาดมากเลย”"
+   },
+   {
+    "s": "narrator",
+    "en": "said Coral.",
+    "th": "คอรัลบอก"
+   },
+   {
+    "s": "coral",
+    "en": "“The rocks are high, the gap is short, and the lava is far below. That is a safe place for a bridge.”",
+    "th": "“หินสูง ช่องแคบ แล้วลาวาก็อยู่ลึกลงไปข้างล่าง ตรงนั้นสร้างสะพานได้ปลอดภัย”"
+   },
+   {
+    "s": "otto",
+    "en": "“Hee hee! I have good ideas sometimes,”",
+    "th": "“คิก คิก! บางทีผมก็คิดอะไรดีๆ ออกเหมือนกันนะ”"
+   },
+   {
+    "s": "narrator",
+    "en": "giggled Otto.",
+    "th": "ออตโต้หัวเราะคิกคัก"
+   },
+   {
+    "s": "otto",
+    "en": "“Usually when I’m hungry.”",
+    "th": "“ส่วนมากตอนหิว”"
+   },
+   {
+    "s": "pip",
+    "en": "“But what can we build it with?”",
+    "th": "“แต่เราจะสร้างด้วยอะไรล่ะ”"
+   },
+   {
+    "s": "narrator",
+    "en": "asked Pip.",
+    "th": "พิพถาม"
+   },
+   {
+    "s": "narrator",
+    "en": "The friends looked around. They needed strong things. Long things. Things to tie it all together.",
+    "th": "เพื่อนๆ มองไปรอบๆ พวกเขาต้องใช้ของที่แข็งแรง ของที่ยาวๆ และของที่เอาไว้มัดทุกอย่างเข้าด้วยกัน"
+   },
+   {
+    "s": "coral",
+    "en": "“Let’s each find one kind of thing,”",
+    "th": "“เรามาแบ่งกันหาคนละอย่างนะ”"
+   },
+   {
+    "s": "narrator",
+    "en": "said Coral.",
+    "th": "คอรัลบอก"
+   }
+  ],
+  [
+   {
+    "s": "narrator",
+    "en": "The friends made a plan. Everyone had a job.",
+    "th": "เพื่อนๆ วางแผนกัน ทุกคนมีหน้าที่ของตัวเอง"
+   },
+   {
+    "s": "coral",
+    "en": "“I will collect strong leaves and materials,”",
+    "th": "“ฉันจะไปเก็บใบไม้แข็งแรงๆ กับของที่ต้องใช้”"
+   },
+   {
+    "s": "narrator",
+    "en": "said Coral.",
+    "th": "คอรัลบอก"
+   },
+   {
+    "s": "narrator",
+    "en": "Coral walked away from the hot lava, over to the cooler side of the island. There was a small stream there with plants growing along it. The ground was soft and green.",
+    "th": "คอรัลเดินออกห่างจากลาวาร้อนๆ ไปฝั่งที่เย็นกว่าของเกาะ ที่นั่นมีลำธารเล็กๆ กับต้นไม้ขึ้นอยู่ริมน้ำ พื้นดินนุ่มและเขียวขจี"
+   },
+   {
+    "s": "narrator",
+    "en": "She found big, tough leaves, as large as umbrellas. She pulled on one. It did not tear.",
+    "th": "เธอเจอใบไม้ใหญ่ๆ เหนียวๆ ใหญ่เท่าร่มเลย เธอลองดึงดู ใบไม้ไม่ขาด"
+   },
+   {
+    "s": "coral",
+    "en": "“Strong,”",
+    "th": "“แข็งแรง”"
+   },
+   {
+    "s": "narrator",
+    "en": "said Coral to herself.",
+    "th": "คอรัลพูดกับตัวเอง"
+   },
+   {
+    "s": "coral",
+    "en": "“This one is good.”",
+    "th": "“ใบนี้ใช้ได้”"
+   },
+   {
+    "s": "narrator",
+    "en": "She found long, twisty vines hanging from the trees. She gave one a tug. It did not snap.",
+    "th": "เธอเจอเถาวัลย์ยาวๆ บิดเป็นเกลียว ห้อยลงมาจากต้นไม้ เธอลองกระตุกดู เถาวัลย์ไม่ขาด"
+   },
+   {
+    "s": "coral",
+    "en": "“Strong too,”",
+    "th": "“แข็งแรงเหมือนกัน”"
+   },
+   {
+    "s": "narrator",
+    "en": "said Coral.",
+    "th": "คอรัลบอก"
+   },
+   {
+    "s": "coral",
+    "en": "“This will be perfect for tying.”",
+    "th": "“อันนี้เอาไว้มัดได้เหมาะเลย”"
+   },
+   {
+    "s": "narrator",
+    "en": "Coral did not take every leaf. She only took the ones she needed, and she left plenty for the plants to keep growing.",
+    "th": "คอรัลไม่ได้เอาใบไม้ไปทุกใบ เธอเอาไปแค่ที่ต้องใช้ แล้วเหลือไว้เยอะๆ ให้ต้นไม้ได้โตต่อไป"
+   }
+  ],
+  [
+   {
+    "s": "coral",
+    "en": "“Thank you, plants,”",
+    "th": "“ขอบคุณนะ ต้นไม้”"
+   },
+   {
+    "s": "narrator",
+    "en": "said Coral politely. The leaves rustled softly, as if to say you are welcome.",
+    "th": "คอรัลพูดอย่างสุภาพ ใบไม้ไหวเบาๆ กรอบแกรบ เหมือนจะบอกว่า ไม่เป็นไรจ้ะ"
+   },
+   {
+    "s": "narrator",
+    "en": "She gathered a big pile in her arms. It was so big that she could only see the top of it. She walked back very slowly, step, step, step, so she would not trip.",
+    "th": "เธออุ้มกองใบไม้กองใหญ่ไว้ในอ้อมแขน ใหญ่จนมองเห็นแค่ยอดกอง เธอเดินกลับช้ามากๆ ก้าว ก้าว ก้าว จะได้ไม่สะดุด"
+   },
+   {
+    "s": "pip",
+    "en": "“Coral, is that you?”",
+    "th": "“คอรัล นั่นเธอใช่ไหม”"
+   },
+   {
+    "s": "narrator",
+    "en": "called Pip.",
+    "th": "พิพร้องเรียก"
+   },
+   {
+    "s": "pip",
+    "en": "“Or is it a walking bush?”",
+    "th": "“หรือว่าพุ่มไม้เดินได้”"
+   },
+   {
+    "s": "coral",
+    "en": "“It’s me!”",
+    "th": "“ฉันเอง!”"
+   },
+   {
+    "s": "narrator",
+    "en": "said Coral from behind the leaves.",
+    "th": "คอรัลตอบจากหลังกองใบไม้"
+   },
+   {
+    "s": "coral",
+    "en": "“I am a careful walking bush.”",
+    "th": "“ฉันเป็นพุ่มไม้เดินได้ที่ระวังตัวมาก”"
+   },
+   {
+    "s": "narrator",
+    "en": "Pip and Otto laughed and laughed.",
+    "th": "พิพกับออตโต้หัวเราะไม่หยุดเลย"
+   }
+  ],
+  [
+   {
+    "s": "narrator",
+    "en": "Pip’s job was to find sturdy sticks and wooden branches.",
+    "th": "หน้าที่ของพิพ คือหากิ่งไม้ใหญ่ๆ ที่แข็งแรง"
+   },
+   {
+    "s": "narrator",
+    "en": "He walked around the edge of the island, looking left, then right, quick as a blink. Sharp eyes were very handy for finding things.",
+    "th": "เขาเดินไปรอบๆ ขอบเกาะ มองซ้าย แล้วมองขวา เร็วเท่ากะพริบตา ตาคมๆ ช่วยหาของได้ดีมาก"
+   },
+   {
+    "s": "pip",
+    "en": "“Too thin,”",
+    "th": "“บางไป”"
+   },
+   {
+    "s": "narrator",
+    "en": "said Pip, looking at one stick.",
+    "th": "พิพพูดตอนดูไม้ท่อนหนึ่ง"
+   },
+   {
+    "s": "narrator",
+    "en": "Snap! It broke in his hands.",
+    "th": "แป๊ก! มันหักคามือเลย"
+   },
+   {
+    "s": "pip",
+    "en": "“Too short,”",
+    "th": "“สั้นไป”"
+   },
+   {
+    "s": "narrator",
+    "en": "he said, looking at another.",
+    "th": "เขาพูดตอนดูอีกท่อน"
+   },
+   {
+    "s": "narrator",
+    "en": "Then he found it. A long, thick, sturdy branch that had fallen from an old tree.",
+    "th": "แล้วเขาก็เจอ กิ่งไม้ยาวๆ หนาๆ แข็งแรง ที่หล่นมาจากต้นไม้แก่ต้นหนึ่ง"
+   },
+   {
+    "s": "pip",
+    "en": "“Perfect!”",
+    "th": "“เหมาะเลย!”"
+   },
+   {
+    "s": "narrator",
+    "en": "said Pip.",
+    "th": "พิพบอก"
+   },
+   {
+    "s": "narrator",
+    "en": "It was heavy. Pip pulled and pulled. His little legs pushed against the ground. Heave, heave, heave! His face went red, and he puffed out his cheeks.",
+    "th": "กิ่งไม้หนักมาก พิพดึงแล้วดึงอีก ขาเล็กๆ ของเขายันพื้นไว้ ฮึบ ฮึบ ฮึบ! หน้าของเขาแดงก่ำ แก้มป่องเลย"
+   },
+   {
+    "s": "narrator",
+    "en": "He found three more. Then four. Then five.",
+    "th": "เขาหาได้อีกสามกิ่ง แล้วก็สี่ แล้วก็ห้า"
+   }
+  ],
+  [
+   {
+    "s": "narrator",
+    "en": "Meanwhile, Otto helped tie everything together. Otters have very clever paws. Otto laid the branches side by side. He put Coral’s big leaves on top. Then he wrapped the vines around and around.",
+    "th": "ระหว่างนั้น ออตโต้ช่วยมัดทุกอย่างเข้าด้วยกัน นากมีอุ้งเท้าที่เก่งมาก ออตโต้วางกิ่งไม้เรียงกัน เอาใบไม้ใหญ่ๆ ของคอรัลวางไว้ข้างบน แล้วพันเถาวัลย์ไปรอบๆ วนไปวนมา"
+   },
+   {
+    "s": "narrator",
+    "en": "Twist, twist, pull. Twist, twist, pull. Otto’s paws moved fast and neat.",
+    "th": "บิด บิด ดึง บิด บิด ดึง อุ้งเท้าของออตโต้ขยับเร็วและเรียบร้อย"
+   },
+   {
+    "s": "otto",
+    "en": "“Tight knots,”",
+    "th": "“มัดให้แน่น”"
+   },
+   {
+    "s": "narrator",
+    "en": "said Otto, very serious for once.",
+    "th": "ออตโต้บอก คราวนี้เขาจริงจังมาก"
+   },
+   {
+    "s": "otto",
+    "en": "“Tight knots make a safe bridge.”",
+    "th": "“มัดแน่นๆ สะพานถึงจะปลอดภัย”"
+   },
+   {
+    "s": "narrator",
+    "en": "Coral checked every knot. She pulled each one gently.",
+    "th": "คอรัลตรวจปมทุกปม เธอดึงทีละปมเบาๆ"
+   },
+   {
+    "s": "coral",
+    "en": "“This one is good. This one is good. This one needs one more twist,”",
+    "th": "“ปมนี้ใช้ได้ ปมนี้ใช้ได้ ปมนี้ต้องบิดอีกรอบ”"
+   },
+   {
+    "s": "narrator",
+    "en": "said Coral.",
+    "th": "คอรัลบอก"
+   },
+   {
+    "s": "narrator",
+    "en": "Otto gave it one more twist.",
+    "th": "ออตโต้บิดให้อีกรอบ"
+   },
+   {
+    "s": "otto",
+    "en": "“Now it’s good!”",
+    "th": "“ทีนี้ใช้ได้แล้ว!”"
+   },
+   {
+    "s": "narrator",
+    "en": "giggled Otto.",
+    "th": "ออตโต้หัวเราะคิกคัก"
+   },
+   {
+    "s": "narrator",
+    "en": "The bridge was long, flat and strong.",
+    "th": "สะพานยาว แบน และแข็งแรง"
+   }
+  ],
+  [
+   {
+    "s": "narrator",
+    "en": "The three friends pushed the bridge across the gap, from one tall rock to the other. It landed with a soft thunk. It fit just right.",
+    "th": "สามเพื่อนช่วยกันดันสะพานข้ามช่อง จากหินสูงก้อนหนึ่งไปอีกก้อน มันวางลงเบาๆ ตึ้บ พอดีเป๊ะเลย"
+   },
+   {
+    "s": "narrator",
+    "en": "Far, far below, the thin line of lava glowed and bubbled. A soft breeze tickled their ears. But up here, the air was cooler, and the bridge was safe and strong.",
+    "th": "ไกลลิบลงไปข้างล่าง ลาวาเส้นบางๆ ส่องแสงและเดือดปุดๆ ลมเบาๆ พัดมาจั๊กจี้หู แต่ข้างบนนี้อากาศเย็นกว่า และสะพานก็ปลอดภัยแข็งแรง"
+   },
+   {
+    "s": "narrator",
+    "en": "Pip wanted to run across. He wanted to run so much that his little legs were dancing.",
+    "th": "พิพอยากวิ่งข้ามไป อยากมากจนขาเล็กๆ ของเขาเต้นยุกยิก"
+   },
+   {
+    "s": "narrator",
+    "en": "But then he stopped. He remembered how he had almost tried to jump the lava. He took a big breath.",
+    "th": "แต่แล้วเขาก็หยุด เขานึกได้ว่าเมื่อกี้เขาเกือบจะกระโดดข้ามลาวา เขาหายใจเข้าลึกๆ"
+   },
+   {
+    "s": "pip",
+    "en": "“Let’s cross one at a time and be careful!”",
+    "th": "“เราข้ามไปทีละคน แล้วระวังกันนะ!”"
+   },
+   {
+    "s": "narrator",
+    "en": "Pip said.",
+    "th": "พิพบอก"
+   },
+   {
+    "s": "coral",
+    "en": "“That is a very good idea, Pip,”",
+    "th": "“ความคิดดีมากเลย พิพ”"
+   },
+   {
+    "s": "narrator",
+    "en": "said Coral, smiling at him.",
+    "th": "คอรัลพูดพลางยิ้มให้เขา"
+   },
+   {
+    "s": "otto",
+    "en": "“Who goes first?”",
+    "th": "“ใครไปก่อนดี”"
+   },
+   {
+    "s": "narrator",
+    "en": "asked Otto.",
+    "th": "ออตโต้ถาม"
+   },
+   {
+    "s": "coral",
+    "en": "“I’ll go first and test it,”",
+    "th": "“ฉันไปก่อน จะได้ลองดูว่าแข็งแรงไหม”"
+   },
+   {
+    "s": "narrator",
+    "en": "said Coral.",
+    "th": "คอรัลบอก"
+   },
+   {
+    "s": "coral",
+    "en": "“I walk the slowest.”",
+    "th": "“ฉันเดินช้าที่สุด”"
+   }
+  ],
+  [
+   {
+    "s": "narrator",
+    "en": "Coral stepped onto the bridge. Step. Step. Step. The bridge did not wobble. She did not look down. She looked straight ahead at the other side.",
+    "th": "คอรัลก้าวขึ้นบนสะพาน ก้าว ก้าว ก้าว สะพานไม่โยกเลย เธอไม่มองลงไปข้างล่าง เธอมองตรงไปที่อีกฝั่ง"
+   },
+   {
+    "s": "coral",
+    "en": "“I’m here!”",
+    "th": "“ถึงแล้ว!”"
+   },
+   {
+    "s": "narrator",
+    "en": "called Coral.",
+    "th": "คอรัลร้องบอก"
+   },
+   {
+    "s": "coral",
+    "en": "“It’s strong!”",
+    "th": "“แข็งแรงมาก!”"
+   },
+   {
+    "s": "narrator",
+    "en": "Next came Otto, holding his coconut. Step, step, step. His whiskers twitched, but he kept going.",
+    "th": "ต่อมาเป็นออตโต้ ถือลูกมะพร้าวไว้ ก้าว ก้าว ก้าว หนวดของเขากระดิก แต่เขาก็เดินต่อไป"
+   },
+   {
+    "s": "narrator",
+    "en": "Last of all came Pip. He did not run. He did not hop. He walked slowly and carefully, one foot, then the other foot.",
+    "th": "คนสุดท้ายคือพิพ เขาไม่วิ่ง เขาไม่กระโดด เขาเดินช้าๆ อย่างระวัง เท้านี้ก่อน แล้วก็อีกเท้า"
+   },
+   {
+    "s": "narrator",
+    "en": "Step. Step. Step.",
+    "th": "ก้าว ก้าว ก้าว"
+   }
+  ],
+  [
+   {
+    "s": "narrator",
+    "en": "With teamwork and patience, they safely reached the other side.",
+    "th": "เพราะช่วยกันทำงานเป็นทีมและอดทน ทุกคนเลยข้ามไปถึงอีกฝั่งได้อย่างปลอดภัย"
+   },
+   {
+    "s": "pip",
+    "en": "“We did it!”",
+    "th": "“เราทำได้แล้ว!”"
+   },
+   {
+    "s": "narrator",
+    "en": "shouted Pip.",
+    "th": "พิพตะโกน"
+   },
+   {
+    "s": "coral",
+    "en": "“We did it!”",
+    "th": "“เราทำได้แล้ว!”"
+   },
+   {
+    "s": "narrator",
+    "en": "shouted Coral.",
+    "th": "คอรัลตะโกน"
+   },
+   {
+    "s": "otto",
+    "en": "“Hee hee! We did it!”",
+    "th": "“คิก คิก! เราทำได้แล้ว!”"
+   },
+   {
+    "s": "narrator",
+    "en": "shouted Otto.",
+    "th": "ออตโต้ตะโกน"
+   },
+   {
+    "s": "narrator",
+    "en": "They jumped up and down and hugged in a big happy pile. Hand, paw, hand. Pip blew a stream of happy bubbles. Pop, pop, pop!",
+    "th": "ทั้งสามกระโดดขึ้นลง แล้วกอดกันเป็นกองกลมๆ อย่างมีความสุข มือ อุ้งเท้า มือ พิพเป่าฟองอากาศแห่งความสุขออกมาเป็นสาย ป๊อก ป๊อก ป๊อก!"
+   },
+   {
+    "s": "narrator",
+    "en": "Behind them, the volcano gave one small puff. Pff. It sounded almost like it was saying well done.",
+    "th": "ข้างหลังพวกเขา ภูเขาไฟพ่นควันออกมาเบาๆ ฟู่ ฟังเหมือนกำลังบอกว่า เก่งมาก"
+   },
+   {
+    "s": "narrator",
+    "en": "Pip looked back at the bridge. Coral’s strong leaves. His own sturdy branches. Otto’s tight knots.",
+    "th": "พิพหันกลับไปมองสะพาน ใบไม้แข็งแรงของคอรัล กิ่งไม้แข็งแรงของเขาเอง ปมแน่นๆ ของออตโต้"
+   },
+   {
+    "s": "pip",
+    "en": "“I couldn’t have built that alone,”",
+    "th": "“ถ้าผมทำคนเดียว ผมสร้างไม่ได้หรอก”"
+   },
+   {
+    "s": "narrator",
+    "en": "said Pip.",
+    "th": "พิพบอก"
+   },
+   {
+    "s": "pip",
+    "en": "“I didn’t have the leaves.”",
+    "th": "“ผมไม่มีใบไม้”"
+   },
+   {
+    "s": "coral",
+    "en": "“And I didn’t have the branches,”",
+    "th": "“ฉันก็ไม่มีกิ่งไม้”"
+   },
+   {
+    "s": "narrator",
+    "en": "said Coral.",
+    "th": "คอรัลบอก"
+   }
+  ],
+  [
+   {
+    "s": "otto",
+    "en": "“And I didn’t have any idea about anything,”",
+    "th": "“ส่วนผมก็คิดอะไรไม่ออกเลยสักอย่าง”"
+   },
+   {
+    "s": "narrator",
+    "en": "giggled Otto,",
+    "th": "ออตโต้หัวเราะคิกคัก"
+   },
+   {
+    "s": "otto",
+    "en": "“until I saw those two rocks!”",
+    "th": "“จนกระทั่งเห็นหินสองก้อนนั้นไง!”"
+   },
+   {
+    "s": "coral",
+    "en": "“You had the best idea,”",
+    "th": "“ออตโต้คิดได้ดีที่สุดเลย”"
+   },
+   {
+    "s": "narrator",
+    "en": "said Coral.",
+    "th": "คอรัลบอก"
+   },
+   {
+    "s": "coral",
+    "en": "“And Pip, you were very brave today.”",
+    "th": "“แล้วพิพ วันนี้เธอกล้าหาญมากนะ”"
+   },
+   {
+    "s": "pip",
+    "en": "“Brave?”",
+    "th": "“กล้าหาญเหรอ”"
+   },
+   {
+    "s": "narrator",
+    "en": "asked Pip.",
+    "th": "พิพถาม"
+   },
+   {
+    "s": "pip",
+    "en": "“But I didn’t jump over anything.”",
+    "th": "“แต่ผมไม่ได้กระโดดข้ามอะไรเลยนะ”"
+   },
+   {
+    "s": "coral",
+    "en": "“That’s why,”",
+    "th": "“นั่นแหละ”"
+   },
+   {
+    "s": "narrator",
+    "en": "said Coral.",
+    "th": "คอรัลบอก"
+   },
+   {
+    "s": "coral",
+    "en": "“You stopped and listened. That’s a different kind of brave.”",
+    "th": "“เธอหยุดแล้วก็ฟัง นั่นก็เป็นความกล้าหาญอีกแบบหนึ่ง”"
+   },
+   {
+    "s": "narrator",
+    "en": "Pip thought about that. It made him feel warm and proud inside, and not because of the volcano.",
+    "th": "พิพคิดเรื่องนี้ มันทำให้ข้างในใจเขารู้สึกอุ่นๆ และภูมิใจ ไม่ใช่เพราะภูเขาไฟหรอกนะ"
+   },
+   {
+    "s": "narrator",
+    "en": "Teamwork made a hard problem easy. Listening kept everyone safe.",
+    "th": "การทำงานเป็นทีม ทำให้ปัญหายากๆ กลายเป็นเรื่องง่าย การฟังกัน ทำให้ทุกคนปลอดภัย"
+   },
+   {
+    "s": "narrator",
+    "en": "Coral checked the map.",
+    "th": "คอรัลดูแผนที่"
+   },
+   {
+    "s": "coral",
+    "en": "“Next island, here we come,”",
+    "th": "“เกาะต่อไป เรามาแล้วนะ”"
+   },
+   {
+    "s": "narrator",
+    "en": "said Coral.",
+    "th": "คอรัลบอก"
+   },
+   {
+    "s": "narrator",
+    "en": "Lesson: Teamwork makes hard problems easier, so listen to each other and work safely.",
+    "th": "บทเรียน ทำงานเป็นทีม ปัญหายากๆ ก็ง่ายขึ้น เพราะฉะนั้น ฟังกันและกัน แล้วทำงานอย่างปลอดภัยนะ"
+   }
+  ]
+ ]
+}

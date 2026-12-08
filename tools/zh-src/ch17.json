@@ -1,0 +1,707 @@
+{
+ "chapter": 17,
+ "title": {
+  "en": "The Tug of War Challenge",
+  "th": "ชักเย่อ"
+ },
+ "pages": [
+  [
+   {
+    "s": "narrator",
+    "en": "For the second event, four demons came marching onto the field. They were carrying a very long, very thick rope over their shoulders. It was so long that it looked like a giant brown snake.",
+    "th": "การแข่งขันรายการที่สอง ปีศาจสี่ตนเดินแถวเข้ามาในสนาม พวกเขาแบกเชือกเส้นยาวเหยียดและหนามากไว้บนบ่า เชือกยาวมากจนดูเหมือนงูยักษ์สีน้ำตาลเลย"
+   },
+   {
+    "s": "narrator",
+    "en": "They laid it out across the field. Right in the middle of the rope, they tied a bright red ribbon. On the grass below it, they painted a white line.",
+    "th": "พวกเขาวางเชือกพาดยาวไปกลางสนาม ตรงกลางเชือกพอดี พวกเขาผูกริบบิ้นสีแดงสดไว้ แล้วบนพื้นหญ้าข้างใต้ ก็ทาเส้นสีขาวไว้หนึ่งเส้น"
+   },
+   {
+    "s": "parrot",
+    "en": "“The second event is the tug of war! Squawk!”",
+    "th": "“รายการที่สองคือชักเย่อ! แคว้ก!”"
+   },
+   {
+    "s": "narrator",
+    "en": "said Coach Parrot.",
+    "th": "โค้ชนกแก้วบอก"
+   },
+   {
+    "s": "otto",
+    "en": "“What is a tug of war?”",
+    "th": "“ชักเย่อคืออะไรเหรอ”"
+   },
+   {
+    "s": "narrator",
+    "en": "asked Otto.",
+    "th": "ออตโต้ถาม"
+   },
+   {
+    "s": "coral",
+    "en": "“Each team holds one end of the rope. Then everybody pulls. If you pull the red ribbon across the line to your side, you win,”",
+    "th": "“แต่ละทีมจับปลายเชือกคนละข้าง แล้วทุกคนก็ดึง ถ้าดึงริบบิ้นแดงข้ามเส้นมาฝั่งเราได้ เราก็ชนะ”"
+   },
+   {
+    "s": "narrator",
+    "en": "said Coral, reading her notes.",
+    "th": "คอรัลบอก พลางอ่านสมุดจดของเธอ"
+   }
+  ],
+  [
+   {
+    "s": "narrator",
+    "en": "Moku’s eyes lit up. He was the biggest one on the team. He was the strongest one too. He flexed his big arms and grinned a huge grin.",
+    "th": "ตาของโมกุเป็นประกาย เขาตัวใหญ่ที่สุดในทีม แล้วก็แข็งแรงที่สุดด้วย เขาเบ่งกล้ามแขนใหญ่ๆ แล้วยิ้มกว้างสุดๆ"
+   },
+   {
+    "s": "moku",
+    "en": "“This one is for me!”",
+    "th": "“อันนี้ของผมเลย!”"
+   },
+   {
+    "s": "narrator",
+    "en": "said Moku.",
+    "th": "โมกุบอก"
+   },
+   {
+    "s": "narrator",
+    "en": "It was the most words Moku had said all day. Everyone laughed.",
+    "th": "นี่เป็นครั้งที่โมกุพูดเยอะที่สุดทั้งวันเลย ทุกคนหัวเราะกันใหญ่"
+   },
+   {
+    "s": "narrator",
+    "en": "Moku picked up the end of the rope in one hand. It was heavy, but to Moku it felt like a piece of string.",
+    "th": "โมกุหยิบปลายเชือกขึ้นมาด้วยมือข้างเดียว เชือกหนักนะ แต่สำหรับโมกุ มันเบาเหมือนเส้นด้ายเส้นเดียว"
+   },
+   {
+    "s": "moku",
+    "en": "“I can pull it all by myself,”",
+    "th": "“ผมดึงคนเดียวก็ได้”"
+   },
+   {
+    "s": "narrator",
+    "en": "said Moku.",
+    "th": "โมกุบอก"
+   },
+   {
+    "s": "narrator",
+    "en": "On the other side, the strongest Island Guardians picked up their end. They did not look worried at all.",
+    "th": "อีกฝั่งหนึ่ง ผู้พิทักษ์เกาะที่แข็งแรงที่สุดก็หยิบปลายเชือกของพวกเขาขึ้นมา พวกเขาไม่ได้ดูกังวลเลยสักนิด"
+   }
+  ],
+  [
+   {
+    "s": "narrator",
+    "en": "Captain Bram walked over to Moku. He put a hand on Moku’s big arm.",
+    "th": "กัปตันแบรมเดินมาหาโมกุ แล้ววางมือบนแขนใหญ่ๆ ของโมกุ"
+   },
+   {
+    "s": "bram",
+    "en": "“Moku, you’re very strong. But one strong player can’t win alone. The whole team must pull together,”",
+    "th": "“โมกุ เธอแข็งแรงมาก แต่ผู้เล่นเก่งคนเดียวชนะเองไม่ได้หรอก ทั้งทีมต้องดึงไปด้วยกัน”"
+   },
+   {
+    "s": "narrator",
+    "en": "said Captain Bram.",
+    "th": "กัปตันแบรมบอก"
+   },
+   {
+    "s": "narrator",
+    "en": "Moku looked at the rope. Then he looked at the Island Guardians. There were lots of them, and they were all strong.",
+    "th": "โมกุมองเชือก แล้วก็มองไปที่ผู้พิทักษ์เกาะ พวกเขามีกันหลายคน และทุกคนก็แข็งแรงทั้งนั้น"
+   },
+   {
+    "s": "moku",
+    "en": "“Not alone?”",
+    "th": "“ไม่ใช่คนเดียวเหรอ”"
+   },
+   {
+    "s": "narrator",
+    "en": "asked Moku.",
+    "th": "โมกุถาม"
+   },
+   {
+    "s": "bram",
+    "en": "“Not alone. Together,”",
+    "th": "“ไม่ใช่คนเดียว ต้องไปด้วยกัน”"
+   },
+   {
+    "s": "narrator",
+    "en": "said Captain Bram.",
+    "th": "กัปตันแบรมบอก"
+   },
+   {
+    "s": "narrator",
+    "en": "Moku thought about it, slowly, the way he always did. He remembered the day he met his friends, when he was hiding all by himself. Being together was much better than being alone.",
+    "th": "โมกุค่อยๆ คิด ช้าๆ อย่างที่เขาทำเสมอ เขานึกถึงวันที่ได้เจอเพื่อนๆ ตอนที่เขาแอบซ่อนอยู่คนเดียว การได้อยู่ด้วยกันดีกว่าอยู่คนเดียวตั้งเยอะ"
+   },
+   {
+    "s": "moku",
+    "en": "“Together,”",
+    "th": "“ไปด้วยกัน”"
+   },
+   {
+    "s": "narrator",
+    "en": "said Moku, nodding.",
+    "th": "โมกุพูด พลางพยักหน้า"
+   }
+  ],
+  [
+   {
+    "s": "narrator",
+    "en": "So the whole team lined up along the rope. Pip stood at the front with his little legs planted firmly in the grass. Then came Coral, Otto, Nori, Sela, Kaia and Young Tom. Captain Bram and Moku stood at the very back, to be the anchor.",
+    "th": "แล้วทั้งทีมก็ยืนเรียงแถวไปตามเชือก พิพยืนอยู่หน้าสุด ขาเล็กๆ ของเขายันพื้นหญ้าไว้แน่น ต่อมาเป็นคอรัล ออตโต้ โนริ เซล่า ไคอา และทอมน้อย กัปตันแบรมกับโมกุยืนอยู่ท้ายสุด เป็นสมอเรือของทีม"
+   },
+   {
+    "s": "otto",
+    "en": "“What is an anchor?”",
+    "th": "“สมอเรือคืออะไรเหรอ”"
+   },
+   {
+    "s": "narrator",
+    "en": "asked Otto.",
+    "th": "ออตโต้ถาม"
+   },
+   {
+    "s": "coral",
+    "en": "“The anchor is the strong one at the back who holds everything steady, like the anchor on a boat,”",
+    "th": "“สมอเรือก็คือคนแข็งแรงที่อยู่ข้างหลัง คอยยึดทุกอย่างไว้ให้นิ่ง เหมือนสมอของเรือไง”"
+   },
+   {
+    "s": "narrator",
+    "en": "said Coral.",
+    "th": "คอรัลบอก"
+   },
+   {
+    "s": "narrator",
+    "en": "Brother Ansel did not hold the rope at all. He stood at the side with his hands ready, and a big smile. He had a special job.",
+    "th": "พี่แอนเซลไม่ได้จับเชือกเลย เขายืนอยู่ข้างๆ เตรียมมือไว้พร้อม แล้วยิ้มกว้าง เขามีหน้าที่พิเศษ"
+   },
+   {
+    "s": "ansel",
+    "en": "“I’ll keep the beat,”",
+    "th": "“พี่จะให้จังหวะเอง”"
+   },
+   {
+    "s": "narrator",
+    "en": "said Brother Ansel.",
+    "th": "พี่แอนเซลบอก"
+   }
+  ],
+  [
+   {
+    "s": "narrator",
+    "en": "Coach Parrot landed on a wooden post right in the middle of the field, beside the red ribbon.",
+    "th": "โค้ชนกแก้วบินลงมาเกาะเสาไม้ตรงกลางสนามพอดี ข้างๆ ริบบิ้นแดง"
+   },
+   {
+    "s": "parrot",
+    "en": "“Before we start, listen to the rules. Safety first! Squawk!”",
+    "th": "“ก่อนเริ่ม ฟังกติกาก่อนนะ ปลอดภัยไว้ก่อน! แคว้ก!”"
+   },
+   {
+    "s": "narrator",
+    "en": "said Coach Parrot.",
+    "th": "โค้ชนกแก้วบอก"
+   },
+   {
+    "s": "narrator",
+    "en": "She held up one green feather.",
+    "th": "เธอชูขนสีเขียวขึ้นมาหนึ่งเส้น"
+   },
+   {
+    "s": "parrot",
+    "en": "“Rule number one. Hold the rope safely, with your hands,”",
+    "th": "“กติกาข้อหนึ่ง จับเชือกให้ปลอดภัย ใช้มือจับ”"
+   },
+   {
+    "s": "narrator",
+    "en": "said Coach Parrot.",
+    "th": "โค้ชนกแก้วบอก"
+   },
+   {
+    "s": "narrator",
+    "en": "She held up two green feathers.",
+    "th": "เธอชูขนสีเขียวขึ้นมาสองเส้น"
+   },
+   {
+    "s": "parrot",
+    "en": "“Rule number two. Wait for the whistle. No pulling before the whistle!”",
+    "th": "“กติกาข้อสอง รอฟังเสียงนกหวีด ห้ามดึงก่อนนกหวีดดังนะ!”"
+   },
+   {
+    "s": "narrator",
+    "en": "said Coach Parrot.",
+    "th": "โค้ชนกแก้วบอก"
+   },
+   {
+    "s": "narrator",
+    "en": "She held up three green feathers.",
+    "th": "เธอชูขนสีเขียวขึ้นมาสามเส้น"
+   },
+   {
+    "s": "parrot",
+    "en": "“Rule number three. Pull together, as a team,”",
+    "th": "“กติกาข้อสาม ดึงไปพร้อมกัน เป็นทีมเดียวกัน”"
+   },
+   {
+    "s": "narrator",
+    "en": "said Coach Parrot.",
+    "th": "โค้ชนกแก้วบอก"
+   }
+  ],
+  [
+   {
+    "s": "narrator",
+    "en": "She held up four green feathers and looked very serious.",
+    "th": "เธอชูขนสีเขียวขึ้นมาสี่เส้น แล้วทำหน้าจริงจังมาก"
+   },
+   {
+    "s": "parrot",
+    "en": "“Rule number four. Never, ever wrap the rope around your hands or your body. That isn’t safe,”",
+    "th": "“กติกาข้อสี่ ห้ามพันเชือกรอบมือหรือรอบตัวเด็ดขาดเลยนะ แบบนั้นไม่ปลอดภัย”"
+   },
+   {
+    "s": "narrator",
+    "en": "said Coach Parrot.",
+    "th": "โค้ชนกแก้วบอก"
+   },
+   {
+    "s": "narrator",
+    "en": "Everybody looked down at their hands. Nobody had wrapped the rope. Good!",
+    "th": "ทุกคนก้มมองมือตัวเอง ไม่มีใครพันเชือกเลย ดีมาก!"
+   },
+   {
+    "s": "coral",
+    "en": "“Hold the rope safely. Wait for the whistle. Pull together. Never wrap the rope,”",
+    "th": "“จับเชือกให้ปลอดภัย รอนกหวีด ดึงพร้อมกัน ห้ามพันเชือก”"
+   },
+   {
+    "s": "narrator",
+    "en": "said Coral quietly, saying the rules again so that she would remember.",
+    "th": "คอรัลพูดเบาๆ ทวนกติกาอีกรอบ จะได้จำได้"
+   },
+   {
+    "s": "otto",
+    "en": "“Say it again, Coral, I forgot,”",
+    "th": "“พูดอีกทีสิคอรัล ผมลืมแล้ว”"
+   },
+   {
+    "s": "narrator",
+    "en": "whispered Otto.",
+    "th": "ออตโต้กระซิบ"
+   },
+   {
+    "s": "narrator",
+    "en": "Coral said the rules again, and this time Otto said them too, and then Nori, and then the whole team. Four rules, all together.",
+    "th": "คอรัลพูดกติกาอีกรอบ คราวนี้ออตโต้พูดตามด้วย แล้วก็โนริ แล้วก็ทั้งทีม กติกาสี่ข้อ พูดพร้อมกันหมดเลย"
+   },
+   {
+    "s": "narrator",
+    "en": "Coach Parrot looked pleased. She liked a team that listened.",
+    "th": "โค้ชนกแก้วดูพอใจมาก เธอชอบทีมที่รู้จักฟัง"
+   },
+   {
+    "s": "parrot",
+    "en": "“Teams, take your places!”",
+    "th": "“ทุกทีม เข้าประจำที่!”"
+   },
+   {
+    "s": "narrator",
+    "en": "squawked Coach Parrot.",
+    "th": "โค้ชนกแก้วร้องเสียงดัง"
+   }
+  ],
+  [
+   {
+    "s": "narrator",
+    "en": "Everyone held the rope. Everyone dug their feet into the grass. Everyone waited.",
+    "th": "ทุกคนจับเชือก ทุกคนจิกเท้าลงไปในพื้นหญ้า ทุกคนรอ"
+   },
+   {
+    "s": "narrator",
+    "en": "TWEET!",
+    "th": "ปรี๊ด!"
+   },
+   {
+    "s": "narrator",
+    "en": "The Island Guardians pulled with all their strength. They pulled so hard that their faces turned red. They grunted. UNNNGH!",
+    "th": "ผู้พิทักษ์เกาะดึงสุดแรงเกิด ดึงแรงจนหน้าแดงไปหมด พวกเขาครางฮึดฮัด อึ๊บบบ!"
+   },
+   {
+    "s": "narrator",
+    "en": "But there was a problem. Everybody was pulling at a different time.",
+    "th": "แต่มีปัญหาอยู่อย่างหนึ่ง ทุกคนดึงกันคนละจังหวะ"
+   },
+   {
+    "s": "narrator",
+    "en": "One athlete pulled. Then another athlete pulled. Then two more pulled. Then the first one stopped to take a breath. The rope went this way, then that way, then this way again. Their whole line wobbled like a jelly.",
+    "th": "นักกีฬาคนหนึ่งดึง แล้วอีกคนก็ดึง แล้วอีกสองคนก็ดึง แล้วคนแรกก็หยุดพักหายใจ เชือกไปทางนี้ แล้วไปทางโน้น แล้วกลับมาทางนี้อีก ทั้งแถวโยกไปโยกมาเหมือนวุ้นเลย"
+   },
+   {
+    "s": "suriya",
+    "en": "“Pull! Pull harder!”",
+    "th": "“ดึง! ดึงแรงๆ อีก!”"
+   },
+   {
+    "s": "narrator",
+    "en": "shouted Suriya.",
+    "th": "สุริยะตะโกน"
+   },
+   {
+    "s": "chandra",
+    "en": "“Which pull, brother? Now? Or now?”",
+    "th": "“ดึงตอนไหนล่ะพี่ ตอนนี้ หรือตอนนี้”"
+   },
+   {
+    "s": "narrator",
+    "en": "asked Chandra.",
+    "th": "จันทราถาม"
+   },
+   {
+    "s": "narrator",
+    "en": "The red ribbon jiggled back and forth over the white line. It could not decide which way to go. Wiggle, waggle, wiggle.",
+    "th": "ริบบิ้นแดงดุ๊กดิ๊กไปมาเหนือเส้นสีขาว มันตัดสินใจไม่ได้ว่าจะไปทางไหนดี ดุ๊กดิ๊ก ดุ๊กดิ๊ก ดุ๊กดิ๊ก"
+   }
+  ],
+  [
+   {
+    "s": "narrator",
+    "en": "On the Adventurers’ side, everybody was pulling hard too. Pip pulled with his hands. Coral pulled. Otto pulled with his tiny paws. Moku pulled at the back.",
+    "th": "ฝั่งนักผจญภัย ทุกคนก็ดึงสุดแรงเหมือนกัน พิพดึงด้วยมือ คอรัลดึง ออตโต้ดึงด้วยอุ้งมือเล็กๆ โมกุดึงอยู่ข้างหลัง"
+   },
+   {
+    "s": "narrator",
+    "en": "But it was not working very well either. The rope felt heavy and stuck, as if it were glued to the ground.",
+    "th": "แต่ก็ไม่ค่อยได้ผลเหมือนกัน เชือกหนักอึ้งและไม่ขยับ เหมือนถูกกาวติดไว้กับพื้น"
+   },
+   {
+    "s": "pip",
+    "en": "“It’s not moving!”",
+    "th": "“มันไม่ขยับเลย!”"
+   },
+   {
+    "s": "narrator",
+    "en": "said Pip.",
+    "th": "พิพบอก"
+   },
+   {
+    "s": "coral",
+    "en": "“We need to pull at the same time,”",
+    "th": "“เราต้องดึงพร้อมกันนะ”"
+   },
+   {
+    "s": "narrator",
+    "en": "said Coral.",
+    "th": "คอรัลบอก"
+   },
+   {
+    "s": "narrator",
+    "en": "Brother Ansel stepped up beside the team. He took a deep breath and raised his big hands, like a band leader about to start a song.",
+    "th": "พี่แอนเซลก้าวมายืนข้างๆ ทีม เขาสูดหายใจลึกๆ แล้วยกมือใหญ่ๆ ขึ้น เหมือนหัวหน้าวงดนตรีที่กำลังจะเริ่มเล่นเพลง"
+   }
+  ],
+  [
+   {
+    "s": "narrator",
+    "en": "Brother Ansel clapped his big hands in a slow, steady beat. CLAP. CLAP. CLAP.",
+    "th": "พี่แอนเซลปรบมือใหญ่ๆ เป็นจังหวะช้าๆ สม่ำเสมอ แปะ แปะ แปะ"
+   },
+   {
+    "s": "ansel",
+    "en": "“Listen to me, everyone. One, two, pull! One, two, pull!”",
+    "th": "“ฟังพี่นะทุกคน หนึ่ง สอง ดึง! หนึ่ง สอง ดึง!”"
+   },
+   {
+    "s": "narrator",
+    "en": "called Brother Ansel.",
+    "th": "พี่แอนเซลร้องบอก"
+   },
+   {
+    "s": "narrator",
+    "en": "The team listened. On one, they got ready. On two, they held tight. And on pull, everybody pulled at exactly the same time.",
+    "th": "ทีมตั้งใจฟัง พอนับหนึ่ง ก็เตรียมตัว พอนับสอง ก็จับให้แน่น แล้วพอบอกดึง ทุกคนก็ดึงพร้อมกันเป๊ะเลย"
+   },
+   {
+    "s": "ansel",
+    "en": "“One, two, pull!”",
+    "th": "“หนึ่ง สอง ดึง!”"
+   },
+   {
+    "s": "narrator",
+    "en": "called Brother Ansel.",
+    "th": "พี่แอนเซลร้องบอก"
+   },
+   {
+    "s": "narrator",
+    "en": "The rope moved. Just a little bit. The red ribbon gave a tiny wiggle.",
+    "th": "เชือกขยับแล้ว นิดเดียวเอง ริบบิ้นแดงกระดิกนิดหน่อย"
+   },
+   {
+    "s": "ansel",
+    "en": "“One, two, pull!”",
+    "th": "“หนึ่ง สอง ดึง!”"
+   },
+   {
+    "s": "narrator",
+    "en": "called Brother Ansel.",
+    "th": "พี่แอนเซลร้องบอก"
+   },
+   {
+    "s": "narrator",
+    "en": "The rope moved again. A little bit more. The red ribbon crept towards the Adventurers.",
+    "th": "เชือกขยับอีกแล้ว มากขึ้นอีกนิด ริบบิ้นแดงค่อยๆ คืบเข้ามาหานักผจญภัย"
+   },
+   {
+    "s": "all",
+    "en": "“One, two, pull!”",
+    "th": "“หนึ่ง สอง ดึง!”"
+   },
+   {
+    "s": "narrator",
+    "en": "shouted the whole team together.",
+    "th": "ทั้งทีมตะโกนพร้อมกัน"
+   }
+  ],
+  [
+   {
+    "s": "narrator",
+    "en": "Now everybody was saying it. Pip said it. Coral said it. Otto said it with a giggle. Nori said it softly. Moku said it slowly and pulled with careful strength at the back. It was like one big animal with lots of legs, all moving together.",
+    "th": "ตอนนี้ทุกคนพูดตามกันหมดแล้ว พิพก็พูด คอรัลก็พูด ออตโต้พูดไปหัวเราะคิกคักไป โนริพูดเบาๆ โมกุพูดช้าๆ และดึงอย่างระมัดระวังอยู่ข้างหลัง เหมือนสัตว์ตัวใหญ่ตัวเดียวที่มีขาเยอะแยะ ขยับไปพร้อมกันหมด"
+   },
+   {
+    "s": "narrator",
+    "en": "Slowly, slowly, the red ribbon slid across the white line. It slid all the way to the Adventurers’ side.",
+    "th": "ช้าๆ ช้าๆ ริบบิ้นแดงเลื่อนข้ามเส้นสีขาว เลื่อนมาจนถึงฝั่งนักผจญภัยเลย"
+   },
+   {
+    "s": "narrator",
+    "en": "TWEET! went Coach Parrot’s whistle.",
+    "th": "ปรี๊ด! เสียงนกหวีดของโค้ชนกแก้วดังขึ้น"
+   },
+   {
+    "s": "parrot",
+    "en": "“The Adventurers win the tug of war! Squawk!”",
+    "th": "“นักผจญภัยชนะชักเย่อ! แคว้ก!”"
+   },
+   {
+    "s": "narrator",
+    "en": "said Coach Parrot.",
+    "th": "โค้ชนกแก้วประกาศ"
+   },
+   {
+    "s": "narrator",
+    "en": "The team fell backwards onto the soft grass in a big happy pile. FLUMP! Then they jumped up cheering.",
+    "th": "ทั้งทีมล้มหงายหลังลงไปบนหญ้านุ่มๆ กองรวมกันอย่างมีความสุข ตุ้บ! แล้วก็กระโดดลุกขึ้นมาส่งเสียงเชียร์"
+   },
+   {
+    "s": "pip",
+    "en": "“Hooray! We did it together!”",
+    "th": "“เย้! เราทำได้ด้วยกัน!”"
+   },
+   {
+    "s": "narrator",
+    "en": "said Pip.",
+    "th": "พิพบอก"
+   }
+  ],
+  [
+   {
+    "s": "narrator",
+    "en": "Moku threw his big arms up in the air.",
+    "th": "โมกุชูแขนใหญ่ๆ ขึ้นฟ้า"
+   },
+   {
+    "s": "moku",
+    "en": "“We won! Hooray!”",
+    "th": "“เราชนะ! เย้!”"
+   },
+   {
+    "s": "narrator",
+    "en": "said Moku.",
+    "th": "โมกุบอก"
+   },
+   {
+    "s": "narrator",
+    "en": "But then Moku stopped cheering. He looked across the field. On the other side, one of the Island Guardian athletes had fallen down onto the grass. When the rope moved so quickly, she had slipped and landed on her bottom.",
+    "th": "แต่แล้วโมกุก็หยุดเชียร์ เขามองข้ามสนามไป อีกฝั่งหนึ่ง นักกีฬาผู้พิทักษ์เกาะคนหนึ่งล้มลงไปบนหญ้า ตอนที่เชือกขยับเร็วๆ เธอลื่นแล้วก้นจ้ำเบ้า"
+   },
+   {
+    "s": "narrator",
+    "en": "She was sitting very still, looking surprised.",
+    "th": "เธอนั่งนิ่งเลย ทำหน้าตกใจ"
+   },
+   {
+    "s": "narrator",
+    "en": "Moku did not wait at all. He walked across the field, THUMP, THUMP, THUMP. Then he knelt down beside her, very slowly and gently, so he would not frighten her.",
+    "th": "โมกุไม่รอเลยสักนิด เขาเดินข้ามสนามไป ตึง ตึง ตึง แล้วค่อยๆ คุกเข่าลงข้างๆ เธออย่างช้าๆ และเบามือ จะได้ไม่ทำให้เธอกลัว"
+   },
+   {
+    "s": "moku",
+    "en": "“Are you okay?”",
+    "th": "“เป็นอะไรไหม”"
+   },
+   {
+    "s": "narrator",
+    "en": "asked Moku softly.",
+    "th": "โมกุถามเบาๆ"
+   }
+  ],
+  [
+   {
+    "s": "narrator",
+    "en": "He held out one giant hand. The athlete looked at it. Then she put her small hand in his, and Moku helped her stand up.",
+    "th": "เขายื่นมือยักษ์ออกไปข้างหนึ่ง นักกีฬามองมือนั้น แล้วเธอก็วางมือเล็กๆ ลงบนมือเขา โมกุช่วยพยุงเธอให้ลุกขึ้นยืน"
+   },
+   {
+    "s": "narrator",
+    "en": "Coach Parrot fluttered over quickly.",
+    "th": "โค้ชนกแก้วรีบบินพึ่บพั่บมาทันที"
+   },
+   {
+    "s": "parrot",
+    "en": "“Let me check! Safety first! Any bumps? Any scrapes?”",
+    "th": "“ขอดูหน่อย! ปลอดภัยไว้ก่อน! ชนตรงไหนไหม ถลอกตรงไหนไหม”"
+   },
+   {
+    "s": "narrator",
+    "en": "asked Coach Parrot.",
+    "th": "โค้ชนกแก้วถาม"
+   },
+   {
+    "s": "narrator",
+    "en": "The athlete brushed the grass off her legs. She wiggled her arms. She wiggled her toes. She hopped on one foot.",
+    "th": "นักกีฬาปัดหญ้าออกจากขา เธอขยับแขน ขยับนิ้วเท้า แล้วกระโดดขาเดียว"
+   },
+   {
+    "s": "fallen_athlete",
+    "en": "“I’m all right. I just slipped. It didn’t hurt,”",
+    "th": "“ฉันไม่เป็นไร แค่ลื่นนิดเดียว ไม่เจ็บเลย”"
+   },
+   {
+    "s": "narrator",
+    "en": "said the athlete.",
+    "th": "นักกีฬาบอก"
+   },
+   {
+    "s": "parrot",
+    "en": "“Good, good. Safe and sound! Squawk!”",
+    "th": "“ดี ดีมาก ปลอดภัยหายห่วง! แคว้ก!”"
+   },
+   {
+    "s": "narrator",
+    "en": "said Coach Parrot.",
+    "th": "โค้ชนกแก้วบอก"
+   },
+   {
+    "s": "narrator",
+    "en": "Moku let out a big breath. He smiled a slow, happy smile. Behind him, his whole team had stopped cheering and were watching quietly.",
+    "th": "โมกุถอนหายใจเฮือกใหญ่ เขายิ้มช้าๆ อย่างมีความสุข ข้างหลังเขา ทั้งทีมหยุดเชียร์ และยืนดูอยู่เงียบๆ"
+   }
+  ],
+  [
+   {
+    "s": "narrator",
+    "en": "Chandra walked over to Moku. She bowed her head politely.",
+    "th": "จันทราเดินไปหาโมกุ เธอก้มหัวให้อย่างสุภาพ"
+   },
+   {
+    "s": "chandra",
+    "en": "“Thank you, Moku. You took care of our teammate,”",
+    "th": "“ขอบใจนะโมกุ ที่ช่วยดูแลเพื่อนร่วมทีมของเรา”"
+   },
+   {
+    "s": "narrator",
+    "en": "said Chandra.",
+    "th": "จันทราบอก"
+   },
+   {
+    "s": "narrator",
+    "en": "Suriya walked over too. He looked very puzzled. He put his hands on his hips and raised one eyebrow.",
+    "th": "สุริยะก็เดินมาด้วย เขาทำหน้างงมาก เขาเท้าสะเอว แล้วเลิกคิ้วขึ้นข้างหนึ่ง"
+   },
+   {
+    "s": "suriya",
+    "en": "“I don’t understand. You just won. You could have celebrated first,”",
+    "th": "“ข้าไม่เข้าใจ เจ้าเพิ่งชนะแท้ๆ จะฉลองก่อนก็ได้นี่”"
+   },
+   {
+    "s": "narrator",
+    "en": "said Suriya.",
+    "th": "สุริยะบอก"
+   },
+   {
+    "s": "narrator",
+    "en": "Moku thought about it for a long time. Everyone waited. Moku never rushed his words. Then he looked at the athlete, who was smiling now, and he answered.",
+    "th": "โมกุคิดอยู่นานมาก ทุกคนรอ โมกุไม่เคยรีบพูดเลย แล้วเขาก็มองไปที่นักกีฬาคนนั้น ตอนนี้เธอยิ้มแล้ว แล้วเขาก็ตอบ"
+   },
+   {
+    "s": "moku",
+    "en": "“I can celebrate after I know our friend is okay,”",
+    "th": "“ผมฉลองทีหลังได้ พอรู้ว่าเพื่อนของเราไม่เป็นไรแล้ว”"
+   },
+   {
+    "s": "narrator",
+    "en": "said Moku.",
+    "th": "โมกุบอก"
+   },
+   {
+    "s": "narrator",
+    "en": "Suriya was quiet. Our friend, Moku had said. Not our enemy. Not the other team. Our friend.",
+    "th": "สุริยะเงียบไป เพื่อนของเรา โมกุพูดแบบนี้ ไม่ใช่ศัตรูของเรา ไม่ใช่ทีมฝั่งโน้น แต่เป็นเพื่อนของเรา"
+   }
+  ],
+  [
+   {
+    "s": "suriya",
+    "en": "“Our friend,”",
+    "th": "“เพื่อนของเรา”"
+   },
+   {
+    "s": "narrator",
+    "en": "said Suriya, very quietly, to himself.",
+    "th": "สุริยะพูดกับตัวเองเบาๆ"
+   },
+   {
+    "s": "narrator",
+    "en": "Pip ran over and hugged Moku around his big leg.",
+    "th": "พิพวิ่งมากอดขาใหญ่ๆ ของโมกุไว้"
+   },
+   {
+    "s": "pip",
+    "en": "“That was the bravest thing all day,”",
+    "th": "“นั่นกล้าหาญที่สุดของวันนี้เลย”"
+   },
+   {
+    "s": "narrator",
+    "en": "said Pip.",
+    "th": "พิพบอก"
+   },
+   {
+    "s": "nori",
+    "en": "“Strong arms are good. A strong heart is even better,”",
+    "th": "“แขนแข็งแรงก็ดีนะ แต่ใจที่แข็งแรงดียิ่งกว่าอีก”"
+   },
+   {
+    "s": "narrator",
+    "en": "said Nori softly.",
+    "th": "โนริพูดเบาๆ"
+   },
+   {
+    "s": "narrator",
+    "en": "Coach Parrot flew up and hung a second shiny shell on the Adventurers’ side of the scoreboard. The crowd clapped. But this time, they clapped the loudest for Moku. Even the Island Guardians clapped for him.",
+    "th": "โค้ชนกแก้วบินขึ้นไปแขวนเปลือกหอยแวววาวอันที่สองไว้ฝั่งนักผจญภัยบนกระดานคะแนน ผู้ชมปรบมือ แต่ครั้งนี้ พวกเขาปรบมือดังที่สุดให้โมกุ แม้แต่ผู้พิทักษ์เกาะก็ปรบมือให้เขาด้วย"
+   },
+   {
+    "s": "narrator",
+    "en": "Moku’s cheeks turned pink. He did not know what to say. So he just waved, very slowly, to everyone.",
+    "th": "แก้มของโมกุแดงเป็นสีชมพู เขาไม่รู้จะพูดอะไรดี เขาก็เลยโบกมือให้ทุกคน ช้าๆ"
+   },
+   {
+    "s": "narrator",
+    "en": "Lesson: Strength is best when guided by teamwork, care, and self control.",
+    "th": "บทเรียน ความแข็งแรงจะดีที่สุด เมื่อมาพร้อมกับการทำงานเป็นทีม ความใส่ใจ และการรู้จักควบคุมตัวเอง"
+   }
+  ]
+ ]
+}

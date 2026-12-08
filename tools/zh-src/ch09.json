@@ -1,0 +1,932 @@
+{
+ "chapter": 9,
+ "title": {
+  "en": "The Island of Wisdom and General Pajinko",
+  "th": "เกาะแห่งปัญญากับนายพลปาจิงโกะ"
+ },
+ "pages": [
+  [
+   {
+    "s": "narrator",
+    "en": "At last, at the very end of the Silver Ribbon, the five friends reached the seventh island.",
+    "th": "ในที่สุด ที่ปลายสุดของสายริบบิ้นเงิน เพื่อนทั้งห้าก็มาถึงเกาะที่เจ็ด"
+   },
+   {
+    "s": "narrator",
+    "en": "Pip stepped ashore. Pop! Coral landed beside him on two feet. They all climbed a tall cliff to look around.",
+    "th": "พิพก้าวขึ้นฝั่ง ป๊อก! คอรัลลงมายืนสองขาข้างๆ เขา ทุกคนปีนขึ้นหน้าผาสูงเพื่อมองไปรอบๆ"
+   },
+   {
+    "s": "pip",
+    "en": "“Wow,”",
+    "th": "“ว้าว”"
+   },
+   {
+    "s": "narrator",
+    "en": "said Pip.",
+    "th": "พิพพูด"
+   },
+   {
+    "s": "pip",
+    "en": "“This island has everything!”",
+    "th": "“เกาะนี้มีครบทุกอย่างเลย!”"
+   },
+   {
+    "s": "narrator",
+    "en": "He was right. The seventh island was not like any other. It had different climates in different places, almost like seven islands squeezed into one.",
+    "th": "พิพพูดถูก เกาะที่เจ็ดไม่เหมือนเกาะไหนเลย แต่ละที่มีอากาศไม่เหมือนกัน เหมือนเอาเจ็ดเกาะมาบีบรวมกันเป็นเกาะเดียว"
+   },
+   {
+    "s": "narrator",
+    "en": "Up in the north, there were snowy white mountains. Over in the west, there was a hot golden desert with sand dunes. Down in the south were quiet green plains with little farms. And far, far away in the east, the land was misty and hard to see.",
+    "th": "ทางเหนือขึ้นไป มีภูเขาหิมะขาวโพลน ทางตะวันตก มีทะเลทรายสีทองร้อนๆ กับเนินทราย ทางใต้ลงไป มีทุ่งหญ้าเขียวๆ เงียบสงบ กับฟาร์มเล็กๆ และไกล ไกล ทางตะวันออก แผ่นดินเต็มไปด้วยหมอก มองเห็นได้ยาก"
+   },
+   {
+    "s": "narrator",
+    "en": "In the north western part of the island stood a shining city with tall towers and colourful flags.",
+    "th": "ทางตะวันตกเฉียงเหนือของเกาะ มีเมืองที่ส่องประกายเมืองหนึ่ง มีหอคอยสูงๆ และธงหลากสี"
+   }
+  ],
+  [
+   {
+    "s": "coral",
+    "en": "“That’s where the King and Queen of Wisdom stay, in the Kingdom of Lumina,”",
+    "th": "“นั่นคือที่อยู่ของราชาและราชินีแห่งปัญญา ในอาณาจักรลูมินา”"
+   },
+   {
+    "s": "narrator",
+    "en": "said Coral, reading the map.",
+    "th": "คอรัลพูด พลางอ่านแผนที่"
+   },
+   {
+    "s": "narrator",
+    "en": "Coral unrolled the treasure map. The big red cross was right here, on the seventh island.",
+    "th": "คอรัลคลี่แผนที่ขุมทรัพย์ออก กากบาทสีแดงอันใหญ่อยู่ตรงนี้เลย บนเกาะที่เจ็ด"
+   },
+   {
+    "s": "coral",
+    "en": "“The treasure is here somewhere,”",
+    "th": "“ขุมทรัพย์อยู่ที่ไหนสักแห่งบนเกาะนี้”"
+   },
+   {
+    "s": "narrator",
+    "en": "said Coral.",
+    "th": "คอรัลบอก"
+   },
+   {
+    "s": "coral",
+    "en": "“But the map doesn’t show exactly where.”",
+    "th": "“แต่แผนที่ไม่ได้บอกว่าอยู่ตรงไหนเป๊ะๆ”"
+   },
+   {
+    "s": "otto",
+    "en": "“Then how do we find it?”",
+    "th": "“แล้วเราจะหาเจอได้ยังไงล่ะ”"
+   },
+   {
+    "s": "narrator",
+    "en": "asked Otto.",
+    "th": "ออตโต้ถาม"
+   },
+   {
+    "s": "narrator",
+    "en": "Moku pointed slowly with his big finger. Walking up the path towards them was someone in a long blue robe.",
+    "th": "โมกุใช้นิ้วใหญ่ๆ ชี้ไปช้าๆ มีใครคนหนึ่งใส่เสื้อคลุมยาวสีฟ้า กำลังเดินขึ้นทางมาหาพวกเขา"
+   },
+   {
+    "s": "moku",
+    "en": "“Someone,”",
+    "th": "“มีคน”"
+   },
+   {
+    "s": "narrator",
+    "en": "said Moku,",
+    "th": "โมกุบอก"
+   },
+   {
+    "s": "moku",
+    "en": "“is coming.”",
+    "th": "“กำลังมา”"
+   }
+  ],
+  [
+   {
+    "s": "narrator",
+    "en": "The person walking up the path was very old and very calm. He had a long silver beard, round glasses and a flowing blue robe with little stars sewn on it. He carried a wooden staff, and he walked slowly, as if he had all the time in the world.",
+    "th": "คนที่เดินขึ้นทางมานั้นแก่มาก และใจเย็นมาก เขามีเคราสีเงินยาวๆ ใส่แว่นตากลม และใส่เสื้อคลุมยาวสีฟ้าพลิ้วๆ ที่ปักรูปดาวดวงเล็กๆ ไว้ เขาถือไม้เท้าไม้ และเดินช้าๆ เหมือนมีเวลาเหลือเฟือ"
+   },
+   {
+    "s": "narrator",
+    "en": "There, they met a wise philosopher.",
+    "th": "ตรงนั้นเอง พวกเขาได้พบกับนักปราชญ์ผู้ฉลาด"
+   },
+   {
+    "s": "pip",
+    "en": "“Hello,”",
+    "th": "“สวัสดีครับ”"
+   },
+   {
+    "s": "narrator",
+    "en": "said Pip.",
+    "th": "พิพพูด"
+   },
+   {
+    "s": "pip",
+    "en": "“Who are you?”",
+    "th": "“คุณเป็นใครครับ”"
+   },
+   {
+    "s": "philosopher",
+    "en": "“I am the Philosopher,”",
+    "th": "“ข้าคือท่านนักปราชญ์”"
+   },
+   {
+    "s": "narrator",
+    "en": "he said in a calm, deep voice.",
+    "th": "เขาพูดด้วยเสียงทุ้ม ใจเย็น"
+   },
+   {
+    "s": "philosopher",
+    "en": "“A philosopher is someone who loves to think about big questions. Like, what makes a good friend? And why is the sky blue?”",
+    "th": "“นักปราชญ์คือคนที่ชอบคิดเรื่องใหญ่ๆ อย่างเช่น เพื่อนที่ดีเป็นยังไง แล้วทำไมท้องฟ้าถึงเป็นสีฟ้า”"
+   },
+   {
+    "s": "otto",
+    "en": "“Why is the sky blue?”",
+    "th": "“ทำไมท้องฟ้าถึงเป็นสีฟ้าล่ะครับ”"
+   },
+   {
+    "s": "narrator",
+    "en": "asked Otto.",
+    "th": "ออตโต้ถาม"
+   }
+  ],
+  [
+   {
+    "s": "philosopher",
+    "en": "“Ah,”",
+    "th": "“อ้า”"
+   },
+   {
+    "s": "narrator",
+    "en": "said the Philosopher, smiling.",
+    "th": "ท่านนักปราชญ์พูด พลางยิ้ม"
+   },
+   {
+    "s": "philosopher",
+    "en": "“That is a question for another day.”",
+    "th": "“นั่นเป็นคำถามไว้คุยกันวันหลังนะ”"
+   },
+   {
+    "s": "narrator",
+    "en": "The Philosopher looked at the group very carefully. He looked at Pip’s brave face and Coral’s careful eyes. He looked at Otto’s coconut and Nori’s purple scarf. He smiled at Moku.",
+    "th": "ท่านนักปราชญ์มองทุกคนอย่างละเอียด ท่านมองหน้ากล้าหาญของพิพ กับดวงตาที่รอบคอบของคอรัล ท่านมองลูกมะพร้าวของออตโต้ กับผ้าพันคอสีม่วงของโนริ แล้วท่านก็ยิ้มให้โมกุ"
+   },
+   {
+    "s": "philosopher",
+    "en": "“So, you are the adventurers searching for the legendary treasure?”",
+    "th": "“เด็กๆ คือนักผจญภัยที่ตามหาขุมทรัพย์ในตำนานสินะ”"
+   },
+   {
+    "s": "narrator",
+    "en": "said the Philosopher.",
+    "th": "ท่านนักปราชญ์พูด"
+   },
+   {
+    "s": "pip",
+    "en": "“Yes!”",
+    "th": "“ใช่ครับ!”"
+   },
+   {
+    "s": "narrator",
+    "en": "Pip replied.",
+    "th": "พิพตอบ"
+   },
+   {
+    "s": "philosopher",
+    "en": "“Hmm,”",
+    "th": "“อืม”"
+   },
+   {
+    "s": "narrator",
+    "en": "said the Philosopher.",
+    "th": "ท่านนักปราชญ์พูด"
+   },
+   {
+    "s": "narrator",
+    "en": "He stroked his long beard.",
+    "th": "ท่านลูบเครายาวๆ ของท่าน"
+   },
+   {
+    "s": "philosopher",
+    "en": "“Many have come looking for it. Few have been ready,”",
+    "th": "“มีหลายคนมาตามหามัน แต่มีไม่กี่คนที่พร้อมจริงๆ”"
+   },
+   {
+    "s": "narrator",
+    "en": "said the Philosopher.",
+    "th": "ท่านนักปราชญ์พูด"
+   },
+   {
+    "s": "pip",
+    "en": "“We’re ready,”",
+    "th": "“พวกเราพร้อมครับ”"
+   },
+   {
+    "s": "narrator",
+    "en": "said Pip.",
+    "th": "พิพบอก"
+   },
+   {
+    "s": "narrator",
+    "en": "Then he thought for a second.",
+    "th": "แล้วเขาก็คิดอยู่แป๊บหนึ่ง"
+   },
+   {
+    "s": "pip",
+    "en": "“I think we’re ready,”",
+    "th": "“ผมว่าพวกเราพร้อมนะครับ”"
+   },
+   {
+    "s": "narrator",
+    "en": "said Pip.",
+    "th": "พิพบอก"
+   },
+   {
+    "s": "narrator",
+    "en": "The Philosopher chuckled softly.",
+    "th": "ท่านนักปราชญ์หัวเราะหึๆ เบาๆ"
+   }
+  ],
+  [
+   {
+    "s": "narrator",
+    "en": "The Philosopher drew a big circle in the sand with the end of his staff.",
+    "th": "ท่านนักปราชญ์ใช้ปลายไม้เท้าวาดวงกลมใหญ่ลงบนทราย"
+   },
+   {
+    "s": "narrator",
+    "en": "The Philosopher explained,",
+    "th": "ท่านนักปราชญ์อธิบายว่า"
+   },
+   {
+    "s": "philosopher",
+    "en": "“The treasure is kept safe in the kingdom. The King and Queen will only show it to adventurers who have faced the four Demon Generals and the Demon King.”",
+    "th": "“ขุมทรัพย์ถูกเก็บรักษาไว้อย่างปลอดภัยในอาณาจักร ราชาและราชินีจะให้ดูขุมทรัพย์ เฉพาะนักผจญภัยที่ได้เผชิญหน้ากับนายพลปีศาจทั้งสี่ และราชาปีศาจมาแล้วเท่านั้น”"
+   },
+   {
+    "s": "narrator",
+    "en": "He drew four little faces around the circle.",
+    "th": "ท่านวาดหน้าเล็กๆ สี่หน้ารอบวงกลม"
+   },
+   {
+    "s": "philosopher",
+    "en": "“One guards the north of the island, one the east, one the west and one the south,”",
+    "th": "“นายพลคนหนึ่งเฝ้าทางเหนือของเกาะ คนหนึ่งเฝ้าทางตะวันออก คนหนึ่งเฝ้าทางตะวันตก และอีกคนเฝ้าทางใต้”"
+   },
+   {
+    "s": "narrator",
+    "en": "said the Philosopher.",
+    "th": "ท่านนักปราชญ์พูด"
+   },
+   {
+    "s": "philosopher",
+    "en": "“The Demon King lives far away in the east.”",
+    "th": "“ราชาปีศาจอาศัยอยู่ไกลออกไปทางตะวันออก”"
+   },
+   {
+    "s": "narrator",
+    "en": "He drew a little crown on the eastern edge of the circle.",
+    "th": "ท่านวาดมงกุฎเล็กๆ ไว้ที่ขอบวงกลมทางตะวันออก"
+   },
+   {
+    "s": "philosopher",
+    "en": "“If you wish to see the treasure, you must defeat the four generals and then face the Demon King,”",
+    "th": "“ถ้าอยากเห็นขุมทรัพย์ เด็กๆ ต้องชนะนายพลทั้งสี่ แล้วไปเผชิญหน้ากับราชาปีศาจ”"
+   },
+   {
+    "s": "narrator",
+    "en": "said the Philosopher.",
+    "th": "ท่านนักปราชญ์พูด"
+   }
+  ],
+  [
+   {
+    "s": "narrator",
+    "en": "The friends looked at each other.",
+    "th": "เพื่อนๆ หันมามองหน้ากัน"
+   },
+   {
+    "s": "narrator",
+    "en": "Otto’s coconut wobbled in his paws. Nori held his scarf tight. Moku looked at his feet. Coral looked at Pip. Pip looked at Coral.",
+    "th": "ลูกมะพร้าวของออตโต้โยกเยกอยู่ในอุ้งมือ โนริจับผ้าพันคอไว้แน่น โมกุก้มมองเท้าตัวเอง คอรัลมองพิพ พิพมองคอรัล"
+   },
+   {
+    "s": "narrator",
+    "en": "They were nervous, but determined.",
+    "th": "พวกเขาตื่นเต้นกังวล แต่ก็ตั้งใจแน่วแน่"
+   },
+   {
+    "s": "narrator",
+    "en": "Pip remembered his parents’ last rule. Never give up when facing a challenge.",
+    "th": "พิพนึกถึงกฎข้อสุดท้ายของพ่อแม่ เจอเรื่องยากเมื่อไร อย่ายอมแพ้"
+   },
+   {
+    "s": "pip",
+    "en": "“We came all this way,”",
+    "th": "“เรามาไกลขนาดนี้แล้ว”"
+   },
+   {
+    "s": "narrator",
+    "en": "said Pip.",
+    "th": "พิพพูด"
+   },
+   {
+    "s": "pip",
+    "en": "“Six islands. We can’t stop now.”",
+    "th": "“ตั้งหกเกาะ เราจะหยุดตอนนี้ไม่ได้”"
+   },
+   {
+    "s": "coral",
+    "en": "“And we’re together,”",
+    "th": "“แล้วเราก็อยู่ด้วยกัน”"
+   },
+   {
+    "s": "narrator",
+    "en": "said Coral.",
+    "th": "คอรัลบอก"
+   },
+   {
+    "s": "nori",
+    "en": "“All five of us,”",
+    "th": "“พวกเราทั้งห้าคนเลยครับ”"
+   },
+   {
+    "s": "narrator",
+    "en": "said Nori softly.",
+    "th": "โนริพูดเบาๆ"
+   },
+   {
+    "s": "all",
+    "en": "“We will try our best!”",
+    "th": "“เราจะพยายามให้ดีที่สุด!”"
+   },
+   {
+    "s": "narrator",
+    "en": "they said, all together.",
+    "th": "ทุกคนพูดพร้อมกัน"
+   },
+   {
+    "s": "narrator",
+    "en": "The Philosopher smiled.",
+    "th": "ท่านนักปราชญ์ยิ้ม"
+   },
+   {
+    "s": "philosopher",
+    "en": "“Then go north first. And stay warm,”",
+    "th": "“งั้นไปทางเหนือก่อน แล้วก็อย่าให้ตัวเย็นนะ”"
+   },
+   {
+    "s": "narrator",
+    "en": "said the Philosopher.",
+    "th": "ท่านนักปราชญ์พูด"
+   }
+  ],
+  [
+   {
+    "s": "narrator",
+    "en": "The friends walked north. The green grass became frosty. The frosty grass became white snow. The snow got deeper, and deeper, and deeper.",
+    "th": "เพื่อนๆ เดินไปทางเหนือ หญ้าเขียวๆ เริ่มมีน้ำค้างแข็ง หญ้าที่มีน้ำค้างแข็งกลายเป็นหิมะขาว หิมะลึกขึ้น ลึกขึ้น ลึกขึ้นเรื่อยๆ"
+   },
+   {
+    "s": "narrator",
+    "en": "Pip buttoned his teal coat. Coral pulled her plum hood snug around her ears.",
+    "th": "พิพติดกระดุมเสื้อโค้ทสีเขียวอมฟ้าของเขา คอรัลดึงหมวกฮู้ดสีม่วงเข้มของเธอให้คลุมหูแน่นๆ"
+   },
+   {
+    "s": "narrator",
+    "en": "This was the northern, freezing part of the island.",
+    "th": "ที่นี่คือทางเหนือของเกาะ ส่วนที่หนาวเหน็บ"
+   },
+   {
+    "s": "narrator",
+    "en": "The first Demon General was Pajinko. He controlled the cold and could make everything very, very cold.",
+    "th": "นายพลปีศาจคนแรกคือปาจิงโกะ เขาควบคุมความหนาวได้ และทำให้ทุกอย่างหนาว หนาว มากๆ ได้"
+   },
+   {
+    "s": "narrator",
+    "en": "Whoosh! A freezing wind blew. Snowflakes swirled all around them.",
+    "th": "วู้ว! ลมเย็นเฉียบพัดมา เกล็ดหิมะหมุนวนไปรอบตัวพวกเขา"
+   },
+   {
+    "s": "narrator",
+    "en": "The friends began to feel very cold. Their noses went pink. Their teeth went chatter, chatter, chatter. Little icicles grew on the ends of Pip’s brown hair.",
+    "th": "เพื่อนๆ เริ่มรู้สึกหนาวมาก จมูกกลายเป็นสีชมพู ฟันกระทบกัน กึก กึก กึก มีแท่งน้ำแข็งเล็กๆ งอกออกมาที่ปลายผมสีน้ำตาลของพิพ"
+   },
+   {
+    "s": "pip",
+    "en": "“BRRR! I’m freezing!”",
+    "th": "“บรื๋อ! ผมหนาวจะแย่แล้ว!”"
+   },
+   {
+    "s": "narrator",
+    "en": "Pip said.",
+    "th": "พิพพูด"
+   },
+   {
+    "s": "otto",
+    "en": "“My fur is frozen stiff!”",
+    "th": "“ขนของผมแข็งเป็นน้ำแข็งเลย!”"
+   },
+   {
+    "s": "narrator",
+    "en": "said Otto.",
+    "th": "ออตโต้พูด"
+   },
+   {
+    "s": "otto",
+    "en": "“I’m an otter ice lolly!”",
+    "th": "“ผมกลายเป็นไอติมแท่งรสนากไปแล้ว!”"
+   }
+  ],
+  [
+   {
+    "s": "nori",
+    "en": "“We need to stay warm,”",
+    "th": "“เราต้องทำให้ตัวอุ่นไว้ครับ”"
+   },
+   {
+    "s": "narrator",
+    "en": "Nori replied.",
+    "th": "โนริตอบ"
+   },
+   {
+    "s": "narrator",
+    "en": "Nori was a penguin, so he knew all about cold. He was the only one smiling.",
+    "th": "โนริเป็นเพนกวิน เขาเลยรู้เรื่องความหนาวดีที่สุด เขาเป็นคนเดียวที่ยังยิ้มอยู่"
+   },
+   {
+    "s": "nori",
+    "en": "“Penguins have a trick,”",
+    "th": "“เพนกวินมีเคล็ดลับนะครับ”"
+   },
+   {
+    "s": "narrator",
+    "en": "said Nori softly.",
+    "th": "โนริพูดเบาๆ"
+   },
+   {
+    "s": "nori",
+    "en": "“When it’s very cold, we huddle together. Everyone in a circle, close, close, close. Then we take turns in the middle.”",
+    "th": "“เวลาหนาวมากๆ เราจะเบียดกันไว้ ทุกคนยืนเป็นวงกลม ชิดๆ ชิดๆ ชิดๆ แล้วก็ผลัดกันเข้าไปอยู่ตรงกลาง”"
+   },
+   {
+    "s": "narrator",
+    "en": "So the friends huddled together, all squished up. Moku wrapped his big arms around everyone like a warm blanket. Nori took off his purple scarf and wrapped it around Otto’s frozen ears.",
+    "th": "เพื่อนๆ จึงเบียดกันไว้ อัดกันแน่นเลย โมกุใช้แขนใหญ่ๆ โอบทุกคนไว้ เหมือนผ้าห่มอุ่นๆ โนริถอดผ้าพันคอสีม่วงของเขา แล้วพันรอบหูที่แข็งเป็นน้ำแข็งของออตโต้"
+   },
+   {
+    "s": "otto",
+    "en": "“But it’s your grandma’s scarf,”",
+    "th": "“แต่นี่ผ้าพันคอของคุณยายนายนะ”"
+   },
+   {
+    "s": "narrator",
+    "en": "said Otto.",
+    "th": "ออตโต้บอก"
+   },
+   {
+    "s": "nori",
+    "en": "“Grandma says scarves are for sharing,”",
+    "th": "“คุณยายบอกว่า ผ้าพันคอมีไว้แบ่งกันครับ”"
+   },
+   {
+    "s": "narrator",
+    "en": "said Nori.",
+    "th": "โนริตอบ"
+   },
+   {
+    "s": "narrator",
+    "en": "Slowly, everyone felt a little bit warmer.",
+    "th": "ทุกคนค่อยๆ รู้สึกอุ่นขึ้นทีละนิด"
+   }
+  ],
+  [
+   {
+    "s": "narrator",
+    "en": "Through the snow, the friends saw a big castle made of ice. And standing at the door was the first Demon General.",
+    "th": "ผ่านหิมะไป เพื่อนๆ เห็นปราสาทน้ำแข็งหลังใหญ่ และที่ยืนอยู่หน้าประตู คือนายพลปีศาจคนแรก"
+   },
+   {
+    "s": "narrator",
+    "en": "Pajinko was round and fluffy and white, like a giant snowball with arms. He had a little blue crown, a curly icicle moustache and a very red nose.",
+    "th": "ปาจิงโกะตัวกลม ขนฟู สีขาว เหมือนก้อนหิมะยักษ์ที่มีแขน เขาใส่มงกุฎสีฟ้าเล็กๆ มีหนวดเป็นแท่งน้ำแข็งม้วนๆ และจมูกแดงแจ๋"
+   },
+   {
+    "s": "pajinko",
+    "en": "“Ah ha!”",
+    "th": "“อ้าฮ่า!”"
+   },
+   {
+    "s": "narrator",
+    "en": "said Pajinko.",
+    "th": "ปาจิงโกะพูด"
+   },
+   {
+    "s": "pajinko",
+    "en": "“Visitors! I am Pajinko, the Demon General of the North! The coldest, iciest, frostiest general of all!”",
+    "th": "“มีแขกมาเยี่ยม! ข้าคือปาจิงโกะ นายพลปีศาจแห่งทิศเหนือ! นายพลที่หนาวที่สุด เย็นที่สุด เป็นน้ำแข็งที่สุดในบรรดานายพลทั้งหมด!”"
+   },
+   {
+    "s": "narrator",
+    "en": "Then he sneezed.",
+    "th": "แล้วเขาก็จาม"
+   },
+   {
+    "s": "pajinko",
+    "en": "“AH... AH... AH CHOO!”",
+    "th": "“ฮ้า... ฮ้า... ฮัดเช้ย!”"
+   },
+   {
+    "s": "narrator",
+    "en": "sneezed Pajinko.",
+    "th": "ปาจิงโกะจาม"
+   },
+   {
+    "s": "narrator",
+    "en": "A big puff of snowflakes flew out and covered Otto from head to tail.",
+    "th": "เกล็ดหิมะฟุ้งออกมาก้อนใหญ่ ปลิวไปทับออตโต้ตั้งแต่หัวจรดหาง"
+   },
+   {
+    "s": "otto",
+    "en": "“Hee hee,”",
+    "th": "“ฮิ ฮิ”"
+   },
+   {
+    "s": "narrator",
+    "en": "giggled Otto from inside the snow.",
+    "th": "ออตโต้หัวเราะคิกคักอยู่ในกองหิมะ"
+   },
+   {
+    "s": "otto",
+    "en": "“Bless you!”",
+    "th": "“ขอให้หายไวๆ นะ!”"
+   }
+  ],
+  [
+   {
+    "s": "pajinko",
+    "en": "“Thank you,”",
+    "th": "“ขอบใจ”"
+   },
+   {
+    "s": "narrator",
+    "en": "said Pajinko, wiping his nose.",
+    "th": "ปาจิงโกะพูด พลางเช็ดจมูก"
+   },
+   {
+    "s": "pajinko",
+    "en": "“Now! To pass, you must solve my puzzle!”",
+    "th": "“เอาล่ะ! ถ้าอยากผ่านไป เจ้าต้องไขปริศนาของข้าให้ได้!”"
+   },
+   {
+    "s": "narrator",
+    "en": "He pointed to a big wall made of ice blocks. Each block had a picture carved on it. Fish, snowflake, fish, snowflake, fish, snowflake. But at the end of the wall, there was a gap with three empty spaces. And on the ground lay a pile of heavy ice blocks with different pictures.",
+    "th": "เขาชี้ไปที่กำแพงใหญ่ที่ทำจากก้อนน้ำแข็ง แต่ละก้อนมีรูปแกะสลักไว้ ปลา เกล็ดหิมะ ปลา เกล็ดหิมะ ปลา เกล็ดหิมะ แต่ที่ปลายกำแพงมีช่องว่างอยู่สามช่อง และบนพื้นมีก้อนน้ำแข็งหนักๆ กองอยู่ แต่ละก้อนมีรูปไม่เหมือนกัน"
+   },
+   {
+    "s": "pajinko",
+    "en": "“Fill the gap with the right blocks,”",
+    "th": "“เอาก้อนที่ถูกต้องไปใส่ในช่องว่าง”"
+   },
+   {
+    "s": "narrator",
+    "en": "said Pajinko,",
+    "th": "ปาจิงโกะบอก"
+   },
+   {
+    "s": "pajinko",
+    "en": "“and the door will open. Choose the wrong blocks, and it will get even colder! Mwah ha ha! Ah choo!”",
+    "th": "“แล้วประตูจะเปิด ถ้าเลือกผิด อากาศจะยิ่งหนาวขึ้นไปอีก! มัวฮ่าฮ่าฮ่า! ฮัดเช้ย!”"
+   },
+   {
+    "s": "narrator",
+    "en": "Pajinko challenged them with a difficult puzzle.",
+    "th": "ปาจิงโกะท้าให้พวกเขาไขปริศนาที่ยากมาก"
+   }
+  ],
+  [
+   {
+    "s": "narrator",
+    "en": "Pip ran to the pile and slid a block with a star on it across the ice.",
+    "th": "พิพวิ่งไปที่กองก้อนน้ำแข็ง แล้วไถก้อนที่มีรูปดาวไปบนน้ำแข็ง"
+   },
+   {
+    "s": "pip",
+    "en": "“This one is pretty!”",
+    "th": "“ก้อนนี้สวยดี!”"
+   },
+   {
+    "s": "narrator",
+    "en": "said Pip.",
+    "th": "พิพบอก"
+   },
+   {
+    "s": "pip",
+    "en": "“Let’s put it in!”",
+    "th": "“ใส่ก้อนนี้เลย!”"
+   },
+   {
+    "s": "narrator",
+    "en": "He pushed it into the gap. Whoosh! The wind blew colder. Brrr!",
+    "th": "เขาดันมันเข้าไปในช่อง วู้ว! ลมพัดมาหนาวกว่าเดิม บรื๋อ!"
+   },
+   {
+    "s": "pip",
+    "en": "“Oops,”",
+    "th": "“อุ๊ย”"
+   },
+   {
+    "s": "narrator",
+    "en": "said Pip.",
+    "th": "พิพพูด"
+   },
+   {
+    "s": "pip",
+    "en": "“I rushed again.”",
+    "th": "“ผมรีบอีกแล้ว”"
+   },
+   {
+    "s": "coral",
+    "en": "“That’s okay,”",
+    "th": "“ไม่เป็นไรนะ”"
+   },
+   {
+    "s": "narrator",
+    "en": "said Coral.",
+    "th": "คอรัลบอก"
+   },
+   {
+    "s": "coral",
+    "en": "“Let’s stop and think. What do you see on the wall?”",
+    "th": "“หยุดคิดกันก่อน เธอเห็นอะไรบนกำแพงบ้าง”"
+   },
+   {
+    "s": "narrator",
+    "en": "The friends had to work together, think carefully, and solve the puzzle.",
+    "th": "เพื่อนๆ ต้องช่วยกัน คิดอย่างรอบคอบ แล้วไขปริศนาให้ได้"
+   },
+   {
+    "s": "narrator",
+    "en": "Nori looked at the wall carefully. He noticed things.",
+    "th": "โนริมองกำแพงอย่างตั้งใจ เขาช่างสังเกต"
+   },
+   {
+    "s": "nori",
+    "en": "“Fish, snowflake, fish, snowflake,”",
+    "th": "“ปลา เกล็ดหิมะ ปลา เกล็ดหิมะ”"
+   },
+   {
+    "s": "narrator",
+    "en": "said Nori softly.",
+    "th": "โนริพูดเบาๆ"
+   },
+   {
+    "s": "nori",
+    "en": "“It goes in a pattern. Like a song.”",
+    "th": "“มันเรียงเป็นแบบซ้ำๆ ครับ เหมือนเพลงเลย”"
+   },
+   {
+    "s": "all",
+    "en": "“Fish, snowflake, fish, snowflake,”",
+    "th": "“ปลา เกล็ดหิมะ ปลา เกล็ดหิมะ”"
+   },
+   {
+    "s": "narrator",
+    "en": "everyone sang together.",
+    "th": "ทุกคนร้องเพลงพร้อมกัน"
+   }
+  ],
+  [
+   {
+    "s": "narrator",
+    "en": "Can you sing it too? Fish, snowflake, fish, snowflake!",
+    "th": "หนูร้องด้วยได้ไหมจ๊ะ ปลา เกล็ดหิมะ ปลา เกล็ดหิมะ!"
+   },
+   {
+    "s": "coral",
+    "en": "“The last block on the wall is a snowflake,”",
+    "th": "“ก้อนสุดท้ายบนกำแพงเป็นเกล็ดหิมะ”"
+   },
+   {
+    "s": "narrator",
+    "en": "said Coral.",
+    "th": "คอรัลบอก"
+   },
+   {
+    "s": "coral",
+    "en": "“So next comes...”",
+    "th": "“งั้นต่อไปก็ต้องเป็น...”"
+   },
+   {
+    "s": "otto",
+    "en": "“Fish!”",
+    "th": "“ปลา!”"
+   },
+   {
+    "s": "narrator",
+    "en": "shouted Otto.",
+    "th": "ออตโต้ตะโกน"
+   },
+   {
+    "s": "otto",
+    "en": "“Then snowflake! Then fish!”",
+    "th": "“แล้วก็เกล็ดหิมะ! แล้วก็ปลา!”"
+   },
+   {
+    "s": "narrator",
+    "en": "Otto counted the spaces on his paws.",
+    "th": "ออตโต้นับช่องว่างด้วยนิ้วอุ้งมือ"
+   },
+   {
+    "s": "otto",
+    "en": "“One, two, three. We need two fish and one snowflake,”",
+    "th": "“หนึ่ง สอง สาม เราต้องใช้ปลาสองก้อน กับเกล็ดหิมะหนึ่งก้อน”"
+   },
+   {
+    "s": "narrator",
+    "en": "said Otto.",
+    "th": "ออตโต้บอก"
+   },
+   {
+    "s": "narrator",
+    "en": "The ice blocks were very heavy. Pip could not lift one. Coral could not lift one.",
+    "th": "ก้อนน้ำแข็งหนักมาก พิพยกไม่ไหว คอรัลก็ยกไม่ไหว"
+   },
+   {
+    "s": "moku",
+    "en": "“I can,”",
+    "th": "“ผม ยกได้”"
+   },
+   {
+    "s": "narrator",
+    "en": "said Moku. He smiled his slow, gentle smile.",
+    "th": "โมกุบอก แล้วเขาก็ยิ้มช้าๆ อย่างอ่อนโยนแบบของเขา"
+   },
+   {
+    "s": "narrator",
+    "en": "Moku took the star block out first. Then he lifted the blocks carefully, one by one. Fish. Snowflake. Fish. He set each one gently into the gap.",
+    "th": "โมกุหยิบก้อนรูปดาวออกก่อน แล้วเขาก็ยกก้อนน้ำแข็งอย่างระมัดระวังทีละก้อน ปลา เกล็ดหิมะ ปลา เขาวางแต่ละก้อนลงในช่องเบาๆ"
+   },
+   {
+    "s": "narrator",
+    "en": "Click. Click. Click.",
+    "th": "แกร๊ก แกร๊ก แกร๊ก"
+   }
+  ],
+  [
+   {
+    "s": "narrator",
+    "en": "The last block clicked into place. The whole ice wall began to glow, blue and bright. Then the big castle door slowly opened. Creeeak!",
+    "th": "ก้อนสุดท้ายลงล็อกพอดี กำแพงน้ำแข็งทั้งกำแพงเริ่มเรืองแสง สีฟ้าสว่างจ้า แล้วประตูปราสาทบานใหญ่ก็ค่อยๆ เปิดออก เอี๊ยดดด!"
+   },
+   {
+    "s": "pajinko",
+    "en": "“You did it!”",
+    "th": "“เจ้าทำได้!”"
+   },
+   {
+    "s": "narrator",
+    "en": "said Pajinko.",
+    "th": "ปาจิงโกะพูด"
+   },
+   {
+    "s": "narrator",
+    "en": "He clapped his fluffy hands. Pat, pat, pat.",
+    "th": "เขาตบมือฟูๆ ของเขา ปุ ปุ ปุ"
+   },
+   {
+    "s": "pajinko",
+    "en": "“Nobody has solved my puzzle in a hundred years!”",
+    "th": "“ไม่มีใครไขปริศนาของข้าได้มาตั้งร้อยปีแล้ว!”"
+   },
+   {
+    "s": "narrator",
+    "en": "said Pajinko.",
+    "th": "ปาจิงโกะพูด"
+   },
+   {
+    "s": "narrator",
+    "en": "They had passed Pajinko’s challenge.",
+    "th": "พวกเขาผ่านด่านของปาจิงโกะได้แล้ว"
+   },
+   {
+    "s": "pajinko",
+    "en": "“You didn’t give up,”",
+    "th": "“เจ้าไม่ยอมแพ้”"
+   },
+   {
+    "s": "narrator",
+    "en": "said Pajinko.",
+    "th": "ปาจิงโกะพูด"
+   },
+   {
+    "s": "pajinko",
+    "en": "“Even when you made a mistake. Even when it was cold. Even when I sneezed on you.”",
+    "th": "“ถึงจะทำผิด ถึงจะหนาว ถึงข้าจะจามใส่ก็ตาม”"
+   },
+   {
+    "s": "otto",
+    "en": "“Especially when you sneezed on us,”",
+    "th": "“โดยเฉพาะตอนที่ท่านจามใส่พวกเราเลย”"
+   },
+   {
+    "s": "narrator",
+    "en": "giggled Otto.",
+    "th": "ออตโต้หัวเราะคิกคัก"
+   },
+   {
+    "s": "narrator",
+    "en": "Pajinko laughed a big jolly laugh.",
+    "th": "ปาจิงโกะหัวเราะเสียงดังอย่างอารมณ์ดี"
+   },
+   {
+    "s": "pajinko",
+    "en": "“For that, you get a prize!”",
+    "th": "“เพราะอย่างนั้น เจ้าได้รางวัล!”"
+   }
+  ],
+  [
+   {
+    "s": "narrator",
+    "en": "He waved his arms. A glowing golden light swirled around the five friends, warm like sunshine and soft like a blanket. The icicles on Pip’s head melted away. Drip, drip. Otto’s frozen fur went fluffy again.",
+    "th": "เขาโบกแขน แสงสีทองเรืองรองหมุนวนรอบเพื่อนทั้งห้า อุ่นเหมือนแสงแดด นุ่มเหมือนผ้าห่ม แท่งน้ำแข็งบนหัวพิพละลายหายไป ติ๋ง ติ๋ง ขนที่แข็งเป็นน้ำแข็งของออตโต้กลับมาฟูเหมือนเดิม"
+   },
+   {
+    "s": "narrator",
+    "en": "They received a magical warmth spell. The spell would protect them from freezing temperatures.",
+    "th": "พวกเขาได้รับคาถาความอบอุ่นวิเศษ คาถานี้จะคุ้มครองพวกเขาจากอากาศที่หนาวเหน็บ"
+   },
+   {
+    "s": "pip",
+    "en": "“Ahhh,”",
+    "th": "“อ้า”"
+   },
+   {
+    "s": "narrator",
+    "en": "said Pip.",
+    "th": "พิพพูด"
+   },
+   {
+    "s": "pip",
+    "en": "“I feel warm all the way to my toes.”",
+    "th": "“ผมอุ่นไปจนถึงปลายเท้าเลย”"
+   },
+   {
+    "s": "narrator",
+    "en": "Otto gave the purple scarf back to Nori.",
+    "th": "ออตโต้คืนผ้าพันคอสีม่วงให้โนริ"
+   },
+   {
+    "s": "otto",
+    "en": "“Thank you for sharing,”",
+    "th": "“ขอบใจนะที่แบ่งให้ผม”"
+   },
+   {
+    "s": "narrator",
+    "en": "said Otto.",
+    "th": "ออตโต้บอก"
+   },
+   {
+    "s": "narrator",
+    "en": "Nori wrapped it around his neck and smiled.",
+    "th": "โนริพันผ้าพันคอรอบคอ แล้วยิ้ม"
+   },
+   {
+    "s": "coral",
+    "en": "“One general done,”",
+    "th": "“ผ่านนายพลไปหนึ่งคนแล้ว”"
+   },
+   {
+    "s": "narrator",
+    "en": "said Coral.",
+    "th": "คอรัลบอก"
+   },
+   {
+    "s": "coral",
+    "en": "“Three to go.”",
+    "th": "“เหลืออีกสามคน”"
+   },
+   {
+    "s": "narrator",
+    "en": "They waved goodbye to Pajinko and continued their journey.",
+    "th": "พวกเขาโบกมือลาปาจิงโกะ แล้วเดินทางต่อไป"
+   },
+   {
+    "s": "narrator",
+    "en": "Lesson: Think carefully, work together, and don’t give up when a problem seems hard.",
+    "th": "บทเรียน คิดอย่างรอบคอบ ช่วยกันทำ และอย่ายอมแพ้ เมื่อปัญหาดูยาก"
+   }
+  ]
+ ]
+}

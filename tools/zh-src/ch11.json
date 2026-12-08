@@ -1,0 +1,857 @@
+{
+ "chapter": 11,
+ "title": {
+  "en": "General Dusk",
+  "th": "นายพลดัสก์"
+ },
+ "pages": [
+  [
+   {
+    "s": "narrator",
+    "en": "The friends walked south. They walked and walked, expecting to find a dark castle with tall black towers.",
+    "th": "เพื่อนๆ เดินไปทางใต้ พวกเขาเดินแล้วเดินอีก คิดว่าจะได้เจอปราสาทมืดๆ ที่มีหอคอยสีดำสูงๆ"
+   },
+   {
+    "s": "otto",
+    "en": "“I bet it has spikes,”",
+    "th": "“ผมพนันเลยว่าต้องมีหนามแหลมๆ”"
+   },
+   {
+    "s": "narrator",
+    "en": "said Otto.",
+    "th": "ออตโต้บอก"
+   },
+   {
+    "s": "otto",
+    "en": "“And a moat. And bats.”",
+    "th": "“แล้วก็มีคูน้ำ แล้วก็มีค้างคาว”"
+   },
+   {
+    "s": "pip",
+    "en": "“Maybe a moat with bats in it,”",
+    "th": "“อาจจะเป็นคูน้ำที่มีค้างคาวอยู่ข้างในก็ได้”"
+   },
+   {
+    "s": "narrator",
+    "en": "said Pip.",
+    "th": "พิพบอก"
+   },
+   {
+    "s": "narrator",
+    "en": "But instead they found open fields and a small farming village. This was the quiet southern plains of the island.",
+    "th": "แต่พวกเขากลับเจอทุ่งกว้าง กับหมู่บ้านชาวนาเล็กๆ ที่นี่คือทุ่งราบทางใต้ของเกาะ ที่เงียบสงบ"
+   },
+   {
+    "s": "narrator",
+    "en": "The fields were green and gold. Cows went moo. Chickens went cluck. Little huts with straw roofs sat in a row, and smoke curled out of their chimneys. Farmers were busy planting, watering and picking vegetables.",
+    "th": "ทุ่งนาเป็นสีเขียวกับสีทอง วัวร้อง มอ ไก่ร้อง กุ๊ก กุ๊ก กระท่อมหลังเล็กๆ หลังคามุงฟาง เรียงกันเป็นแถว มีควันลอยม้วนออกมาจากปล่องไฟ ชาวนากำลังง่วนอยู่กับการปลูกผัก รดน้ำ และเก็บผัก"
+   },
+   {
+    "s": "coral",
+    "en": "“This doesn’t look like a Demon General’s home,”",
+    "th": "“ที่นี่ไม่เหมือนบ้านของนายพลปีศาจเลย”"
+   },
+   {
+    "s": "narrator",
+    "en": "said Coral.",
+    "th": "คอรัลบอก"
+   },
+   {
+    "s": "coral",
+    "en": "“It looks like a nice place to live.”",
+    "th": "“ดูเป็นที่ที่น่าอยู่ดีออก”"
+   }
+  ],
+  [
+   {
+    "s": "narrator",
+    "en": "Otto walked up to a farmer in a big straw hat.",
+    "th": "ออตโต้เดินไปหาชาวนาคนหนึ่ง ที่ใส่หมวกฟางใบใหญ่"
+   },
+   {
+    "s": "otto",
+    "en": "“Excuse me,”",
+    "th": "“ขอโทษนะครับ”"
+   },
+   {
+    "s": "narrator",
+    "en": "said Otto politely.",
+    "th": "ออตโต้พูดอย่างสุภาพ"
+   },
+   {
+    "s": "otto",
+    "en": "“Where does the Demon General live?”",
+    "th": "“นายพลปีศาจอยู่ที่ไหนครับ”"
+   },
+   {
+    "s": "narrator",
+    "en": "The farmer pointed up, up, to the top of a hill.",
+    "th": "ชาวนาชี้ขึ้นไป ขึ้นไป ที่ยอดเนินเขา"
+   },
+   {
+    "s": "narrator",
+    "en": "There, all alone, was a tiny shack. It was small and wooden and a little bit wonky. All its windows were covered with thick black cloth.",
+    "th": "ตรงนั้น มีกระท่อมเล็กจิ๋วตั้งอยู่หลังเดียว มันเล็ก ทำจากไม้ และเอียงๆ นิดหน่อย หน้าต่างทุกบานปิดด้วยผ้าสีดำหนาๆ"
+   },
+   {
+    "s": "farmer",
+    "en": "“Up there,”",
+    "th": "“บนนั้นแหละ”"
+   },
+   {
+    "s": "narrator",
+    "en": "said the farmer.",
+    "th": "ชาวนาบอก"
+   },
+   {
+    "s": "farmer",
+    "en": "“He’s lived there a long time. We never see him.”",
+    "th": "“เขาอยู่ที่นั่นมานานแล้ว พวกเราไม่เคยเห็นเขาเลย”"
+   },
+   {
+    "s": "narrator",
+    "en": "Pip and his friends could hardly believe a Demon General would live in such a place.",
+    "th": "พิพกับเพื่อนๆ แทบไม่อยากเชื่อ ว่านายพลปีศาจจะอยู่ในที่แบบนี้"
+   },
+   {
+    "s": "pip",
+    "en": "“That tiny shack?”",
+    "th": "“กระท่อมเล็กจิ๋วนั่นน่ะเหรอ”"
+   },
+   {
+    "s": "narrator",
+    "en": "said Pip.",
+    "th": "พิพพูด"
+   },
+   {
+    "s": "pip",
+    "en": "“Really?”",
+    "th": "“จริงเหรอ”"
+   }
+  ],
+  [
+   {
+    "s": "narrator",
+    "en": "The friends climbed the hill and stood in front of the little shack.",
+    "th": "เพื่อนๆ ปีนขึ้นเนินเขา แล้วไปยืนอยู่หน้ากระท่อมหลังเล็ก"
+   },
+   {
+    "s": "narrator",
+    "en": "Coral took a deep breath. Pip lifted his hand. Knock, knock, knock.",
+    "th": "คอรัลหายใจเข้าลึกๆ พิพยกมือขึ้น ก๊อก ก๊อก ก๊อก"
+   },
+   {
+    "s": "dusk",
+    "en": "“Come in,”",
+    "th": "“เข้ามาสิ”"
+   },
+   {
+    "s": "narrator",
+    "en": "said a voice.",
+    "th": "มีเสียงหนึ่งพูด"
+   },
+   {
+    "s": "narrator",
+    "en": "The door creaked open. It was pitch dark inside. Not a little bit dark. Completely, totally dark, like closing your eyes under a blanket.",
+    "th": "ประตูเปิดออก เอี๊ยด ข้างในมืดสนิท ไม่ใช่มืดนิดหน่อยนะ มืดสนิทไปหมดเลย เหมือนตอนเราหลับตาอยู่ใต้ผ้าห่ม"
+   },
+   {
+    "s": "narrator",
+    "en": "Little Nori slipped in first and saw nothing at all. He held out his flippers to feel the way.",
+    "th": "โนริตัวน้อยแทรกตัวเข้าไปก่อน แล้วก็มองไม่เห็นอะไรเลย เขายื่นครีบออกไปคลำทาง"
+   },
+   {
+    "s": "nori",
+    "en": "“Hello?”",
+    "th": "“สวัสดีครับ”"
+   },
+   {
+    "s": "narrator",
+    "en": "said Nori softly.",
+    "th": "โนริพูดเบาๆ"
+   },
+   {
+    "s": "nori",
+    "en": "“Is anybody here?”",
+    "th": "“มีใครอยู่ไหมครับ”"
+   },
+   {
+    "s": "narrator",
+    "en": "The others came in behind him, very slowly. Otto held Pip’s hand. Moku had to bend down very low to fit through the door. The floor creaked under their feet. Creak, creak.",
+    "th": "คนอื่นๆ ค่อยๆ ตามเข้าไปข้างหลังเขาช้ามากๆ ออตโต้จับมือพิพไว้ โมกุต้องก้มตัวต่ำมากๆ ถึงจะลอดประตูเข้าไปได้ พื้นดังเอี๊ยดอ๊าดใต้เท้า เอี๊ยด เอี๊ยด"
+   }
+  ],
+  [
+   {
+    "s": "narrator",
+    "en": "Then the voice spoke again.",
+    "th": "แล้วเสียงนั้นก็พูดขึ้นอีก"
+   },
+   {
+    "s": "dusk",
+    "en": "“What brings you here?”",
+    "th": "“มีธุระอะไรถึงมาที่นี่”"
+   },
+   {
+    "s": "narrator",
+    "en": "said the voice.",
+    "th": "เสียงนั้นพูด"
+   },
+   {
+    "s": "narrator",
+    "en": "Everyone jumped. Otto jumped so high he bumped into Moku’s chin. Bonk!",
+    "th": "ทุกคนสะดุ้ง ออตโต้สะดุ้งสูงจนหัวไปชนคางโมกุ โป๊ก!"
+   },
+   {
+    "s": "otto",
+    "en": "“Oops, sorry Moku,”",
+    "th": "“อุ๊ย ขอโทษนะโมกุ”"
+   },
+   {
+    "s": "narrator",
+    "en": "whispered Otto.",
+    "th": "ออตโต้กระซิบ"
+   },
+   {
+    "s": "narrator",
+    "en": "Everyone looked around. Left and right. Up and down. Nobody was there. Otto’s tummy gave a tiny rumble.",
+    "th": "ทุกคนมองไปรอบๆ ซ้ายและขวา บนและล่าง ไม่มีใครอยู่เลย ท้องของออตโต้ร้องจ๊อกเบาๆ"
+   },
+   {
+    "s": "narrator",
+    "en": "But on the wall, a shadow was moving. A tall, thin shadow, with a wide hat and a long coat. It moved all by itself, with nobody to make it.",
+    "th": "แต่บนผนัง มีเงาหนึ่งกำลังขยับ เงาสูงผอม ใส่หมวกปีกกว้าง กับเสื้อคลุมยาว มันขยับได้เอง โดยไม่มีใครทำให้เกิดเงานั้นเลย"
+   },
+   {
+    "s": "pip",
+    "en": "“Who are you?”",
+    "th": "“คุณเป็นใครครับ”"
+   },
+   {
+    "s": "narrator",
+    "en": "asked Pip, in his bravest voice.",
+    "th": "พิพถาม ด้วยเสียงที่กล้าหาญที่สุดของเขา"
+   },
+   {
+    "s": "narrator",
+    "en": "The shadow bowed politely and tipped its wide hat.",
+    "th": "เงานั้นโค้งคำนับอย่างสุภาพ แล้วแตะหมวกปีกกว้าง"
+   },
+   {
+    "s": "narrator",
+    "en": "It was the general the villagers called Dusk.",
+    "th": "เขาคือนายพลที่ชาวบ้านเรียกว่าดัสก์"
+   }
+  ],
+  [
+   {
+    "s": "dusk",
+    "en": "“I know you have come to defeat me,”",
+    "th": "“ข้ารู้ว่าเจ้ามาเพื่อเอาชนะข้า”"
+   },
+   {
+    "s": "narrator",
+    "en": "said Dusk, in a quiet and tired voice.",
+    "th": "ดัสก์พูด ด้วยเสียงเบาๆ และเหนื่อยล้า"
+   },
+   {
+    "s": "dusk",
+    "en": "“But I do not want to fight.”",
+    "th": "“แต่ข้าไม่อยากต่อสู้”"
+   },
+   {
+    "s": "narrator",
+    "en": "The friends looked at each other in surprise.",
+    "th": "เพื่อนๆ หันมามองหน้ากันอย่างแปลกใจ"
+   },
+   {
+    "s": "dusk",
+    "en": "“I have been shut in this shack for so long,”",
+    "th": "“ข้าถูกขังอยู่ในกระท่อมนี้มานานแสนนาน”"
+   },
+   {
+    "s": "narrator",
+    "en": "said Dusk.",
+    "th": "ดัสก์พูด"
+   },
+   {
+    "s": "dusk",
+    "en": "“I can only live in darkness. Sunlight hurts me. So I never see the villagers working in the daytime.”",
+    "th": "“ข้าอยู่ได้แต่ในความมืด แสงแดดทำให้ข้าเจ็บ ข้าเลยไม่เคยได้เห็นชาวบ้านทำงานตอนกลางวันเลย”"
+   },
+   {
+    "s": "narrator",
+    "en": "His shadow sat down and put its head in its hands.",
+    "th": "เงาของเขานั่งลง แล้วเอามือกุมหัวไว้"
+   },
+   {
+    "s": "dusk",
+    "en": "“I can hear them,”",
+    "th": "“ข้าได้ยินพวกเขานะ”"
+   },
+   {
+    "s": "narrator",
+    "en": "said Dusk.",
+    "th": "ดัสก์พูด"
+   },
+   {
+    "s": "dusk",
+    "en": "“The cows. The chickens. The children laughing. But I have never seen them.”",
+    "th": "“เสียงวัว เสียงไก่ เสียงเด็กๆ หัวเราะ แต่ข้าไม่เคยเห็นพวกเขาเลย”"
+   },
+   {
+    "s": "narrator",
+    "en": "Nori felt sad for him. He knew what it felt like to be far from everyone.",
+    "th": "โนริสงสารเขา โนริรู้ดีว่า การอยู่ห่างจากทุกคนรู้สึกยังไง"
+   }
+  ],
+  [
+   {
+    "s": "dusk",
+    "en": "“Take me out to see how they are doing,”",
+    "th": "“พาข้าออกไปดูหน่อยว่าพวกเขาเป็นยังไงกันบ้าง”"
+   },
+   {
+    "s": "narrator",
+    "en": "said Dusk,",
+    "th": "ดัสก์พูด"
+   },
+   {
+    "s": "dusk",
+    "en": "“and I will leave this place.”",
+    "th": "“แล้วข้าจะไปจากที่นี่”"
+   },
+   {
+    "s": "pip",
+    "en": "“Of course we’ll help,”",
+    "th": "“ได้สิครับ พวกเราจะช่วย”"
+   },
+   {
+    "s": "narrator",
+    "en": "said Pip.",
+    "th": "พิพบอก"
+   },
+   {
+    "s": "narrator",
+    "en": "The friends agreed. But how could they take a shadow outside without the sunlight hurting him?",
+    "th": "เพื่อนๆ ตกลง แต่จะพาเงาออกไปข้างนอก โดยไม่ให้แสงแดดทำให้เขาเจ็บได้ยังไงล่ะ"
+   },
+   {
+    "s": "narrator",
+    "en": "Everyone thought. Then Moku had an idea. He spoke slowly, the way he always did.",
+    "th": "ทุกคนคิด แล้วโมกุก็คิดออก เขาพูดช้าๆ เหมือนทุกที"
+   },
+   {
+    "s": "moku",
+    "en": "“Let’s carry Dusk in a basket,”",
+    "th": "“เราใส่ดัสก์ ไว้ในตะกร้า”"
+   },
+   {
+    "s": "narrator",
+    "en": "said Moku,",
+    "th": "โมกุบอก"
+   },
+   {
+    "s": "moku",
+    "en": "“sealed tight against the light, with one small hole to peek through.”",
+    "th": "“ปิดให้มิด ไม่ให้แสงเข้า มีรูเล็กๆ รูเดียว ไว้แอบดู”"
+   },
+   {
+    "s": "coral",
+    "en": "“Moku, that’s brilliant!”",
+    "th": "“โมกุ ความคิดเยี่ยมไปเลย!”"
+   },
+   {
+    "s": "narrator",
+    "en": "said Coral.",
+    "th": "คอรัลบอก"
+   },
+   {
+    "s": "narrator",
+    "en": "So the friends wove a big basket from reeds, with thick cloth inside. They left just one tiny hole, like a little window.",
+    "th": "เพื่อนๆ จึงช่วยกันสานตะกร้าใบใหญ่จากต้นกก แล้วบุผ้าหนาๆ ไว้ข้างใน พวกเขาเหลือรูไว้แค่รูเดียว เล็กจิ๋ว เหมือนหน้าต่างบานน้อย"
+   }
+  ],
+  [
+   {
+    "s": "narrator",
+    "en": "Dusk slipped into the basket. The friends sealed it tight. Only the tiny hole was left open, on the shady side.",
+    "th": "ดัสก์ลื่นตัวเข้าไปในตะกร้า เพื่อนๆ ปิดตะกร้าจนมิด เหลือแค่รูเล็กๆ รูเดียวไว้ ทางด้านที่เป็นร่ม"
+   },
+   {
+    "s": "narrator",
+    "en": "Moku picked it up very gently. The basket swayed in his arms.",
+    "th": "โมกุยกตะกร้าขึ้นมาเบามากๆ ตะกร้าโยกไปมาอยู่ในอ้อมแขนของเขา"
+   },
+   {
+    "s": "moku",
+    "en": "“Ready?”",
+    "th": "“พร้อม ไหม”"
+   },
+   {
+    "s": "narrator",
+    "en": "asked Moku.",
+    "th": "โมกุถาม"
+   },
+   {
+    "s": "dusk",
+    "en": "“Ready,”",
+    "th": "“พร้อม”"
+   },
+   {
+    "s": "narrator",
+    "en": "said Dusk’s voice from inside.",
+    "th": "เสียงของดัสก์ตอบมาจากข้างใน"
+   },
+   {
+    "s": "narrator",
+    "en": "So they carried Dusk through the village. Birds sang in the hedges along the lane.",
+    "th": "พวกเขาจึงพาดัสก์เดินผ่านหมู่บ้าน นกร้องเพลงอยู่ในพุ่มไม้ข้างทาง"
+   },
+   {
+    "s": "pip",
+    "en": "“Look, Dusk,”",
+    "th": "“ดูสิครับ ดัสก์”"
+   },
+   {
+    "s": "narrator",
+    "en": "said Pip.",
+    "th": "พิพบอก"
+   },
+   {
+    "s": "pip",
+    "en": "“That farmer is planting carrots.”",
+    "th": "“ชาวนาคนนั้นกำลังปลูกแครอท”"
+   },
+   {
+    "s": "nori",
+    "en": "“And those children are feeding the chickens,”",
+    "th": "“แล้วเด็กๆ พวกนั้นก็กำลังให้อาหารไก่ครับ”"
+   },
+   {
+    "s": "narrator",
+    "en": "said Nori softly.",
+    "th": "โนริพูดเบาๆ"
+   },
+   {
+    "s": "otto",
+    "en": "“And that cow is eating grass,”",
+    "th": "“แล้ววัวตัวนั้นก็กำลังกินหญ้า”"
+   },
+   {
+    "s": "narrator",
+    "en": "said Otto.",
+    "th": "ออตโต้บอก"
+   },
+   {
+    "s": "otto",
+    "en": "“Very, very slowly. Like Moku talks.”",
+    "th": "“ช้า ช้า มากๆ เหมือนโมกุพูดเลย”"
+   },
+   {
+    "s": "moku",
+    "en": "“Hey,”",
+    "th": "“เฮ้”"
+   },
+   {
+    "s": "narrator",
+    "en": "said Moku, but he was smiling.",
+    "th": "โมกุพูด แต่เขาก็ยิ้มอยู่"
+   },
+   {
+    "s": "narrator",
+    "en": "Dusk watched the villagers farm their fields and feed their cattle. He saw the farmers wave to each other. He saw a little girl carry a big basket of tomatoes, and he saw her grandfather help her. He saw everyone share their lunch under a big tree.",
+    "th": "ดัสก์มองชาวบ้านทำนา และให้อาหารวัว เขาเห็นชาวนาโบกมือทักทายกัน เขาเห็นเด็กผู้หญิงตัวเล็กๆ ถือตะกร้ามะเขือเทศใบใหญ่ แล้วเห็นคุณตาของเธอมาช่วยถือ เขาเห็นทุกคนแบ่งข้าวกลางวันกินกันใต้ต้นไม้ใหญ่"
+   }
+  ],
+  [
+   {
+    "s": "narrator",
+    "en": "Inside the basket, Dusk was very quiet. Then, softly, he began to hum.",
+    "th": "ข้างในตะกร้า ดัสก์เงียบมาก แล้วเขาก็เริ่มฮัมเพลงเบาๆ"
+   },
+   {
+    "s": "narrator",
+    "en": "Dusk felt happy and warm. This was the kind of place he had always wanted. Calm and peaceful, with people living happily.",
+    "th": "ดัสก์รู้สึกมีความสุขและอบอุ่น นี่แหละคือที่แบบที่เขาอยากเจอมาตลอด สงบ ร่มเย็น และผู้คนอยู่กันอย่างมีความสุข"
+   },
+   {
+    "s": "dusk",
+    "en": "“Thank you,”",
+    "th": "“ขอบใจนะ”"
+   },
+   {
+    "s": "narrator",
+    "en": "said Dusk.",
+    "th": "ดัสก์พูด"
+   },
+   {
+    "s": "dusk",
+    "en": "“This is the best day I have had in a very long time.”",
+    "th": "“นี่เป็นวันที่ดีที่สุดของข้า ในรอบนานแสนนานเลย”"
+   },
+   {
+    "s": "narrator",
+    "en": "The friends smiled at each other. Helping felt good.",
+    "th": "เพื่อนๆ ยิ้มให้กัน การได้ช่วยเหลือคนอื่นรู้สึกดีจัง"
+   },
+   {
+    "s": "narrator",
+    "en": "In the evening, they started walking back to the shack. The sun was low and orange.",
+    "th": "พอตกเย็น พวกเขาก็เริ่มเดินกลับไปที่กระท่อม พระอาทิตย์ลอยต่ำ เป็นสีส้ม"
+   },
+   {
+    "s": "narrator",
+    "en": "Moku was tired from carrying the basket all day. He did not see the big tree root sticking out of the path.",
+    "th": "โมกุเหนื่อย เพราะถือตะกร้ามาทั้งวัน เขาไม่ทันเห็นรากไม้ใหญ่ที่โผล่ขึ้นมากลางทาง"
+   },
+   {
+    "s": "narrator",
+    "en": "Moku tripped on a tree root. Whoops!",
+    "th": "โมกุสะดุดรากไม้ อุ๊ย!"
+   },
+   {
+    "s": "narrator",
+    "en": "He stumbled. The basket fell. CRACK! The basket broke apart, and the last sunlight fell on Dusk.",
+    "th": "เขาเซไป ตะกร้าหล่น เปรี๊ยะ! ตะกร้าแตกออก แสงแดดสุดท้ายของวันส่องลงไปโดนดัสก์"
+   }
+  ],
+  [
+   {
+    "s": "dusk",
+    "en": "“AAAH!”",
+    "th": "“อ๊ากกก!”"
+   },
+   {
+    "s": "narrator",
+    "en": "Dusk cried out.",
+    "th": "ดัสก์ร้องลั่น"
+   },
+   {
+    "s": "narrator",
+    "en": "He was frightened and furious, and he could not control himself.",
+    "th": "เขาทั้งตกใจและโกรธมาก จนควบคุมตัวเองไม่ได้"
+   },
+   {
+    "s": "dusk",
+    "en": "“Why did you do this?”",
+    "th": "“ทำไมเจ้าทำแบบนี้!”"
+   },
+   {
+    "s": "narrator",
+    "en": "Dusk shouted.",
+    "th": "ดัสก์ตะโกน"
+   },
+   {
+    "s": "narrator",
+    "en": "Moku was shaken. His big eyes filled with tears.",
+    "th": "โมกุตัวสั่น ดวงตาโตๆ ของเขามีน้ำตาเอ่อคลอ"
+   },
+   {
+    "s": "moku",
+    "en": "“Sorry,”",
+    "th": "“ขอโทษ”"
+   },
+   {
+    "s": "narrator",
+    "en": "said Moku.",
+    "th": "โมกุพูด"
+   },
+   {
+    "s": "moku",
+    "en": "“Sorry. I’m sorry. I didn’t mean to. Sorry.”",
+    "th": "“ขอโทษ ผมขอโทษ ผมไม่ได้ตั้งใจ ขอโทษ”"
+   },
+   {
+    "s": "narrator",
+    "en": "Moku said sorry again and again. But Dusk’s feelings were too big. His anger kept growing, and growing, and growing.",
+    "th": "โมกุขอโทษซ้ำแล้วซ้ำอีก แต่ความรู้สึกของดัสก์ใหญ่เกินไป ความโกรธของเขาโตขึ้น โตขึ้น โตขึ้นเรื่อยๆ"
+   }
+  ],
+  [
+   {
+    "s": "narrator",
+    "en": "His shadow stretched up. It grew taller than the trees. It grew wider than the shack. Two red eyes glowed in the middle of it, like the lights on a fire engine.",
+    "th": "เงาของเขายืดสูงขึ้น สูงกว่าต้นไม้ กว้างกว่ากระท่อม มีตาสีแดงสองดวงเรืองแสงอยู่ตรงกลาง เหมือนไฟบนรถดับเพลิง"
+   },
+   {
+    "s": "narrator",
+    "en": "He turned into a huge shadow beast with glowing red eyes.",
+    "th": "เขากลายเป็นสัตว์ร้ายเงาดำตัวมหึมา ที่มีตาสีแดงเรืองแสง"
+   },
+   {
+    "s": "narrator",
+    "en": "Coral grabbed Nori. Otto hid behind Moku. Pip stood still, his heart going thump, thump, thump.",
+    "th": "คอรัลคว้าตัวโนริไว้ ออตโต้แอบอยู่หลังโมกุ พิพยืนนิ่ง หัวใจของเขาเต้น ตึกตัก ตึกตัก ตึกตัก"
+   },
+   {
+    "s": "pip",
+    "en": "“Dusk!”",
+    "th": "“ดัสก์!”"
+   },
+   {
+    "s": "narrator",
+    "en": "called Pip.",
+    "th": "พิพร้องเรียก"
+   },
+   {
+    "s": "pip",
+    "en": "“It was an accident! Please calm down!”",
+    "th": "“มันเป็นอุบัติเหตุนะครับ! ใจเย็นๆ ก่อนครับ!”"
+   },
+   {
+    "s": "narrator",
+    "en": "But Dusk could not hear him. His big feelings were too loud.",
+    "th": "แต่ดัสก์ไม่ได้ยินเขาเลย ความรู้สึกใหญ่ๆ ของเขาดังเกินไป"
+   }
+  ],
+  [
+   {
+    "s": "narrator",
+    "en": "The friends tried to hold him back. Moku pushed. Pip and Coral pulled. Otto and Nori held on. But Dusk was too strong.",
+    "th": "เพื่อนๆ พยายามรั้งเขาไว้ โมกุดัน พิพกับคอรัลดึง ออตโต้กับโนริจับไว้ แต่ดัสก์แข็งแรงเกินไป"
+   },
+   {
+    "s": "narrator",
+    "en": "The great shadow stomped towards Pip. Everyone gasped.",
+    "th": "เงายักษ์กระทืบเท้าเดินตรงไปหาพิพ ทุกคนอ้าปากค้าง"
+   },
+   {
+    "s": "coral",
+    "en": "“Pip!”",
+    "th": "“พิพ!”"
+   },
+   {
+    "s": "narrator",
+    "en": "shouted Coral.",
+    "th": "คอรัลตะโกน"
+   },
+   {
+    "s": "narrator",
+    "en": "Then WHOOSH! A burst of blue and silver magic flew through the air. It gently pushed the shadow away, back, back, back.",
+    "th": "แล้วก็ วู้ม! เวทมนตร์สีฟ้ากับสีเงินพุ่งผ่านอากาศมา มันค่อยๆ ดันเงาให้ถอยไป ถอยไป ถอยไป"
+   },
+   {
+    "s": "narrator",
+    "en": "It came from the Philosopher.",
+    "th": "เวทมนตร์นั้นมาจากท่านนักปราชญ์"
+   },
+   {
+    "s": "narrator",
+    "en": "He stepped in front of Pip, calm as ever, his robe blowing in the wind.",
+    "th": "ท่านก้าวออกมายืนตรงหน้าพิพ ใจเย็นเหมือนทุกครั้ง เสื้อคลุมของท่านปลิวไปตามลม"
+   },
+   {
+    "s": "philosopher",
+    "en": "“I am sorry I left you to face this alone,”",
+    "th": "“ขอโทษนะที่ปล่อยให้เด็กๆ เผชิญเรื่องนี้กันเอง”"
+   },
+   {
+    "s": "narrator",
+    "en": "the Philosopher told the friends.",
+    "th": "ท่านนักปราชญ์บอกเพื่อนๆ"
+   },
+   {
+    "s": "narrator",
+    "en": "Then he turned to Dusk. He did not shout. He did not fight. He spoke in a soft, slow voice.",
+    "th": "แล้วท่านก็หันไปหาดัสก์ ท่านไม่ได้ตะโกน ท่านไม่ได้ต่อสู้ ท่านพูดด้วยเสียงนุ่มๆ ช้าๆ"
+   }
+  ],
+  [
+   {
+    "s": "philosopher",
+    "en": "“Breathe, Dusk,”",
+    "th": "“หายใจนะ ดัสก์”"
+   },
+   {
+    "s": "narrator",
+    "en": "said the Philosopher.",
+    "th": "ท่านนักปราชญ์พูด"
+   },
+   {
+    "s": "philosopher",
+    "en": "“Breathe in. Breathe out. You are safe. Nobody here wants to hurt you.”",
+    "th": "“หายใจเข้า หายใจออก เจ้าปลอดภัยแล้ว ไม่มีใครที่นี่อยากทำร้ายเจ้าเลย”"
+   },
+   {
+    "s": "narrator",
+    "en": "He worked hard to calm Dusk. Slowly, slowly, the shadow grew smaller. The red eyes faded. The big feelings got quieter. The wind went still.",
+    "th": "ท่านพยายามอย่างหนักเพื่อให้ดัสก์สงบลง เงาค่อยๆ เล็กลง เล็กลง ตาสีแดงจางหายไป ความรู้สึกใหญ่ๆ เงียบลง ลมสงบนิ่ง"
+   },
+   {
+    "s": "narrator",
+    "en": "The Philosopher took a fresh basket from his bag, sealed tight, and helped Dusk inside. He sheltered him in the new basket and carried him back to the shack.",
+    "th": "ท่านนักปราชญ์หยิบตะกร้าใบใหม่ที่ปิดมิดชิดออกมาจากกระเป๋า แล้วช่วยดัสก์เข้าไปข้างใน ท่านให้ดัสก์หลบอยู่ในตะกร้าใบใหม่ แล้วพาเขากลับไปที่กระท่อม"
+   },
+   {
+    "s": "narrator",
+    "en": "The friends followed, holding hands. Nobody said a word.",
+    "th": "เพื่อนๆ เดินตามไป จับมือกันไว้ ไม่มีใครพูดอะไรเลยสักคำ"
+   },
+   {
+    "s": "narrator",
+    "en": "Moku walked at the back, very quietly, with his head hanging low.",
+    "th": "โมกุเดินอยู่ข้างหลังสุด เงียบมากๆ ก้มหน้างุด"
+   }
+  ],
+  [
+   {
+    "s": "narrator",
+    "en": "Inside the dark shack, Dusk came back to his senses. His shadow was its normal size again. He sat very still.",
+    "th": "ในกระท่อมมืดๆ ดัสก์กลับมาเป็นตัวเองอีกครั้ง เงาของเขากลับมามีขนาดเท่าเดิม เขานั่งนิ่งๆ"
+   },
+   {
+    "s": "dusk",
+    "en": "“I am sorry,”",
+    "th": "“ข้าขอโทษ”"
+   },
+   {
+    "s": "narrator",
+    "en": "said Dusk.",
+    "th": "ดัสก์พูด"
+   },
+   {
+    "s": "dusk",
+    "en": "“I lost control. My feelings were too big, and I let them grow into something scary. That was wrong.”",
+    "th": "“ข้าควบคุมตัวเองไม่ได้ ความรู้สึกของข้าใหญ่เกินไป แล้วข้าก็ปล่อยให้มันโตจนกลายเป็นสิ่งที่น่ากลัว แบบนั้นไม่ถูกเลย”"
+   },
+   {
+    "s": "narrator",
+    "en": "Then he turned to Moku.",
+    "th": "แล้วเขาก็หันไปหาโมกุ"
+   },
+   {
+    "s": "dusk",
+    "en": "“Moku,”",
+    "th": "“โมกุ”"
+   },
+   {
+    "s": "narrator",
+    "en": "said Dusk,",
+    "th": "ดัสก์เรียก"
+   },
+   {
+    "s": "dusk",
+    "en": "“you said sorry many times, and I did not listen. I am sorry for shouting at you. I know it was an accident.”",
+    "th": "“เจ้าขอโทษตั้งหลายครั้ง แต่ข้าไม่ฟังเลย ข้าขอโทษที่ตะโกนใส่เจ้า ข้ารู้ว่ามันเป็นอุบัติเหตุ”"
+   },
+   {
+    "s": "narrator",
+    "en": "Moku looked up.",
+    "th": "โมกุเงยหน้าขึ้น"
+   },
+   {
+    "s": "moku",
+    "en": "“Friends?”",
+    "th": "“เป็นเพื่อนกัน ไหม”"
+   },
+   {
+    "s": "narrator",
+    "en": "asked Moku slowly.",
+    "th": "โมกุถามช้าๆ"
+   },
+   {
+    "s": "dusk",
+    "en": "“Friends,”",
+    "th": "“เป็นเพื่อนกัน”"
+   },
+   {
+    "s": "narrator",
+    "en": "said Dusk.",
+    "th": "ดัสก์ตอบ"
+   },
+   {
+    "s": "narrator",
+    "en": "His shadow held out a hand, and Moku gently shook it.",
+    "th": "เงาของเขายื่นมือออกมา แล้วโมกุก็จับมือเขาเขย่าเบาๆ"
+   },
+   {
+    "s": "narrator",
+    "en": "Dusk thanked Pip and his friends for showing him the village by day.",
+    "th": "ดัสก์ขอบคุณพิพกับเพื่อนๆ ที่พาเขาไปดูหมู่บ้านตอนกลางวัน"
+   }
+  ],
+  [
+   {
+    "s": "dusk",
+    "en": "“I saw the kind of place I always dreamed of,”",
+    "th": "“ข้าได้เห็นที่แบบที่ข้าฝันถึงมาตลอด”"
+   },
+   {
+    "s": "narrator",
+    "en": "said Dusk.",
+    "th": "ดัสก์พูด"
+   },
+   {
+    "s": "dusk",
+    "en": "“Thank you for that.”",
+    "th": "“ขอบใจเจ้ามากนะ”"
+   },
+   {
+    "s": "narrator",
+    "en": "Then he kept his promise. He left the shack and went to live quietly in the woods, where the trees make cool, gentle shade all day long.",
+    "th": "แล้วเขาก็ทำตามสัญญา เขาออกจากกระท่อม แล้วไปอยู่อย่างเงียบๆ ในป่า ที่ต้นไม้ให้ร่มเงาเย็นสบายทั้งวัน"
+   },
+   {
+    "s": "narrator",
+    "en": "As the friends walked away, Pip thought about what had happened.",
+    "th": "ตอนที่เพื่อนๆ เดินจากมา พิพคิดถึงเรื่องที่เกิดขึ้น"
+   },
+   {
+    "s": "pip",
+    "en": "“Big feelings can be really big,”",
+    "th": "“ความรู้สึกใหญ่ๆ ใหญ่ได้มากจริงๆ นะ”"
+   },
+   {
+    "s": "narrator",
+    "en": "said Pip.",
+    "th": "พิพพูด"
+   },
+   {
+    "s": "coral",
+    "en": "“But we can say sorry,”",
+    "th": "“แต่เราขอโทษกันได้”"
+   },
+   {
+    "s": "narrator",
+    "en": "said Coral.",
+    "th": "คอรัลบอก"
+   },
+   {
+    "s": "nori",
+    "en": "“And forgive each other,”",
+    "th": "“แล้วก็ให้อภัยกันได้ครับ”"
+   },
+   {
+    "s": "narrator",
+    "en": "said Nori softly.",
+    "th": "โนริพูดเบาๆ"
+   },
+   {
+    "s": "moku",
+    "en": "“And keep our promises,”",
+    "th": "“แล้วก็ ทำตามสัญญา”"
+   },
+   {
+    "s": "narrator",
+    "en": "said Moku.",
+    "th": "โมกุพูด"
+   },
+   {
+    "s": "otto",
+    "en": "“Three generals done,”",
+    "th": "“ผ่านนายพลไปสามคนแล้ว”"
+   },
+   {
+    "s": "narrator",
+    "en": "said Otto.",
+    "th": "ออตโต้บอก"
+   },
+   {
+    "s": "narrator",
+    "en": "Lesson: Big feelings can make us lose control, so say sorry, forgive each other, and keep your promises.",
+    "th": "บทเรียน ความรู้สึกใหญ่ๆ ทำให้เราควบคุมตัวเองไม่ได้ เพราะฉะนั้น ให้ขอโทษ ให้อภัยกัน และทำตามสัญญา"
+   }
+  ]
+ ]
+}

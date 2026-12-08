@@ -1,0 +1,941 @@
+{
+ "chapter": 5,
+ "title": {
+  "en": "Helping Hands Jungle",
+  "th": "ป่ามือช่วยเหลือ"
+ },
+ "pages": [
+  [
+   {
+    "s": "narrator",
+    "en": "The calm silver water led them to the fourth island. It was called Helping Hands Jungle. But when the friends walked up the beach, they did not find a wild jungle at all.",
+    "th": "ทะเลสีเงินที่สงบ พาพวกเขามาถึงเกาะที่สี่ เกาะนี้ชื่อว่าป่ามือช่วยเหลือ แต่พอเพื่อนๆ เดินขึ้นมาจากชายหาด กลับไม่เจอป่ารกๆ เลยสักนิด"
+   },
+   {
+    "s": "narrator",
+    "en": "They rolled up their sleeves before they stepped between the vegetable beds.",
+    "th": "พวกเขาพับแขนเสื้อขึ้น ก่อนจะเดินเข้าไประหว่างแปลงผัก"
+   },
+   {
+    "s": "narrator",
+    "en": "The friends arrived at a peaceful salad farm.",
+    "th": "เพื่อนๆ มาถึงฟาร์มผักสลัดที่แสนสงบ"
+   },
+   {
+    "s": "narrator",
+    "en": "Lettuce, cabbages, tomatoes and cucumbers grew in neat green rows. The lettuce was frilly. The cabbages were round. The tomatoes were red and shiny, and the cucumbers were long and bumpy. In the middle of the farm stood a small house with a round roof.",
+    "th": "ผักกาดหอม กะหล่ำปลี มะเขือเทศ และแตงกวา ขึ้นเรียงเป็นแถวสีเขียวเป็นระเบียบ ผักกาดหอมใบหยักๆ กะหล่ำปลีกลมๆ มะเขือเทศสีแดงเงาวับ แตงกวายาวๆ ผิวปุ่มๆ ตรงกลางฟาร์มมีบ้านหลังเล็กๆ หลังคากลมๆ"
+   },
+   {
+    "s": "pip",
+    "en": "“Wow,”",
+    "th": "“ว้าว”"
+   },
+   {
+    "s": "narrator",
+    "en": "said Pip.",
+    "th": "พิพร้อง"
+   },
+   {
+    "s": "pip",
+    "en": "“It’s so tidy. It looks like a big green checkerboard.”",
+    "th": "“เป็นระเบียบจังเลย เหมือนกระดานหมากรุกสีเขียวแผ่นใหญ่”"
+   }
+  ],
+  [
+   {
+    "s": "coral",
+    "en": "“It smells fresh,”",
+    "th": "“กลิ่นสดชื่นจัง”"
+   },
+   {
+    "s": "narrator",
+    "en": "said Coral, sniffing.",
+    "th": "คอรัลพูดพลางสูดกลิ่น"
+   },
+   {
+    "s": "coral",
+    "en": "“Like the morning.”",
+    "th": "“เหมือนกลิ่นตอนเช้าเลย”"
+   },
+   {
+    "s": "narrator",
+    "en": "Otto did not say anything. He was staring at a big red tomato. His tummy went grumble.",
+    "th": "ออตโต้ไม่พูดอะไรเลย เขาจ้องมะเขือเทศลูกใหญ่สีแดงลูกหนึ่ง ท้องของเขาร้อง โครก"
+   },
+   {
+    "s": "coral",
+    "en": "“Otto,”",
+    "th": "“ออตโต้”"
+   },
+   {
+    "s": "narrator",
+    "en": "said Coral,",
+    "th": "คอรัลเรียก"
+   },
+   {
+    "s": "coral",
+    "en": "“what are you thinking?”",
+    "th": "“คิดอะไรอยู่น่ะ”"
+   },
+   {
+    "s": "otto",
+    "en": "“I’m thinking that tomato looks very, very lonely,”",
+    "th": "“ผมคิดว่ามะเขือเทศลูกนั้นดูเหงามากๆ เลย”"
+   },
+   {
+    "s": "narrator",
+    "en": "said Otto.",
+    "th": "ออตโต้บอก"
+   },
+   {
+    "s": "otto",
+    "en": "“Maybe it wants to be in my tummy.”",
+    "th": "“มันอาจจะอยากเข้าไปอยู่ในท้องผมก็ได้นะ”"
+   },
+   {
+    "s": "coral",
+    "en": "“Otto!”",
+    "th": "“ออตโต้!”"
+   },
+   {
+    "s": "narrator",
+    "en": "said Coral.",
+    "th": "คอรัลร้อง"
+   },
+   {
+    "s": "coral",
+    "en": "“This farm belongs to someone. We can’t just take things. We have to ask first.”",
+    "th": "“ฟาร์มนี้มีเจ้าของนะ เราจะหยิบของเขาไปเฉยๆ ไม่ได้ ต้องขอก่อน”"
+   },
+   {
+    "s": "narrator",
+    "en": "Otto put his paws behind his back.",
+    "th": "ออตโต้เอาอุ้งเท้าไขว้ไว้ข้างหลัง"
+   },
+   {
+    "s": "otto",
+    "en": "“Hee hee. You’re right,”",
+    "th": "“คิก คิก คอรัลพูดถูก”"
+   },
+   {
+    "s": "narrator",
+    "en": "said Otto.",
+    "th": "ออตโต้บอก"
+   },
+   {
+    "s": "otto",
+    "en": "“I was only looking. With my eyes. And a little bit with my tummy.”",
+    "th": "“ผมแค่ดูเฉยๆ ดูด้วยตา แล้วก็ดูด้วยท้องนิดหน่อย”"
+   },
+   {
+    "s": "narrator",
+    "en": "Pip laughed.",
+    "th": "พิพหัวเราะ"
+   },
+   {
+    "s": "pip",
+    "en": "“Come on. Let’s find out who lives in that little house.”",
+    "th": "“มาเถอะ ไปดูกันว่าใครอยู่ในบ้านหลังเล็กนั่น”"
+   }
+  ],
+  [
+   {
+    "s": "narrator",
+    "en": "The friends walked along the path between the salad beds. Coral made sure they did not step on any plants.",
+    "th": "เพื่อนๆ เดินไปตามทางเดินระหว่างแปลงผักสลัด คอรัลคอยดูไม่ให้ใครเหยียบต้นผักเลย"
+   },
+   {
+    "s": "narrator",
+    "en": "There, by the little house, they met an elderly turtle.",
+    "th": "ตรงนั้น ข้างบ้านหลังเล็ก พวกเขาได้เจอเต่าแก่ตัวหนึ่ง"
+   },
+   {
+    "s": "narrator",
+    "en": "He was very old. His shell was big and covered in patterns, like a map of many years. He had a long white beard, a straw hat and a wooden walking stick. He walked very slowly. Step, tap. Step, tap. His eyes were small and twinkly, and they crinkled when he smiled.",
+    "th": "เขาแก่มากแล้ว กระดองของเขาใหญ่และมีลวดลายเต็มไปหมด เหมือนแผนที่ของเวลาหลายๆ ปี เขามีเคราขาวยาว สวมหมวกฟาง และถือไม้เท้าไม้ เขาเดินช้ามาก ก้าว ก๊อก ก้าว ก๊อก ตาของเขาเล็กๆ เป็นประกาย และหยีเวลาเขายิ้ม"
+   },
+   {
+    "s": "turtle",
+    "en": "“Hello, little adventurers,”",
+    "th": "“สวัสดีจ้ะ นักผจญภัยตัวน้อย”"
+   },
+   {
+    "s": "narrator",
+    "en": "he said.",
+    "th": "เขาทักทาย"
+   },
+   {
+    "s": "all",
+    "en": "“Hello!”",
+    "th": "“สวัสดีครับ สวัสดีค่ะ!”"
+   },
+   {
+    "s": "narrator",
+    "en": "they replied.",
+    "th": "ทุกคนตอบ"
+   },
+   {
+    "s": "turtle",
+    "en": "“My name is Elder Turtle,”",
+    "th": "“ปู่ชื่อปู่เต่า”"
+   },
+   {
+    "s": "narrator",
+    "en": "he said with a gentle smile.",
+    "th": "เขาพูดพร้อมรอยยิ้มอ่อนโยน"
+   },
+   {
+    "s": "turtle",
+    "en": "“I have lived on this farm for a very, very long time. Longer than the oldest tree.”",
+    "th": "“ปู่อยู่ที่ฟาร์มนี้มานานมากๆ แล้ว นานกว่าต้นไม้ที่แก่ที่สุดเสียอีก”"
+   }
+  ],
+  [
+   {
+    "s": "otto",
+    "en": "“Longer than the volcano?”",
+    "th": "“นานกว่าภูเขาไฟอีกเหรอครับ”"
+   },
+   {
+    "s": "narrator",
+    "en": "asked Otto.",
+    "th": "ออตโต้ถาม"
+   },
+   {
+    "s": "turtle",
+    "en": "“Almost,”",
+    "th": "“เกือบๆ จ้ะ”"
+   },
+   {
+    "s": "narrator",
+    "en": "chuckled Elder Turtle.",
+    "th": "ปู่เต่าหัวเราะหึๆ"
+   },
+   {
+    "s": "narrator",
+    "en": "Then he looked at his little house and sighed a small sigh.",
+    "th": "แล้วปู่ก็มองบ้านหลังเล็กของตัวเอง แล้วถอนหายใจเบาๆ"
+   },
+   {
+    "s": "narrator",
+    "en": "Elder Turtle explained,",
+    "th": "ปู่เต่าเล่าว่า"
+   },
+   {
+    "s": "turtle",
+    "en": "“My home needs a little care. Would you help me with three tasks? I am old now, and my legs are slow.”",
+    "th": "“บ้านของปู่ต้องดูแลนิดหน่อย ช่วยปู่ทำงานสามอย่างได้ไหม ปู่แก่แล้ว ขาก็เดินช้า”"
+   },
+   {
+    "s": "narrator",
+    "en": "Pip remembered the very first rule from his parents. Be kind and help others.",
+    "th": "พิพนึกถึงกฎข้อแรกของพ่อแม่ ใจดี และช่วยเหลือคนอื่น"
+   },
+   {
+    "s": "pip",
+    "en": "“Yes, we’ll help!”",
+    "th": "“ได้ครับ เราจะช่วย!”"
+   },
+   {
+    "s": "narrator",
+    "en": "said Pip.",
+    "th": "พิพบอก"
+   },
+   {
+    "s": "coral",
+    "en": "“Of course,”",
+    "th": "“ได้อยู่แล้วค่ะ”"
+   },
+   {
+    "s": "narrator",
+    "en": "said Coral.",
+    "th": "คอรัลบอก"
+   },
+   {
+    "s": "otto",
+    "en": "“Hee hee, I love jobs!”",
+    "th": "“คิก คิก ผมชอบทำงานที่สุด!”"
+   },
+   {
+    "s": "narrator",
+    "en": "said Otto.",
+    "th": "ออตโต้บอก"
+   },
+   {
+    "s": "otto",
+    "en": "“What are they?”",
+    "th": "“งานอะไรบ้างครับ”"
+   },
+   {
+    "s": "narrator",
+    "en": "The friends happily agreed. They promised to do all three tasks.",
+    "th": "เพื่อนๆ ตอบตกลงอย่างดีใจ แล้วสัญญาว่าจะทำงานให้ครบทั้งสามอย่าง"
+   }
+  ],
+  [
+   {
+    "s": "narrator",
+    "en": "The first task was to clean the statue.",
+    "th": "งานแรกคือ ทำความสะอาดรูปปั้น"
+   },
+   {
+    "s": "narrator",
+    "en": "In the garden stood a stone statue of a smiling turtle. But nobody could see the smile anymore. The statue was covered in dirt and leaves. There was mud on its nose and a bird’s nest on its head. Well, an old empty nest.",
+    "th": "ในสวนมีรูปปั้นหินเป็นรูปเต่ากำลังยิ้ม แต่ไม่มีใครเห็นรอยยิ้มแล้ว รูปปั้นเต็มไปด้วยฝุ่นดินกับใบไม้ มีโคลนติดที่จมูก มีรังนกอยู่บนหัว อ้อ เป็นรังนกเก่าๆ ที่ไม่มีนกแล้วนะ"
+   },
+   {
+    "s": "coral",
+    "en": "“Poor statue,”",
+    "th": "“รูปปั้นน่าสงสารจัง”"
+   },
+   {
+    "s": "narrator",
+    "en": "said Coral.",
+    "th": "คอรัลบอก"
+   },
+   {
+    "s": "coral",
+    "en": "“It looks like it hasn’t had a bath in a hundred years.”",
+    "th": "“ดูเหมือนไม่ได้อาบน้ำมาร้อยปีแล้ว”"
+   },
+   {
+    "s": "pip",
+    "en": "“Then let’s give it a bath!”",
+    "th": "“งั้นเราอาบน้ำให้มันกันเถอะ!”"
+   },
+   {
+    "s": "narrator",
+    "en": "said Pip.",
+    "th": "พิพบอก"
+   },
+   {
+    "s": "narrator",
+    "en": "Pip fetched a bucket of water from the well. Slosh, slosh. Coral found a soft cloth. Otto found a little brush.",
+    "th": "พิพไปตักน้ำจากบ่อมาหนึ่งถัง ซู่ ซ่า คอรัลหาผ้านุ่มๆ มาได้ผืนหนึ่ง ออตโต้เจอแปรงเล็กๆ อันหนึ่ง"
+   }
+  ],
+  [
+   {
+    "s": "narrator",
+    "en": "Otto climbed up and sat on the statue’s head. Brush, brush, brush! He brushed away the leaves. He carefully lifted down the old nest.",
+    "th": "ออตโต้ปีนขึ้นไปนั่งบนหัวรูปปั้น แปรง แปรง แปรง! เขาปัดใบไม้ออก แล้วค่อยๆ ยกรังนกเก่าลงมาอย่างระวัง"
+   },
+   {
+    "s": "narrator",
+    "en": "Coral washed the face. Scrub, scrub, scrub.",
+    "th": "คอรัลล้างหน้ารูปปั้น ถู ถู ถู"
+   },
+   {
+    "s": "narrator",
+    "en": "Pip poured water. Splash!",
+    "th": "พิพราดน้ำ ซ่า!"
+   },
+   {
+    "s": "pip",
+    "en": "“Oops,”",
+    "th": "“อุ๊ย”"
+   },
+   {
+    "s": "narrator",
+    "en": "said Pip.",
+    "th": "พิพร้อง"
+   },
+   {
+    "s": "pip",
+    "en": "“I think I washed Otto too.”",
+    "th": "“สงสัยผมอาบน้ำให้ออตโต้ด้วย”"
+   },
+   {
+    "s": "otto",
+    "en": "“Hee hee! Now I’m clean too!”",
+    "th": "“คิก คิก! ทีนี้ผมก็สะอาดด้วย!”"
+   },
+   {
+    "s": "narrator",
+    "en": "giggled Otto, shaking his fur.",
+    "th": "ออตโต้หัวเราะคิกคัก แล้วสะบัดขน"
+   },
+   {
+    "s": "narrator",
+    "en": "Drops flew everywhere.",
+    "th": "หยดน้ำกระเด็นไปทั่วเลย"
+   },
+   {
+    "s": "narrator",
+    "en": "The friends worked together to clean it until it looked beautiful again. The stone shone grey and white in the sun. And there, on its face, was a big, friendly smile.",
+    "th": "เพื่อนๆ ช่วยกันทำความสะอาด จนรูปปั้นกลับมาสวยเหมือนเดิม หินส่องแสงเป็นสีเทาสีขาวอยู่กลางแดด แล้วบนหน้ารูปปั้น ก็มีรอยยิ้มกว้างๆ ใจดี"
+   },
+   {
+    "s": "coral",
+    "en": "“Look,”",
+    "th": "“ดูสิ”"
+   },
+   {
+    "s": "narrator",
+    "en": "said Coral softly.",
+    "th": "คอรัลพูดเบาๆ"
+   },
+   {
+    "s": "coral",
+    "en": "“It’s smiling at us.”",
+    "th": "“มันยิ้มให้เราด้วย”"
+   },
+   {
+    "s": "narrator",
+    "en": "Elder Turtle smiled too.",
+    "th": "ปู่เต่าก็ยิ้มด้วย"
+   },
+   {
+    "s": "turtle",
+    "en": "“One task done,”",
+    "th": "“เสร็จไปหนึ่งงานแล้ว”"
+   },
+   {
+    "s": "narrator",
+    "en": "said Elder Turtle.",
+    "th": "ปู่เต่าบอก"
+   }
+  ],
+  [
+   {
+    "s": "narrator",
+    "en": "The second task was to mow the lawn.",
+    "th": "งานที่สองคือ ตัดหญ้า"
+   },
+   {
+    "s": "narrator",
+    "en": "Around the salad beds, the grass had grown very long. It was so long that it tickled Pip’s knees. It was so long that Otto could hide in it. And he did.",
+    "th": "รอบๆ แปลงผักสลัด หญ้าขึ้นยาวมาก ยาวจนจั๊กจี้หัวเข่าของพิพ ยาวจนออตโต้ซ่อนตัวในนั้นได้ แล้วเขาก็ซ่อนจริงๆ"
+   },
+   {
+    "s": "pip",
+    "en": "“Where’s Otto?”",
+    "th": "“ออตโต้ไปไหนแล้ว”"
+   },
+   {
+    "s": "narrator",
+    "en": "asked Pip.",
+    "th": "พิพถาม"
+   },
+   {
+    "s": "otto",
+    "en": "“BOO!”",
+    "th": "“แฮ่!”"
+   },
+   {
+    "s": "narrator",
+    "en": "said Otto, jumping up out of the grass.",
+    "th": "ออตโต้ร้อง แล้วกระโดดผลุงออกมาจากพงหญ้า"
+   },
+   {
+    "s": "pip",
+    "en": "“Ahh!”",
+    "th": "“อ๊าก!”"
+   },
+   {
+    "s": "narrator",
+    "en": "said Pip, and then they both laughed.",
+    "th": "พิพร้อง แล้วทั้งสองก็หัวเราะกัน"
+   },
+   {
+    "s": "narrator",
+    "en": "Elder Turtle brought out an old wooden lawn mower. It had round wheels and a long wooden handle.",
+    "th": "ปู่เต่าเอาเครื่องตัดหญ้าไม้เก่าๆ ออกมา มันมีล้อกลมๆ และด้ามไม้ยาวๆ"
+   },
+   {
+    "s": "turtle",
+    "en": "“Be careful with this,”",
+    "th": "“ใช้ระวังๆ นะ”"
+   },
+   {
+    "s": "narrator",
+    "en": "said Elder Turtle.",
+    "th": "ปู่เต่าบอก"
+   },
+   {
+    "s": "turtle",
+    "en": "“Push it slowly. Keep your feet away from the wheels. And please do not mow my lettuces.”",
+    "th": "“เข็นช้าๆ อย่าเอาเท้าไปใกล้ล้อ แล้วก็อย่าตัดผักกาดของปู่นะจ๊ะ”"
+   },
+   {
+    "s": "coral",
+    "en": "“Slowly. Feet away. No lettuces,”",
+    "th": "“เข็นช้าๆ เท้าห่างล้อ ไม่ตัดผักกาด”"
+   },
+   {
+    "s": "narrator",
+    "en": "said Coral.",
+    "th": "คอรัลทวน"
+   },
+   {
+    "s": "coral",
+    "en": "“Got it.”",
+    "th": "“เข้าใจแล้วค่ะ”"
+   },
+   {
+    "s": "narrator",
+    "en": "Pip wanted to push the mower very fast, zoom zoom. But he remembered. Slowly. So he pushed it gently, and Elder Turtle walked right beside him.",
+    "th": "พิพอยากเข็นเครื่องตัดหญ้าเร็วๆ ฟิ้ว ฟิ้ว แต่เขานึกขึ้นได้ ต้องช้าๆ เขาเลยเข็นเบาๆ ปู่เต่าเดินอยู่ข้างๆ เขาตลอด"
+   }
+  ],
+  [
+   {
+    "s": "narrator",
+    "en": "Whirr, whirr, whirr. The long grass became short and neat.",
+    "th": "แกร๊ก แกร๊ก แกร๊ก หญ้ายาวๆ กลายเป็นหญ้าสั้นเรียบร้อย"
+   },
+   {
+    "s": "narrator",
+    "en": "Coral walked ahead and pointed.",
+    "th": "คอรัลเดินนำหน้าแล้วชี้ทาง"
+   },
+   {
+    "s": "coral",
+    "en": "“Lettuce here, go around. Cabbage there, go around,”",
+    "th": "“ผักกาดตรงนี้ เลี่ยงไปนะ กะหล่ำปลีตรงนั้น เลี่ยงไปนะ”"
+   },
+   {
+    "s": "narrator",
+    "en": "said Coral.",
+    "th": "คอรัลบอก"
+   },
+   {
+    "s": "narrator",
+    "en": "Otto raked up all the cut grass into a big soft pile.",
+    "th": "ออตโต้คราดหญ้าที่ตัดแล้วมากองรวมกัน เป็นกองใหญ่นุ่มๆ"
+   },
+   {
+    "s": "narrator",
+    "en": "They carefully helped tidy the grass around the salad beds. Not one lettuce was squashed. Not one tomato was touched.",
+    "th": "พวกเขาช่วยกันเก็บหญ้ารอบแปลงผักสลัดอย่างระวัง ไม่มีผักกาดต้นไหนโดนเหยียบเลย ไม่มีมะเขือเทศลูกไหนโดนแตะเลย"
+   },
+   {
+    "s": "turtle",
+    "en": "“Two tasks done,”",
+    "th": "“เสร็จไปสองงานแล้ว”"
+   },
+   {
+    "s": "narrator",
+    "en": "said Elder Turtle, nodding.",
+    "th": "ปู่เต่าพูดพลางพยักหน้า"
+   },
+   {
+    "s": "narrator",
+    "en": "Otto flopped down on the grass pile.",
+    "th": "ออตโต้ล้มตัวลงนอนบนกองหญ้า"
+   },
+   {
+    "s": "otto",
+    "en": "“I’m a bit tired now,”",
+    "th": "“ผมเหนื่อยนิดหน่อยแล้ว”"
+   },
+   {
+    "s": "narrator",
+    "en": "sighed Otto.",
+    "th": "ออตโต้ถอนหายใจ"
+   }
+  ],
+  [
+   {
+    "s": "narrator",
+    "en": "The third task was to fix the door.",
+    "th": "งานที่สามคือ ซ่อมประตู"
+   },
+   {
+    "s": "narrator",
+    "en": "Elder Turtle’s door made a loud squeaking sound. Every time it opened, it went EEEEEK! Every time it closed, it went EEEEEK! again.",
+    "th": "ประตูบ้านปู่เต่าส่งเสียงเอี๊ยดดังมาก ทุกครั้งที่เปิด มันดัง เอี๊ยดดดด! ทุกครั้งที่ปิด มันก็ดัง เอี๊ยดดดด! อีก"
+   },
+   {
+    "s": "pip",
+    "en": "“It sounds like a mouse with a cold,”",
+    "th": "“เสียงเหมือนหนูเป็นหวัดเลย”"
+   },
+   {
+    "s": "narrator",
+    "en": "said Pip.",
+    "th": "พิพบอก"
+   },
+   {
+    "s": "narrator",
+    "en": "But Otto was still lying on the grass pile.",
+    "th": "แต่ออตโต้ยังนอนอยู่บนกองหญ้า"
+   },
+   {
+    "s": "otto",
+    "en": "“I’m too tired,”",
+    "th": "“ผมเหนื่อยเกินไปแล้ว”"
+   },
+   {
+    "s": "narrator",
+    "en": "said Otto.",
+    "th": "ออตโต้บอก"
+   },
+   {
+    "s": "otto",
+    "en": "“We already did two tasks. Isn’t two enough?”",
+    "th": "“เราทำไปสองงานแล้วนะ สองงานไม่พอเหรอ”"
+   }
+  ],
+  [
+   {
+    "s": "narrator",
+    "en": "Coral sat down beside him.",
+    "th": "คอรัลนั่งลงข้างๆ เขา"
+   },
+   {
+    "s": "coral",
+    "en": "“We promised Elder Turtle three tasks,”",
+    "th": "“เราสัญญากับปู่เต่าไว้สามงานนะ”"
+   },
+   {
+    "s": "narrator",
+    "en": "said Coral kindly.",
+    "th": "คอรัลพูดอย่างใจดี"
+   },
+   {
+    "s": "coral",
+    "en": "“If we stop now, his door will squeak all night, and he won’t be able to sleep.”",
+    "th": "“ถ้าเราหยุดตอนนี้ ประตูของปู่จะดังเอี๊ยดทั้งคืน แล้วปู่ก็จะนอนไม่หลับ”"
+   },
+   {
+    "s": "narrator",
+    "en": "Otto thought about Elder Turtle, lying awake. EEEEEK. EEEEEK.",
+    "th": "ออตโต้นึกภาพปู่เต่านอนตาค้าง เอี๊ยดดดด เอี๊ยดดดด"
+   },
+   {
+    "s": "otto",
+    "en": "“That would be sad,”",
+    "th": "“แบบนั้นน่าสงสารแย่เลย”"
+   },
+   {
+    "s": "narrator",
+    "en": "said Otto.",
+    "th": "ออตโต้บอก"
+   },
+   {
+    "s": "narrator",
+    "en": "He stood up and brushed off the grass.",
+    "th": "เขาลุกขึ้นยืน แล้วปัดเศษหญ้าออก"
+   },
+   {
+    "s": "otto",
+    "en": "“Okay. When we promise, we finish!”",
+    "th": "“โอเค สัญญาแล้ว ต้องทำให้เสร็จ!”"
+   },
+   {
+    "s": "narrator",
+    "en": "said Otto.",
+    "th": "ออตโต้บอก"
+   }
+  ],
+  [
+   {
+    "s": "narrator",
+    "en": "The friends helped repair it. Pip held the door steady. Coral found a little can of oil and put a few drops on the squeaky hinge. Drip, drip. Otto found a loose screw and turned it with his clever paws until it was tight.",
+    "th": "เพื่อนๆ ช่วยกันซ่อมประตู พิพจับประตูไว้ให้นิ่ง คอรัลหาน้ำมันกระป๋องเล็กๆ มาได้ แล้วหยดลงที่บานพับที่ดังเอี๊ยดสองสามหยด ติ๋ง ติ๋ง ออตโต้เจอตะปูเกลียวที่หลวมอยู่ เขาใช้อุ้งเท้าเก่งๆ ขันจนแน่น"
+   }
+  ],
+  [
+   {
+    "s": "narrator",
+    "en": "Then Pip opened the door slowly.",
+    "th": "แล้วพิพก็ค่อยๆ เปิดประตู"
+   },
+   {
+    "s": "narrator",
+    "en": "There was no EEEEEK. There was only a quiet little whoosh. Pip giggled at the sound of nothing at all.",
+    "th": "ไม่มีเสียงเอี๊ยดดดดเลย มีแค่เสียงฟึ่บเบาๆ พิพหัวเราะคิกคัก กับเสียงที่ไม่มีอะไรเลย"
+   },
+   {
+    "s": "otto",
+    "en": "“It works!”",
+    "th": "“ใช้ได้แล้ว!”"
+   },
+   {
+    "s": "narrator",
+    "en": "cheered Otto.",
+    "th": "ออตโต้ร้องไชโย"
+   },
+   {
+    "s": "coral",
+    "en": "“Three tasks done,”",
+    "th": "“เสร็จครบสามงานแล้ว”"
+   },
+   {
+    "s": "narrator",
+    "en": "said Coral with a big smile.",
+    "th": "คอรัลพูดพร้อมรอยยิ้มกว้าง"
+   }
+  ],
+  [
+   {
+    "s": "narrator",
+    "en": "When all three tasks were completed, Elder Turtle was delighted.",
+    "th": "พอทำงานเสร็จครบทั้งสามอย่าง ปู่เต่าดีใจมาก"
+   },
+   {
+    "s": "narrator",
+    "en": "He looked at his clean, smiling statue. He looked at his neat green lawn. He opened and closed his quiet door three times, just to listen to it not squeak.",
+    "th": "ปู่มองรูปปั้นที่สะอาดและยิ้มแป้น ปู่มองสนามหญ้าเขียวๆ เรียบร้อย ปู่เปิดปิดประตูที่เงียบกริบสามครั้ง แค่อยากฟังว่ามันไม่ดังเอี๊ยดแล้ว"
+   },
+   {
+    "s": "turtle",
+    "en": "“Thank you! You are kind and helpful little friends,”",
+    "th": "“ขอบใจนะ! พวกหนูเป็นเพื่อนตัวน้อยที่ใจดีและมีน้ำใจจริงๆ”"
+   },
+   {
+    "s": "narrator",
+    "en": "said Elder Turtle.",
+    "th": "ปู่เต่าบอก"
+   },
+   {
+    "s": "narrator",
+    "en": "Then he went inside and came back with an old rolled up map. He unrolled it on the bench.",
+    "th": "แล้วปู่ก็เดินเข้าไปในบ้าน ถือแผนที่เก่าๆ ม้วนหนึ่งออกมา แล้วคลี่ออกบนม้านั่ง"
+   },
+   {
+    "s": "narrator",
+    "en": "He gave them the fifth island map.",
+    "th": "ปู่ให้แผนที่เกาะที่ห้ากับพวกเขา"
+   },
+   {
+    "s": "turtle",
+    "en": "“Look closely,”",
+    "th": "“ดูดีๆ นะ”"
+   },
+   {
+    "s": "narrator",
+    "en": "said Elder Turtle.",
+    "th": "ปู่เต่าบอก"
+   },
+   {
+    "s": "narrator",
+    "en": "He pointed to the fifth island. All around it, the sea was drawn with big swirly lines.",
+    "th": "ปู่ชี้ไปที่เกาะที่ห้า รอบๆ เกาะ ทะเลถูกวาดเป็นเส้นวนๆ ใหญ่ๆ"
+   }
+  ],
+  [
+   {
+    "s": "turtle",
+    "en": "“Don’t swim around it,”",
+    "th": "“อย่าว่ายอ้อมเกาะนะ”"
+   },
+   {
+    "s": "narrator",
+    "en": "said Elder Turtle.",
+    "th": "ปู่เต่าบอก"
+   },
+   {
+    "s": "turtle",
+    "en": "“Go by the island. Around the fifth island, the Great Tide comes right up to the shore. The Silver Ribbon stops at one beach and starts again on the far shore. You need to get onto the island and cross from one side to the other side.”",
+    "th": "“ให้ไปทางเกาะ รอบๆ เกาะที่ห้า กระแสน้ำใหญ่ไหลมาถึงชายฝั่งเลย สายริบบิ้นเงินไปหยุดที่ชายหาดฝั่งหนึ่ง แล้วไปเริ่มใหม่ที่ชายฝั่งอีกด้าน พวกหนูต้องขึ้นไปบนเกาะ แล้วเดินข้ามจากฝั่งนี้ไปอีกฝั่งหนึ่ง”"
+   },
+   {
+    "s": "coral",
+    "en": "“Not around it,”",
+    "th": "“ไม่อ้อม”"
+   },
+   {
+    "s": "narrator",
+    "en": "said Coral slowly.",
+    "th": "คอรัลพูดช้าๆ"
+   },
+   {
+    "s": "coral",
+    "en": "“Across it.”",
+    "th": "“แต่ข้าม”"
+   },
+   {
+    "s": "turtle",
+    "en": "“Exactly,”",
+    "th": "“ถูกต้อง”"
+   },
+   {
+    "s": "narrator",
+    "en": "said Elder Turtle.",
+    "th": "ปู่เต่าบอก"
+   },
+   {
+    "s": "narrator",
+    "en": "Pip remembered another of his parents’ rules. Listen to advice from elders.",
+    "th": "พิพนึกถึงกฎอีกข้อของพ่อแม่ ฟังคำแนะนำของผู้ใหญ่"
+   },
+   {
+    "s": "pip",
+    "en": "“We’ll remember,”",
+    "th": "“เราจะจำไว้ครับ”"
+   },
+   {
+    "s": "narrator",
+    "en": "said Pip.",
+    "th": "พิพบอก"
+   },
+   {
+    "s": "pip",
+    "en": "“We’ll go onto the island and cross it.”",
+    "th": "“เราจะขึ้นไปบนเกาะ แล้วเดินข้ามไป”"
+   },
+   {
+    "s": "turtle",
+    "en": "“Good,”",
+    "th": "“ดีมาก”"
+   },
+   {
+    "s": "narrator",
+    "en": "said Elder Turtle.",
+    "th": "ปู่เต่าบอก"
+   },
+   {
+    "s": "turtle",
+    "en": "“I can see that you listen. That is rare and precious.”",
+    "th": "“ปู่เห็นแล้วว่าพวกหนูรู้จักฟัง หายากและมีค่ามากนะ”"
+   }
+  ],
+  [
+   {
+    "s": "turtle",
+    "en": "“This map will guide you to find your way when you are lost,”",
+    "th": "“แผนที่นี้จะพาพวกหนูไปถูกทาง เวลาหลงทาง”"
+   },
+   {
+    "s": "narrator",
+    "en": "said Elder Turtle.",
+    "th": "ปู่เต่าบอก"
+   },
+   {
+    "s": "turtle",
+    "en": "“Take good care of it.”",
+    "th": "“ดูแลมันดีๆ นะ”"
+   },
+   {
+    "s": "narrator",
+    "en": "Coral held the map very carefully. She rolled it up and put it in her bag, right next to the treasure map and the gold compass.",
+    "th": "คอรัลถือแผนที่อย่างระวังมาก เธอม้วนมันแล้วใส่ไว้ในกระเป๋า ข้างๆ แผนที่ขุมทรัพย์กับเข็มทิศทองคำ"
+   },
+   {
+    "s": "coral",
+    "en": "“We will take very good care of it,”",
+    "th": "“เราจะดูแลมันดีๆ เลยค่ะ”"
+   },
+   {
+    "s": "narrator",
+    "en": "said Coral.",
+    "th": "คอรัลบอก"
+   },
+   {
+    "s": "narrator",
+    "en": "Then Elder Turtle picked up a basket.",
+    "th": "แล้วปู่เต่าก็หยิบตะกร้าขึ้นมาใบหนึ่ง"
+   },
+   {
+    "s": "turtle",
+    "en": "“And this is for your journey,”",
+    "th": "“แล้วนี่ ไว้กินระหว่างทางนะ”"
+   },
+   {
+    "s": "narrator",
+    "en": "he said.",
+    "th": "ปู่บอก"
+   },
+   {
+    "s": "narrator",
+    "en": "Inside were crunchy lettuce leaves, round red tomatoes and a long bumpy cucumber.",
+    "th": "ในตะกร้ามีใบผักกาดกรอบๆ มะเขือเทศกลมๆ สีแดง กับแตงกวายาวๆ ผิวปุ่มๆ หนึ่งลูก"
+   },
+   {
+    "s": "narrator",
+    "en": "Otto’s eyes went big and shiny.",
+    "th": "ตาของออตโต้โตและเป็นประกาย"
+   },
+   {
+    "s": "otto",
+    "en": "“For us? Really?”",
+    "th": "“ให้เราเหรอครับ จริงๆ เหรอ”"
+   },
+   {
+    "s": "narrator",
+    "en": "said Otto.",
+    "th": "ออตโต้ถาม"
+   },
+   {
+    "s": "otto",
+    "en": "“That lonely tomato too?”",
+    "th": "“มะเขือเทศลูกที่เหงาๆ นั่นด้วยเหรอ”"
+   },
+   {
+    "s": "turtle",
+    "en": "“Especially that tomato,”",
+    "th": "“โดยเฉพาะลูกนั้นเลยจ้ะ”"
+   },
+   {
+    "s": "narrator",
+    "en": "chuckled Elder Turtle.",
+    "th": "ปู่เต่าหัวเราะหึๆ"
+   }
+  ],
+  [
+   {
+    "s": "otto",
+    "en": "“Thank you!”",
+    "th": "“ขอบคุณครับ!”"
+   },
+   {
+    "s": "narrator",
+    "en": "said Otto, giving the old turtle a big hug around his shell.",
+    "th": "ออตโต้บอก แล้วกอดปู่เต่าแน่นๆ รอบกระดอง"
+   },
+   {
+    "s": "narrator",
+    "en": "Coral touched a little flower bud by Elder Turtle’s gate. Slowly, it opened, like a thank you.",
+    "th": "คอรัลแตะดอกไม้ตูมเล็กๆ ข้างประตูรั้วของปู่เต่า ดอกไม้ค่อยๆ บานออก เหมือนกำลังบอกขอบคุณ"
+   },
+   {
+    "s": "narrator",
+    "en": "The friends thanked him and continued their journey.",
+    "th": "เพื่อนๆ ขอบคุณปู่ แล้วเดินทางต่อไป"
+   },
+   {
+    "s": "narrator",
+    "en": "As they walked to the shore, Pip looked back. Elder Turtle was standing at his gate, waving his walking stick. The statue was smiling. The door was quiet. The farm looked happy.",
+    "th": "ระหว่างเดินไปที่ชายฝั่ง พิพหันกลับไปมอง ปู่เต่ายืนอยู่ที่ประตูรั้ว โบกไม้เท้าให้ รูปปั้นกำลังยิ้ม ประตูเงียบกริบ ฟาร์มดูมีความสุข"
+   },
+   {
+    "s": "pip",
+    "en": "“Helping feels good,”",
+    "th": "“ได้ช่วยคนอื่นแล้วรู้สึกดีจัง”"
+   },
+   {
+    "s": "narrator",
+    "en": "said Pip.",
+    "th": "พิพบอก"
+   },
+   {
+    "s": "coral",
+    "en": "“Finishing what we promised feels even better,”",
+    "th": "“ได้ทำตามที่สัญญาจนเสร็จ ยิ่งรู้สึกดีกว่าอีก”"
+   },
+   {
+    "s": "narrator",
+    "en": "said Coral.",
+    "th": "คอรัลบอก"
+   },
+   {
+    "s": "otto",
+    "en": "“And salad feels good in my tummy,”",
+    "th": "“แล้วสลัดก็รู้สึกดีในท้องผมด้วย”"
+   },
+   {
+    "s": "narrator",
+    "en": "giggled Otto.",
+    "th": "ออตโต้หัวเราะคิกคัก"
+   },
+   {
+    "s": "narrator",
+    "en": "Lesson: Help others, take responsibility, and finish the jobs you promise to do.",
+    "th": "บทเรียน ช่วยเหลือคนอื่น รับผิดชอบ และทำงานที่สัญญาไว้ให้เสร็จนะ"
+   }
+  ]
+ ]
+}

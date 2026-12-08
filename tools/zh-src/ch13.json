@@ -1,0 +1,642 @@
+{
+ "chapter": 13,
+ "title": {
+  "en": "The Journey to the Eastern Port",
+  "th": "การเดินทางสู่เมืองท่าตะวันออก"
+ },
+ "pages": [
+  [
+   {
+    "s": "narrator",
+    "en": "The morning after the feast, the sun peeped over the hills like a sleepy orange. Pip was already awake. He bounced on his toes, ready to go.",
+    "th": "เช้าวันหลังงานเลี้ยง ดวงอาทิตย์โผล่พ้นเนินเขามา เหมือนส้มลูกโตที่ยังง่วงอยู่ พิพตื่นแล้ว เขากระโดดดึ๋งๆ อยู่บนปลายเท้า พร้อมออกเดินทาง"
+   },
+   {
+    "s": "pip",
+    "en": "“Let’s go! Chandra is waiting, and so is our treasure!”",
+    "th": "“ไปกันเถอะ! จันทรารออยู่ ขุมทรัพย์ของเราก็รออยู่ด้วย!”"
+   },
+   {
+    "s": "narrator",
+    "en": "said Pip.",
+    "th": "พิพพูด"
+   },
+   {
+    "s": "narrator",
+    "en": "Coral was counting things on the grass. Water bottles, blankets, a map, the gold compass.",
+    "th": "คอรัลกำลังนับของบนพื้นหญ้า ขวดน้ำ ผ้าห่ม แผนที่ และเข็มทิศทองคำ"
+   },
+   {
+    "s": "coral",
+    "en": "“Wait, let’s think first. Do we have everything?”",
+    "th": "“เดี๋ยวก่อน คิดก่อนนะ เรามีของครบหรือยัง”"
+   },
+   {
+    "s": "narrator",
+    "en": "asked Coral.",
+    "th": "คอรัลถาม"
+   },
+   {
+    "s": "narrator",
+    "en": "Otto patted his round tummy and then his bag.",
+    "th": "ออตโต้ตบพุงกลมๆ ของตัวเอง แล้วตบกระเป๋า"
+   },
+   {
+    "s": "otto",
+    "en": "“I have the most important thing. Snacks!”",
+    "th": "“ผมมีของที่สำคัญที่สุดแล้ว ขนมไง!”"
+   },
+   {
+    "s": "narrator",
+    "en": "giggled Otto.",
+    "th": "ออตโต้หัวเราะคิกคัก"
+   },
+   {
+    "s": "narrator",
+    "en": "Nori wrapped his purple scarf twice around his neck. Grandma had knitted it, and it always made him feel brave. Moku lifted his big round shield onto his back, slowly and carefully, so he would not bump anyone.",
+    "th": "โนริพันผ้าพันคอสีม่วงรอบคอสองรอบ คุณยายถักผ้าผืนนี้ให้ และมันทำให้เขารู้สึกกล้าหาญทุกครั้ง โมกุยกโล่กลมใบใหญ่ขึ้นสะพายหลัง ช้าๆ อย่างระมัดระวัง จะได้ไม่ชนใคร"
+   }
+  ],
+  [
+   {
+    "s": "narrator",
+    "en": "The Philosopher stepped out of his door with his tall staff. Behind him marched the Royal Guards in shiny blue capes. There was Captain Bram, tall and tidy. There was Sela the Swift, who could never stand still. There was Brother Ansel, broad and smiling, Kaia Frostbow with her silver bow, and Young Tom, the youngest guard, whose helmet was a little too big.",
+    "th": "ท่านนักปราชญ์ก้าวออกมาจากประตูพร้อมไม้เท้ายาว ข้างหลังท่าน เหล่าองครักษ์ในผ้าคลุมสีฟ้าแวววาวเดินแถวตามมา มีกัปตันแบรม ตัวสูงและเรียบร้อย มีเซล่าผู้ว่องไว ที่ไม่เคยยืนนิ่งได้เลย มีพี่แอนเซล ตัวใหญ่และยิ้มเก่ง มีไคอา ฟรอสต์โบว์ กับธนูสีเงินของเธอ และทอมน้อย องครักษ์ที่อายุน้อยที่สุด ที่ใส่หมวกเหล็กใบใหญ่ไปหน่อย"
+   },
+   {
+    "s": "philosopher",
+    "en": "“Today we travel east, to the far edge of the island,”",
+    "th": "“วันนี้เราจะเดินทางไปทางทิศตะวันออก ไปจนถึงขอบสุดของเกาะ”"
+   },
+   {
+    "s": "narrator",
+    "en": "said the Philosopher.",
+    "th": "ท่านนักปราชญ์พูด"
+   },
+   {
+    "s": "bram",
+    "en": "“We’ll march together and look after one another,”",
+    "th": "“เราจะเดินไปด้วยกัน และคอยดูแลกันและกัน”"
+   },
+   {
+    "s": "narrator",
+    "en": "said Captain Bram.",
+    "th": "กัปตันแบรมพูด"
+   }
+  ],
+  [
+   {
+    "s": "narrator",
+    "en": "The road to the east was very long. It took seven days. Every day the friends walked, and every night they made a camp.",
+    "th": "ถนนไปทางทิศตะวันออกยาวมากๆ ต้องเดินถึงเจ็ดวัน ทุกวันเพื่อนๆ เดิน และทุกคืนก็ตั้งแคมป์"
+   },
+   {
+    "s": "narrator",
+    "en": "On the first night, they built a small campfire. Crackle, crackle, went the twigs.",
+    "th": "คืนแรก พวกเขาก่อกองไฟเล็กๆ กิ่งไม้ดังเปรี๊ยะ เปรี๊ยะ"
+   },
+   {
+    "s": "tom",
+    "en": "“Who wants to hear a story?”",
+    "th": "“ใครอยากฟังนิทานบ้างครับ”"
+   },
+   {
+    "s": "narrator",
+    "en": "asked Young Tom.",
+    "th": "ทอมน้อยถาม"
+   },
+   {
+    "s": "otto",
+    "en": "“Me! I’ll tell one!”",
+    "th": "“ผม! ผมเล่าเอง!”"
+   },
+   {
+    "s": "narrator",
+    "en": "giggled Otto.",
+    "th": "ออตโต้หัวเราะคิกคัก"
+   },
+   {
+    "s": "narrator",
+    "en": "Otto stood up. He told everyone how he had met Pip and Coral on Coconut Island, and how he had once tried to open a coconut by sitting on it. BOING!",
+    "th": "ออตโต้ลุกขึ้นยืน เขาเล่าให้ทุกคนฟังว่า เขาเจอพิพกับคอรัลที่เกาะมะพร้าวยังไง แล้วครั้งหนึ่งเขาเคยพยายามเปิดลูกมะพร้าวด้วยการนั่งทับมัน ดึ๋ง!"
+   },
+   {
+    "s": "otto",
+    "en": "“It didn’t open. It just rolled away with me on top!”",
+    "th": "“มันไม่แตกเลย มันกลิ้งหนีไป ทั้งที่ผมยังนั่งอยู่ข้างบน!”"
+   },
+   {
+    "s": "narrator",
+    "en": "said Otto.",
+    "th": "ออตโต้พูด"
+   },
+   {
+    "s": "narrator",
+    "en": "Everybody laughed, even serious Captain Bram.",
+    "th": "ทุกคนหัวเราะกันใหญ่ แม้แต่กัปตันแบรมที่จริงจังก็หัวเราะ"
+   }
+  ],
+  [
+   {
+    "s": "narrator",
+    "en": "Then Kaia told a story about a snowy mountain, and Brother Ansel told a story about a goat that liked to sing. Nori told about the day the friends rescued him and the other penguins. His voice was soft, and everyone leaned in close.",
+    "th": "แล้วไคอาก็เล่าเรื่องภูเขาที่มีหิมะ พี่แอนเซลเล่าเรื่องแพะที่ชอบร้องเพลง โนริเล่าเรื่องวันที่เพื่อนๆ ช่วยเขากับเพนกวินตัวอื่นๆ ไว้ เสียงของเขาเบามาก ทุกคนเลยโน้มตัวเข้าไปฟังใกล้ๆ"
+   },
+   {
+    "s": "nori",
+    "en": "“I’m still very grateful,”",
+    "th": "“ผมยังขอบคุณทุกคนมากๆ เลย”"
+   },
+   {
+    "s": "narrator",
+    "en": "said Nori quietly.",
+    "th": "โนริพูดเสียงเบา"
+   },
+   {
+    "s": "narrator",
+    "en": "Moku did not tell a story. He just smiled and held up a mug of warm soup for everybody to share.",
+    "th": "โมกุไม่ได้เล่านิทาน เขาแค่ยิ้ม แล้วยกแก้วซุปอุ่นๆ ขึ้นมาให้ทุกคนแบ่งกัน"
+   },
+   {
+    "s": "moku",
+    "en": "“Soup,”",
+    "th": "“ซุป”"
+   },
+   {
+    "s": "narrator",
+    "en": "said Moku.",
+    "th": "โมกุพูด"
+   },
+   {
+    "s": "ansel",
+    "en": "“That’s the best story of all,”",
+    "th": "“นั่นแหละนิทานที่ดีที่สุดเลย”"
+   },
+   {
+    "s": "narrator",
+    "en": "said Brother Ansel, laughing.",
+    "th": "พี่แอนเซลพูดพลางหัวเราะ"
+   },
+   {
+    "s": "narrator",
+    "en": "On the second night, and the third night, and every night after, the friends shared stories by the fire. One, two, three, four, five, six nights.",
+    "th": "คืนที่สอง คืนที่สาม และทุกๆ คืนหลังจากนั้น เพื่อนๆ ก็เล่านิทานกันข้างกองไฟ หนึ่ง สอง สาม สี่ ห้า หก คืน"
+   }
+  ],
+  [
+   {
+    "s": "narrator",
+    "en": "At night, someone always stayed awake to keep watch. The friends took turns.",
+    "th": "ตอนกลางคืน จะมีคนหนึ่งตื่นอยู่เฝ้ายามเสมอ เพื่อนๆ ผลัดกันเฝ้า"
+   },
+   {
+    "s": "narrator",
+    "en": "One night it was Nori and Young Tom’s turn. They sat on a mossy rock and looked out into the dark. Owls hooted. Hoo, hoo.",
+    "th": "คืนหนึ่ง ถึงตาโนริกับทอมน้อย ทั้งสองนั่งบนก้อนหินที่มีมอสขึ้น แล้วมองออกไปในความมืด นกฮูกร้อง ฮู้ ฮู้"
+   },
+   {
+    "s": "narrator",
+    "en": "Young Tom pushed his big helmet up off his eyes. It slid right back down again.",
+    "th": "ทอมน้อยดันหมวกเหล็กใบใหญ่ขึ้นจากตา แล้วมันก็เลื่อนลงมาปิดตาอีก"
+   },
+   {
+    "s": "tom",
+    "en": "“I always worry I won’t be good enough to be a real guard,”",
+    "th": "“ผมกลัวอยู่เรื่อยเลยว่า ผมจะเก่งไม่พอที่จะเป็นองครักษ์ตัวจริง”"
+   },
+   {
+    "s": "narrator",
+    "en": "said Young Tom.",
+    "th": "ทอมน้อยพูด"
+   },
+   {
+    "s": "narrator",
+    "en": "Nori pulled his purple scarf a little tighter and thought about it.",
+    "th": "โนริดึงผ้าพันคอสีม่วงให้แน่นขึ้นอีกนิด แล้วนั่งคิด"
+   }
+  ],
+  [
+   {
+    "s": "nori",
+    "en": "“When I was small, I was scared of everything. My friends helped me, and I got braver every day,”",
+    "th": "“ตอนผมยังเล็ก ผมกลัวไปหมดทุกอย่างเลย เพื่อนๆ ช่วยผม แล้วผมก็กล้าขึ้นทุกวัน”"
+   },
+   {
+    "s": "narrator",
+    "en": "said Nori softly.",
+    "th": "โนริพูดเบาๆ"
+   },
+   {
+    "s": "tom",
+    "en": "“Every day?”",
+    "th": "“ทุกวันเลยเหรอ”"
+   },
+   {
+    "s": "narrator",
+    "en": "asked Young Tom.",
+    "th": "ทอมน้อยถาม"
+   },
+   {
+    "s": "nori",
+    "en": "“Every day. A little bit at a time,”",
+    "th": "“ทุกวัน ทีละนิด ทีละหน่อย”"
+   },
+   {
+    "s": "narrator",
+    "en": "said Nori.",
+    "th": "โนริพูด"
+   },
+   {
+    "s": "narrator",
+    "en": "Above them, a huge round moon shone silver over the trees. It looked calm and gentle.",
+    "th": "ข้างบน พระจันทร์ดวงกลมโตส่องแสงสีเงินเหนือต้นไม้ ดูสงบและอ่อนโยน"
+   },
+   {
+    "s": "tom",
+    "en": "“That moon is pretty,”",
+    "th": "“พระจันทร์ดวงนั้นสวยจัง”"
+   },
+   {
+    "s": "narrator",
+    "en": "said Young Tom.",
+    "th": "ทอมน้อยพูด"
+   },
+   {
+    "s": "nori",
+    "en": "“The Philosopher says Chandra, the fourth Demon General, has a name that means the moon,”",
+    "th": "“ท่านนักปราชญ์บอกว่า ชื่อของจันทรา นายพลปีศาจคนที่สี่ แปลว่าพระจันทร์”"
+   },
+   {
+    "s": "narrator",
+    "en": "said Nori.",
+    "th": "โนริพูด"
+   },
+   {
+    "s": "narrator",
+    "en": "Young Tom gulped. Nori patted his arm with a small flipper. Below them, Pip snored like a tiny trumpet, and a little bubble puffed out of his mouth and went pop. Otto mumbled in his sleep about coconut pie. Young Tom smiled. It was hard to be scared with friends this silly nearby.",
+    "th": "ทอมน้อยกลืนน้ำลายเอื๊อก โนริเอาปีกเล็กๆ ตบแขนเขาเบาๆ ข้างล่าง พิพกรนเสียงเหมือนแตรอันจิ๋ว มีฟองอากาศเล็กๆ ลอยออกจากปากเขา แล้วแตกดังป๊อก ออตโต้ละเมอพึมพำเรื่องพายมะพร้าว ทอมน้อยยิ้ม มีเพื่อนตลกๆ อยู่ใกล้ๆ แบบนี้ จะกลัวก็ยากหน่อยนะ"
+   }
+  ],
+  [
+   {
+    "s": "narrator",
+    "en": "On the fourth day, the path stopped at a wide, bubbly river. There was no bridge at all.",
+    "th": "วันที่สี่ ทางเดินไปหยุดอยู่ที่แม่น้ำกว้าง น้ำไหลเป็นฟองปุดๆ ไม่มีสะพานเลยสักอัน"
+   },
+   {
+    "s": "pip",
+    "en": "“Let’s go! I can swim across!”",
+    "th": "“ไปกันเลย! ผมว่ายข้ามไปได้!”"
+   },
+   {
+    "s": "narrator",
+    "en": "said Pip.",
+    "th": "พิพพูด"
+   },
+   {
+    "s": "coral",
+    "en": "“Wait, let’s think first. Not everybody can swim like us,”",
+    "th": "“เดี๋ยวก่อน คิดก่อนนะ ไม่ใช่ทุกคนจะว่ายน้ำได้เหมือนพวกเรา”"
+   },
+   {
+    "s": "narrator",
+    "en": "said Coral.",
+    "th": "คอรัลพูด"
+   },
+   {
+    "s": "narrator",
+    "en": "Coral was right. The Royal Guards wore heavy armour, and the Philosopher had his long robes. So the friends made a plan together.",
+    "th": "คอรัลพูดถูก เหล่าองครักษ์ใส่ชุดเกราะหนัก และท่านนักปราชญ์ก็ใส่เสื้อคลุมยาว เพื่อนๆ เลยช่วยกันวางแผน"
+   },
+   {
+    "s": "narrator",
+    "en": "Pip and Coral jumped in first. SPLASH! Coral’s pink tail unfurled. Pip kicked beside her, his little green fins flashing. They carried one end of a long rope to the other side.",
+    "th": "พิพกับคอรัลกระโดดลงน้ำก่อน ตูม! หางสีชมพูของคอรัลคลี่ออก พิพเตะขาอยู่ข้างๆ เธอ ครีบสีเขียวเล็กๆ ของเขาวาววับ ทั้งสองคาบปลายเชือกยาวเส้นหนึ่งไปฝั่งตรงข้าม"
+   },
+   {
+    "s": "narrator",
+    "en": "Captain Bram tied the other end to a strong tree. The guards held on to the rope and waded across, step by step. Otto and Nori swam beside Pip and Coral, quick and smooth. Moku was so tall the water only reached his tummy. He lifted the Philosopher onto his big shoulders.",
+    "th": "กัปตันแบรมผูกปลายเชือกอีกข้างไว้กับต้นไม้ที่แข็งแรง เหล่าองครักษ์จับเชือกไว้ แล้วลุยน้ำข้ามไปทีละก้าว ออตโต้กับโนริว่ายอยู่ข้างๆ พิพกับคอรัล ทั้งเร็วทั้งคล่อง โมกุตัวสูงมาก น้ำสูงแค่ท้องเขาเอง เขาอุ้มท่านนักปราชญ์ขึ้นนั่งบนไหล่ใหญ่ๆ ของเขา"
+   },
+   {
+    "s": "moku",
+    "en": "“Hold on,”",
+    "th": "“จับไว้นะ”"
+   },
+   {
+    "s": "narrator",
+    "en": "said Moku.",
+    "th": "โมกุพูด"
+   }
+  ],
+  [
+   {
+    "s": "philosopher",
+    "en": "“Thank you, Moku,”",
+    "th": "“ขอบใจนะ โมกุ”"
+   },
+   {
+    "s": "narrator",
+    "en": "said the Philosopher.",
+    "th": "ท่านนักปราชญ์พูด"
+   },
+   {
+    "s": "narrator",
+    "en": "Pip climbed out on the other bank and held out a hand. POP! Coral’s feet found the grassy bank beside him.",
+    "th": "พิพปีนขึ้นฝั่งตรงข้าม แล้วยื่นมือไปช่วย ป๊อก! เท้าของคอรัลก็เหยียบลงบนฝั่งหญ้าข้างๆ เขา"
+   },
+   {
+    "s": "narrator",
+    "en": "That night, Coral checked the supplies again. Otto peeked into the snack bag and gasped.",
+    "th": "คืนนั้น คอรัลตรวจของอีกครั้ง ออตโต้แอบมองในถุงขนม แล้วร้องเฮือก"
+   },
+   {
+    "s": "otto",
+    "en": "“Oh no, only three biscuits left!”",
+    "th": "“แย่แล้ว เหลือบิสกิตแค่สามชิ้นเอง!”"
+   },
+   {
+    "s": "narrator",
+    "en": "said Otto.",
+    "th": "ออตโต้พูด"
+   },
+   {
+    "s": "coral",
+    "en": "“Then we share them. One small piece for everyone,”",
+    "th": "“งั้นเราก็แบ่งกันนะ ทุกคนได้ชิ้นเล็กๆ คนละชิ้น”"
+   },
+   {
+    "s": "narrator",
+    "en": "said Coral.",
+    "th": "คอรัลพูด"
+   },
+   {
+    "s": "narrator",
+    "en": "And they did. A small piece tastes better when everybody gets one.",
+    "th": "แล้วพวกเขาก็แบ่งกันจริงๆ ขนมชิ้นเล็กๆ อร่อยกว่า เมื่อทุกคนได้กินด้วยกัน"
+   }
+  ],
+  [
+   {
+    "s": "narrator",
+    "en": "On the seventh day, the friends climbed one last hill. At the top, they stopped and stared.",
+    "th": "วันที่เจ็ด เพื่อนๆ ปีนเนินเขาลูกสุดท้าย พอถึงยอด ทุกคนก็หยุด แล้วมองตาค้าง"
+   },
+   {
+    "s": "narrator",
+    "en": "Below them lay a big, busy port city right beside the ocean. Boats bobbed in the harbour. Seagulls called. The air smelled of salt and fresh bread.",
+    "th": "ข้างล่างเป็นเมืองท่าใหญ่ คึกคักมาก อยู่ติดริมทะเล เรือลอยโยกเยกอยู่ในท่าเรือ นกนางนวลส่งเสียงร้อง อากาศมีกลิ่นเค็มของทะเลกับกลิ่นขนมปังอบใหม่ๆ"
+   },
+   {
+    "s": "narrator",
+    "en": "And everywhere there were demons.",
+    "th": "และมีปีศาจอยู่ทุกหนทุกแห่ง"
+   },
+   {
+    "s": "narrator",
+    "en": "But these demons were not scary at all. They had little horns, and they were very busy. Some carried baskets full of fish and fruit. Some hammered nails into old boats, tap, tap, tap. Some sold hot, steaming buns at little stalls.",
+    "th": "แต่ปีศาจพวกนี้ไม่น่ากลัวเลยสักนิด พวกเขามีเขาเล็กๆ และยุ่งกันมาก บางตัวแบกตะกร้าที่มีปลากับผลไม้เต็มไปหมด บางตัวตอกตะปูซ่อมเรือเก่า ก๊อก ก๊อก ก๊อก บางตัวขายซาลาเปาร้อนๆ ควันฉุยอยู่ที่ร้านเล็กๆ"
+   },
+   {
+    "s": "nori",
+    "en": "“They look so busy and happy,”",
+    "th": "“พวกเขาดูยุ่งแล้วก็มีความสุขจังเลย”"
+   },
+   {
+    "s": "narrator",
+    "en": "said Nori softly.",
+    "th": "โนริพูดเบาๆ"
+   }
+  ],
+  [
+   {
+    "s": "pip",
+    "en": "“I thought a Demon General’s city would be dark and gloomy,”",
+    "th": "“ผมนึกว่าเมืองของนายพลปีศาจจะมืดๆ แล้วก็น่ากลัวซะอีก”"
+   },
+   {
+    "s": "narrator",
+    "en": "said Pip.",
+    "th": "พิพพูด"
+   },
+   {
+    "s": "coral",
+    "en": "“It looks like a market day,”",
+    "th": "“ดูเหมือนวันตลาดนัดเลยนะ”"
+   },
+   {
+    "s": "narrator",
+    "en": "said Coral.",
+    "th": "คอรัลพูด"
+   },
+   {
+    "s": "narrator",
+    "en": "Otto’s nose was twitching like mad.",
+    "th": "จมูกของออตโต้กระดิกฟุดฟิดไม่หยุด"
+   },
+   {
+    "s": "otto",
+    "en": "“I smell fish buns. I’m almost sure I smell fish buns,”",
+    "th": "“ผมได้กลิ่นซาลาเปาไส้ปลา ผมแทบจะแน่ใจเลยว่าได้กลิ่นซาลาเปาไส้ปลา”"
+   },
+   {
+    "s": "narrator",
+    "en": "said Otto.",
+    "th": "ออตโต้พูด"
+   },
+   {
+    "s": "narrator",
+    "en": "A little demon girl skipped past with a kite shaped like a smiling sun. She waved at Moku. Moku waved back very slowly, so he would not scare her.",
+    "th": "เด็กหญิงปีศาจตัวเล็กๆ กระโดดโลดเต้นผ่านไป ถือว่าวรูปพระอาทิตย์ยิ้ม เธอโบกมือให้โมกุ โมกุโบกมือตอบช้าๆ จะได้ไม่ทำให้เธอตกใจ"
+   },
+   {
+    "s": "philosopher",
+    "en": "“This city is lively, not frightening. Still, let us be polite and careful,”",
+    "th": "“เมืองนี้คึกคัก ไม่ได้น่ากลัวเลย ถึงอย่างนั้น เราก็ต้องสุภาพและระมัดระวังนะ”"
+   },
+   {
+    "s": "narrator",
+    "en": "said the Philosopher.",
+    "th": "ท่านนักปราชญ์พูด"
+   },
+   {
+    "s": "narrator",
+    "en": "Captain Bram straightened his cape, and the Royal Guards walked in a neat line. Together, they went down the hill towards the city gate.",
+    "th": "กัปตันแบรมจัดผ้าคลุมให้เรียบร้อย แล้วเหล่าองครักษ์ก็เดินเป็นแถวตรง ทุกคนเดินลงเนินไปด้วยกัน ตรงไปที่ประตูเมือง"
+   }
+  ],
+  [
+   {
+    "s": "narrator",
+    "en": "The city gate was very tall. It was made of grey stone, with blue flags on top. High up on the wall, two demon guards in round helmets leaned over to look down.",
+    "th": "ประตูเมืองสูงมาก ทำจากหินสีเทา มีธงสีฟ้าอยู่ข้างบน สูงขึ้นไปบนกำแพง มีทหารยามปีศาจสองตัวใส่หมวกเหล็กกลมๆ ชะโงกหน้าลงมามอง"
+   },
+   {
+    "s": "narrator",
+    "en": "Everyone looked at each other. Who would speak first?",
+    "th": "ทุกคนหันมามองหน้ากัน ใครจะพูดก่อนดีนะ"
+   },
+   {
+    "s": "narrator",
+    "en": "Pip took a deep breath. He stood up as straight as a little merboy could stand on two little legs. Then he stepped forward, all by himself, right in front of the big gate.",
+    "th": "พิพหายใจเข้าลึกๆ เขายืนตัวตรงที่สุดเท่าที่เด็กชายเงือกตัวน้อยจะยืนด้วยขาเล็กๆ สองข้างได้ แล้วเขาก็ก้าวออกไปคนเดียว ไปยืนตรงหน้าประตูใหญ่"
+   },
+   {
+    "s": "pip",
+    "en": "“We have come to meet Chandra,”",
+    "th": "“พวกเรามาพบจันทราครับ”"
+   },
+   {
+    "s": "narrator",
+    "en": "said Pip.",
+    "th": "พิพพูด"
+   },
+   {
+    "s": "narrator",
+    "en": "His voice was small, but it was clear and brave.",
+    "th": "เสียงของเขาเล็กนิดเดียว แต่ชัดเจนและกล้าหาญ"
+   }
+  ],
+  [
+   {
+    "s": "narrator",
+    "en": "The two guards on the wall looked at Pip. Then they looked at each other. Then they looked at Pip again.",
+    "th": "ทหารยามสองตัวบนกำแพงมองพิพ แล้วมองหน้ากัน แล้วก็มองพิพอีกที"
+   },
+   {
+    "s": "demon_guard_a",
+    "en": "“Did you hear that?”",
+    "th": "“ได้ยินไหม”"
+   },
+   {
+    "s": "narrator",
+    "en": "whispered one guard.",
+    "th": "ทหารยามตัวหนึ่งกระซิบ"
+   },
+   {
+    "s": "demon_guard_b",
+    "en": "“I heard it,”",
+    "th": "“ได้ยินแล้ว”"
+   },
+   {
+    "s": "narrator",
+    "en": "whispered the other guard.",
+    "th": "ทหารยามอีกตัวกระซิบ"
+   },
+   {
+    "s": "narrator",
+    "en": "They disappeared inside the gatehouse. Clomp, clomp, clomp went their boots on the stairs.",
+    "th": "แล้วทั้งสองก็หายเข้าไปในป้อมประตู รองเท้าบู๊ตดังบนบันได ตึง ตึง ตึง"
+   },
+   {
+    "s": "coral",
+    "en": "“Well done, Pip,”",
+    "th": "“เก่งมากเลย พิพ”"
+   },
+   {
+    "s": "narrator",
+    "en": "said Coral, squeezing his hand.",
+    "th": "คอรัลพูดพลางบีบมือเขา"
+   },
+   {
+    "s": "pip",
+    "en": "“Was that brave or silly?”",
+    "th": "“เมื่อกี้ผมกล้าหาญ หรือว่าบ๊องกันแน่”"
+   },
+   {
+    "s": "narrator",
+    "en": "asked Pip.",
+    "th": "พิพถาม"
+   },
+   {
+    "s": "otto",
+    "en": "“Brave. A little bit silly too,”",
+    "th": "“กล้าหาญ แล้วก็บ๊องนิดหน่อยด้วย”"
+   },
+   {
+    "s": "narrator",
+    "en": "giggled Otto.",
+    "th": "ออตโต้หัวเราะคิกคัก"
+   },
+   {
+    "s": "narrator",
+    "en": "The friends waited. The wind flapped the flags. A seagull landed on Moku’s head, and Moku did not move at all, because he did not want to frighten it. Then, slowly, with a long creak, the great gate began to open.",
+    "th": "เพื่อนๆ รอ ลมพัดธงดังพึ่บพั่บ นกนางนวลตัวหนึ่งบินมาเกาะบนหัวโมกุ โมกุไม่ขยับเลยสักนิด เพราะเขาไม่อยากให้มันตกใจ แล้วประตูใหญ่ก็ค่อยๆ เปิดออก ดังเอี๊ยดยาว"
+   }
+  ],
+  [
+   {
+    "s": "narrator",
+    "en": "Through the open gate came two figures.",
+    "th": "มีสองคนเดินออกมาจากประตูที่เปิดอยู่"
+   },
+   {
+    "s": "narrator",
+    "en": "The first was calm and quiet. Her long silver hair fell over her deep royal-blue robe, with a little crescent moon shining on the front. Her eyes were thoughtful and kind. This was Chandra, the fourth Demon General.",
+    "th": "คนแรกดูใจเย็นและเงียบๆ ผมสีเงินยาวๆ ของเธอยาวลงมาถึงชุดคลุมสีน้ำเงินเข้ม ข้างหน้าชุดมีพระจันทร์เสี้ยวดวงเล็กส่องแสงอยู่ ตาของเธอดูช่างคิดและใจดี เธอคือจันทรา นายพลปีศาจคนที่สี่"
+   },
+   {
+    "s": "narrator",
+    "en": "The second was taller, and he seemed to glow like a summer afternoon. His cape was gold and orange, and his bright orange hair stood out like rays of the sun. He stood with his hands on his hips and a big, bright grin. This was Chandra’s older brother, Suriya.",
+    "th": "คนที่สองตัวสูงกว่า และดูเหมือนจะเรืองแสงเหมือนบ่ายวันหน้าร้อน ผ้าคลุมของเขาเป็นสีทองกับสีส้ม ผมสีส้มสดของเขาชี้ตั้งเหมือนแสงของพระอาทิตย์ เขายืนเท้าสะเอว ยิ้มกว้างสดใส เขาคือสุริยะ พี่ชายของจันทรา"
+   },
+   {
+    "s": "narrator",
+    "en": "Everyone froze, like statues in a game.",
+    "th": "ทุกคนยืนนิ่งค้าง เหมือนรูปปั้นในเกมเลย"
+   },
+   {
+    "s": "philosopher",
+    "en": "“That is Suriya, the Demon King,”",
+    "th": "“นั่นคือสุริยะ ราชาปีศาจ”"
+   },
+   {
+    "s": "narrator",
+    "en": "whispered the Philosopher.",
+    "th": "ท่านนักปราชญ์กระซิบ"
+   }
+  ],
+  [
+   {
+    "s": "narrator",
+    "en": "The Royal Guards stepped quickly into position, shoulder to shoulder. Captain Bram stood in front. Moku gripped his big round shield and held it up to protect his friends.",
+    "th": "เหล่าองครักษ์รีบเข้าประจำที่ ยืนไหล่ชนไหล่ กัปตันแบรมยืนอยู่ข้างหน้า โมกุจับโล่กลมใบใหญ่ไว้แน่น แล้วยกขึ้นปกป้องเพื่อนๆ"
+   },
+   {
+    "s": "narrator",
+    "en": "Otto hid behind Moku’s leg. Nori held the end of his purple scarf. Coral held Pip’s hand tightly.",
+    "th": "ออตโต้แอบอยู่หลังขาของโมกุ โนริกำปลายผ้าพันคอสีม่วงไว้ คอรัลจับมือพิพไว้แน่น"
+   },
+   {
+    "s": "coral",
+    "en": "“We only came to meet one Demon General,”",
+    "th": "“เราตั้งใจมาพบนายพลปีศาจแค่คนเดียวนะ”"
+   },
+   {
+    "s": "narrator",
+    "en": "whispered Coral.",
+    "th": "คอรัลกระซิบ"
+   },
+   {
+    "s": "pip",
+    "en": "“Now there are two of them,”",
+    "th": "“แต่ตอนนี้มีตั้งสองคน”"
+   },
+   {
+    "s": "narrator",
+    "en": "whispered Pip.",
+    "th": "พิพกระซิบ"
+   },
+   {
+    "s": "narrator",
+    "en": "They had not expected to meet the Demon King so soon. The wind stopped. The seagulls went quiet. And Suriya slowly raised one hand.",
+    "th": "พวกเขาไม่คิดเลยว่าจะได้เจอราชาปีศาจเร็วขนาดนี้ ลมหยุดพัด นกนางนวลเงียบเสียง แล้วสุริยะก็ค่อยๆ ยกมือขึ้นข้างหนึ่ง"
+   },
+   {
+    "s": "narrator",
+    "en": "Lesson: On a long journey, we help each other, share what we have, and take turns.",
+    "th": "บทเรียน เวลาเดินทางไกล เราช่วยเหลือกัน แบ่งปันสิ่งที่มี และผลัดกันทำหน้าที่"
+   }
+  ]
+ ]
+}

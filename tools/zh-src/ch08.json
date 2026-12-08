@@ -1,0 +1,952 @@
+{
+ "chapter": 8,
+ "title": {
+  "en": "The Rescue of Glim's Family",
+  "th": "ช่วยครอบครัวของกลิม"
+ },
+ "pages": [
+  [
+   {
+    "s": "narrator",
+    "en": "From the sixth island, the five friends set off along the last and widest part of the Silver Ribbon. It was a wide, shallow sea.",
+    "th": "จากเกาะที่หก เพื่อนทั้งห้าออกเดินทางไปตามสายริบบิ้นเงินช่วงสุดท้าย ช่วงที่กว้างที่สุด ตรงนั้นเป็นทะเลกว้างที่น้ำตื้นๆ"
+   },
+   {
+    "s": "narrator",
+    "en": "Pip kicked his feet and Coral swept her pink tail through the water. Swish, swish. Moku was so tall that the water only came up to his tummy, so he waded along slowly with Otto and Nori riding on his shoulders.",
+    "th": "พิพเตะขา คอรัลสะบัดหางสีชมพูไปในน้ำ ฟิ้ว ฟิ้ว โมกุตัวสูงมาก น้ำเลยสูงแค่พุงของเขา เขาจึงเดินลุยน้ำไปช้าๆ โดยมีออตโต้กับโนรินั่งอยู่บนไหล่"
+   },
+   {
+    "s": "otto",
+    "en": "“This is the best seat ever,”",
+    "th": "“ที่นั่งนี้ดีที่สุดเลย”"
+   },
+   {
+    "s": "narrator",
+    "en": "giggled Otto.",
+    "th": "ออตโต้หัวเราะคิกคัก"
+   },
+   {
+    "s": "nori",
+    "en": "“It’s very high,”",
+    "th": "“สูงมากเลยครับ”"
+   },
+   {
+    "s": "narrator",
+    "en": "said Nori softly, holding on to Moku’s ear.",
+    "th": "โนริพูดเบาๆ พลางจับหูของโมกุไว้"
+   },
+   {
+    "s": "narrator",
+    "en": "The sun was going down. The water turned purple, then dark blue.",
+    "th": "พระอาทิตย์กำลังตก น้ำกลายเป็นสีม่วง แล้วก็เป็นสีน้ำเงินเข้ม"
+   },
+   {
+    "s": "narrator",
+    "en": "Then Pip’s sharp eyes spotted something. A tiny light, bobbing in the water. Bob, bob, bob. It was coming closer.",
+    "th": "แล้วตาไวๆ ของพิพก็เห็นอะไรบางอย่าง แสงไฟดวงจิ๋ว ลอยขึ้นลงอยู่ในน้ำ ดึ๋ง ดึ๋ง ดึ๋ง มันกำลังใกล้เข้ามา"
+   }
+  ],
+  [
+   {
+    "s": "pip",
+    "en": "“Look!”",
+    "th": "“ดูสิ!”"
+   },
+   {
+    "s": "narrator",
+    "en": "said Pip.",
+    "th": "พิพบอก"
+   },
+   {
+    "s": "pip",
+    "en": "“A little light in the sea!”",
+    "th": "“มีแสงไฟดวงเล็กๆ อยู่ในทะเล!”"
+   },
+   {
+    "s": "otto",
+    "en": "“Is it a star that fell down?”",
+    "th": "“ดาวตกลงมาหรือเปล่า”"
+   },
+   {
+    "s": "narrator",
+    "en": "asked Otto.",
+    "th": "ออตโต้ถาม"
+   },
+   {
+    "s": "narrator",
+    "en": "The light came closer and closer. It was hanging from a long stalk on top of a funny little fish. The fish had a big round mouth, little teeth and worried eyes.",
+    "th": "แสงไฟใกล้เข้ามา ใกล้เข้ามา มันห้อยอยู่ปลายก้านยาวๆ บนหัวของปลาตัวเล็กหน้าตาตลกๆ ตัวหนึ่ง ปลาตัวนั้นมีปากกลมโต ฟันเล็กๆ และตาที่ดูกังวล"
+   },
+   {
+    "s": "narrator",
+    "en": "It was an anglerfish. His name was Glim.",
+    "th": "มันเป็นปลาตกเบ็ด ชื่อของเขาคือกลิม"
+   },
+   {
+    "s": "narrator",
+    "en": "Glim was swimming very fast, puffing and panting. His little light was shaking. He looked very worried about something.",
+    "th": "กลิมว่ายน้ำเร็วมาก หอบแฮ่กๆ แสงไฟดวงเล็กของเขาสั่นไปหมด เขาดูกังวลเรื่องอะไรบางอย่างมาก"
+   },
+   {
+    "s": "coral",
+    "en": "“Hello,”",
+    "th": "“สวัสดีจ้ะ”"
+   },
+   {
+    "s": "narrator",
+    "en": "said Coral gently.",
+    "th": "คอรัลพูดอย่างอ่อนโยน"
+   },
+   {
+    "s": "coral",
+    "en": "“Are you all right?”",
+    "th": "“เป็นอะไรหรือเปล่า”"
+   },
+   {
+    "s": "narrator",
+    "en": "Glim stopped right in front of them. His light wobbled up and down.",
+    "th": "กลิมหยุดตรงหน้าพวกเขาพอดี แสงไฟของเขาโยกขึ้นโยกลง"
+   }
+  ],
+  [
+   {
+    "s": "glim",
+    "en": "“Please help me!”",
+    "th": "“ช่วยผมด้วย!”"
+   },
+   {
+    "s": "narrator",
+    "en": "Glim said.",
+    "th": "กลิมพูด"
+   },
+   {
+    "s": "narrator",
+    "en": "The friends gathered around him. Even Moku bent down low to listen. Glim’s little light flickered and flickered.",
+    "th": "เพื่อนๆ มารวมกันรอบตัวเขา แม้แต่โมกุก็ก้มตัวลงต่ำๆ เพื่อฟัง แสงไฟดวงเล็กของกลิมกะพริบ กะพริบ"
+   },
+   {
+    "s": "pip",
+    "en": "“What’s wrong?”",
+    "th": "“เกิดอะไรขึ้นเหรอ”"
+   },
+   {
+    "s": "narrator",
+    "en": "asked Pip.",
+    "th": "พิพถาม"
+   },
+   {
+    "s": "glim",
+    "en": "“A giant Megalodon named Grumble is threatening my family!”",
+    "th": "“เมกาโลดอนยักษ์ชื่อกรัมเบิ้ล มาขู่ครอบครัวของผม!”"
+   },
+   {
+    "s": "narrator",
+    "en": "said Glim.",
+    "th": "กลิมพูด"
+   },
+   {
+    "s": "narrator",
+    "en": "He pointed with his fin. Far away, in the dark water, the friends could see lots of tiny lights. Those were Glim’s family. His mum, his dad, his granny and his little brothers and sisters.",
+    "th": "เขาใช้ครีบชี้ไป ไกลออกไปในน้ำมืดๆ เพื่อนๆ เห็นแสงไฟดวงจิ๋วมากมาย นั่นคือครอบครัวของกลิม มีแม่ พ่อ คุณยาย และน้องๆ ตัวเล็กๆ ของเขา"
+   },
+   {
+    "s": "narrator",
+    "en": "And swimming around them, in slow, big circles, was a huge grey fin.",
+    "th": "แล้วที่ว่ายวนอยู่รอบๆ พวกเขา เป็นวงกว้างๆ ช้าๆ คือครีบสีเทาอันมหึมา"
+   },
+   {
+    "s": "narrator",
+    "en": "Swish. Swish. Swish.",
+    "th": "ฟิ้ว ฟิ้ว ฟิ้ว"
+   },
+   {
+    "s": "glim",
+    "en": "“That’s Grumble,”",
+    "th": "“นั่นแหละกรัมเบิ้ล”"
+   },
+   {
+    "s": "narrator",
+    "en": "whispered Glim.",
+    "th": "กลิมกระซิบ"
+   },
+   {
+    "s": "glim",
+    "en": "“He came up from the deep. He says our lights keep him awake at night. He wants us to leave our home, and he keeps snapping at us and gobbling up our supper!”",
+    "th": "“เขาขึ้นมาจากทะเลลึก เขาบอกว่าแสงไฟของพวกเราทำให้เขานอนไม่หลับตอนกลางคืน เขาอยากให้พวกเราย้ายออกจากบ้าน เขาคอยงับใส่พวกเรา แล้วก็ฮุบข้าวเย็นของพวกเราไปกินหมดเลย!”"
+   }
+  ],
+  [
+   {
+    "s": "otto",
+    "en": "“That’s not fair,”",
+    "th": "“แบบนั้นไม่ยุติธรรมนะ”"
+   },
+   {
+    "s": "narrator",
+    "en": "said Otto.",
+    "th": "ออตโต้พูด"
+   },
+   {
+    "s": "otto",
+    "en": "“Nobody should take somebody’s home.”",
+    "th": "“ไม่มีใครควรมาแย่งบ้านของคนอื่น”"
+   },
+   {
+    "s": "narrator",
+    "en": "Pip looked at the tiny lights. He thought about his own home, with his mum and dad. He thought about how he would feel if someone scared them.",
+    "th": "พิพมองแสงไฟดวงจิ๋วพวกนั้น เขานึกถึงบ้านของตัวเอง ที่มีแม่กับพ่ออยู่ เขานึกว่าถ้ามีใครมาทำให้พ่อแม่กลัว เขาจะรู้สึกยังไง"
+   },
+   {
+    "s": "narrator",
+    "en": "Then he remembered the very first rule from his parents. Be kind and help others.",
+    "th": "แล้วเขาก็นึกถึงกฎข้อแรกที่สุดของพ่อแม่ขึ้นมาได้ ใจดี และช่วยเหลือคนอื่น"
+   },
+   {
+    "s": "narrator",
+    "en": "Pip looked at his friends.",
+    "th": "พิพมองเพื่อนๆ"
+   },
+   {
+    "s": "pip",
+    "en": "“We should help him!”",
+    "th": "“เราต้องช่วยเขานะ!”"
+   },
+   {
+    "s": "narrator",
+    "en": "said Pip.",
+    "th": "พิพพูด"
+   },
+   {
+    "s": "narrator",
+    "en": "Coral nodded. Nori nodded. Otto nodded so hard his ears flapped.",
+    "th": "คอรัลพยักหน้า โนริพยักหน้า ออตโต้พยักหน้าแรงจนหูกระพือ"
+   },
+   {
+    "s": "narrator",
+    "en": "Moku nodded slowly, once.",
+    "th": "โมกุพยักหน้าช้าๆ หนึ่งครั้ง"
+   }
+  ],
+  [
+   {
+    "s": "narrator",
+    "en": "Glim explained that Grumble was much bigger and stronger than they were.",
+    "th": "กลิมเล่าว่า กรัมเบิ้ลตัวใหญ่กว่าและแข็งแรงกว่าพวกเขามาก"
+   },
+   {
+    "s": "glim",
+    "en": "“He is bigger than a boat,”",
+    "th": "“เขาตัวใหญ่กว่าเรืออีก”"
+   },
+   {
+    "s": "narrator",
+    "en": "said Glim.",
+    "th": "กลิมพูด"
+   },
+   {
+    "s": "glim",
+    "en": "“He has teeth like a fence. And he is very, very grumpy.”",
+    "th": "“ฟันของเขาเรียงเป็นแถวเหมือนรั้ว แล้วเขาก็ขี้หงุดหงิดมากๆ เลย”"
+   },
+   {
+    "s": "pip",
+    "en": "“The sea monster of the old stories!”",
+    "th": "“สัตว์ประหลาดทะเลในนิทานเก่าๆ!”"
+   },
+   {
+    "s": "narrator",
+    "en": "whispered Pip.",
+    "th": "พิพกระซิบ"
+   },
+   {
+    "s": "narrator",
+    "en": "Otto gulped. Nori held his purple scarf. Even Pip felt a little shiver go all the way down to his toes.",
+    "th": "ออตโต้กลืนน้ำลายเอื๊อก โนริจับผ้าพันคอสีม่วงไว้ แม้แต่พิพก็รู้สึกขนลุกซู่ไปจนถึงปลายเท้า"
+   },
+   {
+    "s": "narrator",
+    "en": "But the friends were determined to help.",
+    "th": "แต่เพื่อนๆ ตั้งใจแน่วแน่ว่าจะช่วย"
+   },
+   {
+    "s": "coral",
+    "en": "“We don’t have to be bigger than him,”",
+    "th": "“เราไม่ต้องตัวใหญ่กว่าเขาหรอก”"
+   },
+   {
+    "s": "narrator",
+    "en": "said Coral.",
+    "th": "คอรัลบอก"
+   },
+   {
+    "s": "coral",
+    "en": "“We just have to be smarter. And we don’t want to hurt anyone. We just want Glim’s family to be safe.”",
+    "th": "“เราแค่ต้องฉลาดกว่า แล้วเราก็ไม่อยากทำร้ายใครด้วย เราแค่อยากให้ครอบครัวของกลิมปลอดภัย”"
+   }
+  ],
+  [
+   {
+    "s": "narrator",
+    "en": "Moku bent down low, so his big face was close to Glim’s little light. He spoke slowly, but his voice was strong.",
+    "th": "โมกุก้มตัวลงต่ำๆ จนหน้าใหญ่ๆ ของเขาอยู่ใกล้แสงไฟดวงเล็กของกลิม เขาพูดช้าๆ แต่เสียงหนักแน่น"
+   },
+   {
+    "s": "moku",
+    "en": "“We’ll work together,”",
+    "th": "“เราจะ ช่วยกัน”"
+   },
+   {
+    "s": "narrator",
+    "en": "Moku said bravely.",
+    "th": "โมกุพูดอย่างกล้าหาญ"
+   },
+   {
+    "s": "narrator",
+    "en": "Glim looked up at the big baby giant. His light stopped shaking.",
+    "th": "กลิมเงยหน้ามองยักษ์เด็กตัวโต แสงไฟของเขาหยุดสั่นแล้ว"
+   },
+   {
+    "s": "glim",
+    "en": "“You will?”",
+    "th": "“จริงเหรอ”"
+   },
+   {
+    "s": "narrator",
+    "en": "said Glim.",
+    "th": "กลิมพูด"
+   },
+   {
+    "s": "moku",
+    "en": "“Yes,”",
+    "th": "“จริง”"
+   },
+   {
+    "s": "narrator",
+    "en": "said Moku.",
+    "th": "โมกุตอบ"
+   },
+   {
+    "s": "pip",
+    "en": "“All of us,”",
+    "th": "“พวกเราทุกคนเลย”"
+   },
+   {
+    "s": "narrator",
+    "en": "said Pip.",
+    "th": "พิพบอก"
+   },
+   {
+    "s": "pip",
+    "en": "“Remember our rules. Stay together. Never give up.”",
+    "th": "“จำกฎของเราไว้นะ อยู่ด้วยกัน ไม่ยอมแพ้”"
+   },
+   {
+    "s": "coral",
+    "en": "“And be careful,”",
+    "th": "“แล้วก็ระวังตัวด้วย”"
+   },
+   {
+    "s": "narrator",
+    "en": "said Coral.",
+    "th": "คอรัลบอก"
+   },
+   {
+    "s": "otto",
+    "en": "“And maybe have a snack after,”",
+    "th": "“แล้วเสร็จแล้วอาจจะกินขนมกันสักหน่อย”"
+   },
+   {
+    "s": "narrator",
+    "en": "said Otto.",
+    "th": "ออตโต้บอก"
+   },
+   {
+    "s": "narrator",
+    "en": "Everyone laughed a little, even Glim. It made them all feel braver.",
+    "th": "ทุกคนหัวเราะกันนิดๆ แม้แต่กลิมก็หัวเราะ มันทำให้ทุกคนรู้สึกกล้าขึ้น"
+   },
+   {
+    "s": "coral",
+    "en": "“Now,”",
+    "th": "“เอาล่ะ”"
+   },
+   {
+    "s": "narrator",
+    "en": "said Coral,",
+    "th": "คอรัลบอก"
+   },
+   {
+    "s": "coral",
+    "en": "“let’s make a plan. Wait, let’s think first. What can each of us do best?”",
+    "th": "“มาวางแผนกัน เดี๋ยวก่อน มาคิดกันก่อน พวกเราแต่ละคนทำอะไรได้ดีที่สุด”"
+   }
+  ],
+  [
+   {
+    "s": "narrator",
+    "en": "The five friends made a plan.",
+    "th": "เพื่อนทั้งห้าช่วยกันวางแผน"
+   },
+   {
+    "s": "narrator",
+    "en": "Coral drew it in the sand with her finger.",
+    "th": "คอรัลใช้นิ้ววาดแผนลงบนทราย"
+   },
+   {
+    "s": "coral",
+    "en": "“Here is Glim’s home,”",
+    "th": "“ตรงนี้คือบ้านของกลิม”"
+   },
+   {
+    "s": "narrator",
+    "en": "said Coral.",
+    "th": "คอรัลบอก"
+   },
+   {
+    "s": "coral",
+    "en": "“And here, behind it, is a safe little cave. Glim’s family can hide inside. But the door is big. Grumble could get in.”",
+    "th": "“แล้วตรงนี้ ข้างหลังบ้าน มีถ้ำเล็กๆ ที่ปลอดภัย ครอบครัวของกลิมเข้าไปซ่อนข้างในได้ แต่ประตูถ้ำใหญ่ กรัมเบิ้ลอาจจะเข้าไปได้”"
+   },
+   {
+    "s": "moku",
+    "en": "“I can close the door,”",
+    "th": "“ผมปิดประตูได้”"
+   },
+   {
+    "s": "narrator",
+    "en": "said Moku.",
+    "th": "โมกุบอก"
+   },
+   {
+    "s": "moku",
+    "en": "“With a rock. A big one. Gently.”",
+    "th": "“ใช้ก้อนหิน ก้อนใหญ่ เบาๆ”"
+   },
+   {
+    "s": "coral",
+    "en": "“Good,”",
+    "th": "“ดีเลย”"
+   },
+   {
+    "s": "narrator",
+    "en": "said Coral.",
+    "th": "คอรัลบอก"
+   },
+   {
+    "s": "coral",
+    "en": "“Nori, you swim fast and smooth. Can you guide Glim’s family into the cave?”",
+    "th": "“โนริ เธอว่ายน้ำเร็วและนิ่มนวล เธอพาครอบครัวของกลิมเข้าไปในถ้ำได้ไหม”"
+   },
+   {
+    "s": "nori",
+    "en": "“I can,”",
+    "th": "“ได้ครับ”"
+   },
+   {
+    "s": "narrator",
+    "en": "said Nori softly.",
+    "th": "โนริพูดเบาๆ"
+   },
+   {
+    "s": "nori",
+    "en": "“I’ll go quietly, so nobody is scared.”",
+    "th": "“ผมจะไปเงียบๆ จะได้ไม่มีใครกลัว”"
+   },
+   {
+    "s": "coral",
+    "en": "“Pip, you have the sharpest eyes,”",
+    "th": "“พิพ เธอตาไวที่สุด”"
+   },
+   {
+    "s": "narrator",
+    "en": "said Coral.",
+    "th": "คอรัลบอก"
+   },
+   {
+    "s": "coral",
+    "en": "“You can look left, then right, quick as a blink. You can be our lookout.”",
+    "th": "“เธอมองซ้าย แล้วมองขวา ได้เร็วเท่ากะพริบตา เธอเป็นคนคอยดูต้นทางให้เรานะ”"
+   }
+  ],
+  [
+   {
+    "s": "pip",
+    "en": "“I’ll watch everything,”",
+    "th": "“ผมจะคอยดูทุกอย่างเลย”"
+   },
+   {
+    "s": "narrator",
+    "en": "said Pip.",
+    "th": "พิพบอก"
+   },
+   {
+    "s": "pip",
+    "en": "“Both ways!”",
+    "th": "“ดูทั้งสองทางเลย!”"
+   },
+   {
+    "s": "otto",
+    "en": "“And me?”",
+    "th": "“แล้วผมล่ะ”"
+   },
+   {
+    "s": "narrator",
+    "en": "asked Otto.",
+    "th": "ออตโต้ถาม"
+   },
+   {
+    "s": "otto",
+    "en": "“What do I do?”",
+    "th": "“ผมทำอะไรดี”"
+   },
+   {
+    "s": "coral",
+    "en": "“You’re the best at being silly,”",
+    "th": "“เธอเก่งที่สุดเรื่องทำตัวตลก”"
+   },
+   {
+    "s": "narrator",
+    "en": "said Coral.",
+    "th": "คอรัลบอก"
+   },
+   {
+    "s": "coral",
+    "en": "“Can you and Glim keep Grumble busy, far away from the cave, while everyone hides? But stay safe and far away from his mouth.”",
+    "th": "“เธอกับกลิมช่วยหลอกล่อกรัมเบิ้ลให้อยู่ไกลๆ ถ้ำ ระหว่างที่ทุกคนซ่อนตัวได้ไหม แต่ต้องปลอดภัยนะ อยู่ห่างๆ ปากของเขาไว้”"
+   },
+   {
+    "s": "narrator",
+    "en": "Otto grinned his cheekiest grin.",
+    "th": "ออตโต้ยิ้มกว้างแบบทะเล้นที่สุด"
+   },
+   {
+    "s": "otto",
+    "en": "“Being silly is my favourite thing,”",
+    "th": "“ทำตัวตลกเป็นเรื่องที่ผมชอบที่สุดเลย”"
+   },
+   {
+    "s": "narrator",
+    "en": "said Otto.",
+    "th": "ออตโต้บอก"
+   },
+   {
+    "s": "narrator",
+    "en": "Glim wiggled his light.",
+    "th": "กลิมส่ายแสงไฟไปมา"
+   },
+   {
+    "s": "glim",
+    "en": "“And my light can help. Grumble always follows lights,”",
+    "th": "“แสงไฟของผมก็ช่วยได้นะ กรัมเบิ้ลชอบตามแสงไฟตลอดเลย”"
+   },
+   {
+    "s": "narrator",
+    "en": "said Glim.",
+    "th": "กลิมบอก"
+   },
+   {
+    "s": "narrator",
+    "en": "Coral covered her glowing crown with seaweed. Pip hid his necklace in his hand.",
+    "th": "คอรัลเอาสาหร่ายปิดมงกุฎเรืองแสงของเธอไว้ พิพซ่อนสร้อยคอไว้ในมือ"
+   },
+   {
+    "s": "pip",
+    "en": "“Then everyone has a job,”",
+    "th": "“งั้นทุกคนก็มีหน้าที่แล้ว”"
+   },
+   {
+    "s": "narrator",
+    "en": "said Pip.",
+    "th": "พิพบอก"
+   },
+   {
+    "s": "pip",
+    "en": "“Ready?”",
+    "th": "“พร้อมไหม”"
+   },
+   {
+    "s": "all",
+    "en": "“Ready!”",
+    "th": "“พร้อม!”"
+   },
+   {
+    "s": "narrator",
+    "en": "they all said together.",
+    "th": "ทุกคนพูดพร้อมกัน"
+   }
+  ],
+  [
+   {
+    "s": "narrator",
+    "en": "Grumble came swimming around the rocks. He was very big and very grey, with a long frowny face and sleepy, grumpy eyes. His big tail swished slowly from side to side.",
+    "th": "กรัมเบิ้ลว่ายอ้อมโขดหินมา เขาตัวใหญ่มาก สีเทา หน้ายาว ขมวดคิ้ว ตาง่วงๆ หงุดหงิด หางใหญ่ๆ ของเขาสะบัดช้าๆ ไปมา"
+   },
+   {
+    "s": "grumble",
+    "en": "“Where are those little lights?”",
+    "th": "“ไอ้แสงไฟเล็กๆ พวกนั้นไปอยู่ไหนแล้ว”"
+   },
+   {
+    "s": "narrator",
+    "en": "huffed Grumble.",
+    "th": "กรัมเบิ้ลพ่นลมฟึดฟัด"
+   },
+   {
+    "s": "grumble",
+    "en": "“Blinking and twinkling all night long. I can’t get a wink of sleep!”",
+    "th": "“กะพริบ วิบวับ อยู่ได้ทั้งคืน ข้านอนไม่หลับเลยสักงีบ!”"
+   },
+   {
+    "s": "narrator",
+    "en": "Pip watched from behind a rock. Quick as a blink, he looked left at Grumble, then right at Glim’s family.",
+    "th": "พิพแอบดูอยู่หลังก้อนหิน เร็วเท่ากะพริบตา เขามองไปทางซ้ายที่กรัมเบิ้ล แล้วมองไปทางขวาที่ครอบครัวของกลิม"
+   },
+   {
+    "s": "pip",
+    "en": "“Now, Nori,”",
+    "th": "“ตอนนี้เลย โนริ”"
+   },
+   {
+    "s": "narrator",
+    "en": "whispered Pip.",
+    "th": "พิพกระซิบ"
+   },
+   {
+    "s": "narrator",
+    "en": "Nori slipped into the water. He swam smooth and quiet, like a little torpedo. His purple scarf floated behind him.",
+    "th": "โนริลื่นลงไปในน้ำ เขาว่ายอย่างนิ่มนวลและเงียบ เหมือนตอร์ปิโดลูกเล็กๆ ผ้าพันคอสีม่วงลอยพลิ้วอยู่ข้างหลัง"
+   },
+   {
+    "s": "nori",
+    "en": "“Follow me, please,”",
+    "th": "“ตามผมมานะครับ”"
+   },
+   {
+    "s": "narrator",
+    "en": "said Nori softly to Glim’s family.",
+    "th": "โนริพูดเบาๆ กับครอบครัวของกลิม"
+   },
+   {
+    "s": "nori",
+    "en": "“This way. Nice and quiet.”",
+    "th": "“ทางนี้ครับ เงียบๆ นะครับ”"
+   },
+   {
+    "s": "narrator",
+    "en": "One by one, the little lights followed Nori. Granny anglerfish. Mum and Dad. All the little brothers and sisters, in a long glowing line, like a string of fairy lights.",
+    "th": "แสงไฟดวงเล็กๆ ตามโนริไปทีละดวง คุณยายปลาตกเบ็ด แม่กับพ่อ แล้วก็น้องๆ ตัวเล็กทุกตัว เรียงกันเป็นแถวยาวเรืองแสง เหมือนไฟประดับเส้นหนึ่ง"
+   }
+  ],
+  [
+   {
+    "s": "narrator",
+    "en": "They swam into the safe cave.",
+    "th": "พวกเขาว่ายเข้าไปในถ้ำที่ปลอดภัย"
+   },
+   {
+    "s": "narrator",
+    "en": "But then the smallest little anglerfish turned around to wave at Grumble.",
+    "th": "แต่แล้ว ปลาตกเบ็ดตัวที่เล็กที่สุด ก็หันกลับมาโบกมือให้กรัมเบิ้ล"
+   },
+   {
+    "s": "narrator",
+    "en": "Twinkle, twinkle went her light.",
+    "th": "แสงไฟของเธอกะพริบ วิบ วิบ"
+   },
+   {
+    "s": "narrator",
+    "en": "Grumble turned his big head.",
+    "th": "กรัมเบิ้ลหันหัวใหญ่ๆ ของเขามา"
+   },
+   {
+    "s": "grumble",
+    "en": "“Hmm? What was that?”",
+    "th": "“หืม นั่นอะไรน่ะ”"
+   },
+   {
+    "s": "narrator",
+    "en": "said Grumble.",
+    "th": "กรัมเบิ้ลพูด"
+   },
+   {
+    "s": "narrator",
+    "en": "Pip’s heart went thump.",
+    "th": "หัวใจของพิพเต้นตึก"
+   },
+   {
+    "s": "pip",
+    "en": "“Otto! Glim!”",
+    "th": "“ออตโต้! กลิม!”"
+   },
+   {
+    "s": "narrator",
+    "en": "called Pip.",
+    "th": "พิพร้องเรียก"
+   },
+   {
+    "s": "pip",
+    "en": "“It’s your turn! Now!”",
+    "th": "“ถึงตาพวกนายแล้ว! เดี๋ยวนี้เลย!”"
+   },
+   {
+    "s": "narrator",
+    "en": "Out from behind the seaweed popped Otto, with Glim right beside him, light glowing as bright as he could make it.",
+    "th": "ออตโต้โผล่ออกมาจากหลังกอสาหร่าย มีกลิมอยู่ข้างๆ เปิดแสงไฟสว่างที่สุดเท่าที่ทำได้"
+   }
+  ],
+  [
+   {
+    "s": "otto",
+    "en": "“Yoo hoo! Mister Grumble!”",
+    "th": "“ฮู้ฮู้! คุณกรัมเบิ้ล!”"
+   },
+   {
+    "s": "narrator",
+    "en": "called Otto, floating on his back and wiggling his paws.",
+    "th": "ออตโต้ร้องเรียก พลางนอนหงายลอยน้ำ กระดิกอุ้งมือไปมา"
+   },
+   {
+    "s": "otto",
+    "en": "“Over here!”",
+    "th": "“ทางนี้!”"
+   },
+   {
+    "s": "narrator",
+    "en": "Glim waved his light this way and that way. Twinkle here. Twinkle there.",
+    "th": "กลิมโบกแสงไฟไปทางนั้นทีทางนี้ที วิบวับตรงนี้ วิบวับตรงนั้น"
+   },
+   {
+    "s": "grumble",
+    "en": "“Hey!”",
+    "th": "“เฮ้!”"
+   },
+   {
+    "s": "narrator",
+    "en": "said Grumble.",
+    "th": "กรัมเบิ้ลพูด"
+   },
+   {
+    "s": "grumble",
+    "en": "“Come back here, you twinkly thing!”",
+    "th": "“กลับมานี่นะ เจ้าตัววิบวับ!”"
+   },
+   {
+    "s": "narrator",
+    "en": "Grumble swam after the light. Glim zipped left. Otto zipped right. They stayed far, far away from Grumble’s big mouth. Grumble swam left, then right, then around and around in a big circle.",
+    "th": "กรัมเบิ้ลว่ายตามแสงไฟไป กลิมพุ่งไปทางซ้าย ออตโต้พุ่งไปทางขวา พวกเขาอยู่ห่าง ห่าง จากปากใหญ่ๆ ของกรัมเบิ้ล กรัมเบิ้ลว่ายไปทางซ้าย แล้วไปทางขวา แล้วก็วนไป วนไป เป็นวงกลมใหญ่"
+   },
+   {
+    "s": "grumble",
+    "en": "“Ooh,”",
+    "th": "“โอ๊ย”"
+   },
+   {
+    "s": "narrator",
+    "en": "said Grumble.",
+    "th": "กรัมเบิ้ลพูด"
+   },
+   {
+    "s": "grumble",
+    "en": "“I’m getting dizzy.”",
+    "th": "“ข้าเริ่มเวียนหัวแล้ว”"
+   }
+  ],
+  [
+   {
+    "s": "narrator",
+    "en": "Meanwhile, Moku waded slowly to the cave. He picked up a big round rock with his strong hands. He did not throw it. He set it down gently in front of the cave door. Thunk.",
+    "th": "ระหว่างนั้น โมกุเดินลุยน้ำช้าๆ ไปที่ถ้ำ เขาใช้มือที่แข็งแรงยกก้อนหินกลมใหญ่ขึ้นมาก้อนหนึ่ง เขาไม่ได้โยน เขาวางมันลงเบาๆ ตรงหน้าประตูถ้ำ ตุ้บ"
+   },
+   {
+    "s": "narrator",
+    "en": "Now Glim’s family was safe inside, and nobody could get in.",
+    "th": "ตอนนี้ครอบครัวของกลิมปลอดภัยอยู่ข้างในแล้ว และไม่มีใครเข้าไปได้"
+   },
+   {
+    "s": "narrator",
+    "en": "Grumble stopped spinning. He swam straight to the cave, but the door was closed. He bumped it with his nose. Bonk!",
+    "th": "กรัมเบิ้ลหยุดหมุน เขาว่ายตรงไปที่ถ้ำ แต่ประตูปิดอยู่ เขาเอาจมูกชนมัน โป๊ก!"
+   },
+   {
+    "s": "grumble",
+    "en": "“Ow,”",
+    "th": "“โอ๊ย”"
+   },
+   {
+    "s": "narrator",
+    "en": "said Grumble.",
+    "th": "กรัมเบิ้ลพูด"
+   },
+   {
+    "s": "grumble",
+    "en": "“That’s a very hard door.”",
+    "th": "“ประตูนี้แข็งจริงๆ”"
+   },
+   {
+    "s": "narrator",
+    "en": "He looked up. Moku stood beside the rock, big and calm. Pip, Coral and Nori floated beside Moku. Otto and Glim came too.",
+    "th": "เขาเงยหน้าขึ้น โมกุยืนอยู่ข้างก้อนหิน ตัวใหญ่ และใจเย็น พิพ คอรัล และโนริ ลอยอยู่ข้างๆ โมกุ ออตโต้กับกลิมก็มาด้วย"
+   },
+   {
+    "s": "pip",
+    "en": "“Please leave Glim’s family alone,”",
+    "th": "“ช่วยอย่ามายุ่งกับครอบครัวของกลิมได้ไหมครับ”"
+   },
+   {
+    "s": "narrator",
+    "en": "said Pip politely.",
+    "th": "พิพพูดอย่างสุภาพ"
+   },
+   {
+    "s": "pip",
+    "en": "“This is their home.”",
+    "th": "“ที่นี่เป็นบ้านของพวกเขา”"
+   },
+   {
+    "s": "narrator",
+    "en": "Grumble looked at all of them together. He sighed a big bubbly sigh.",
+    "th": "กรัมเบิ้ลมองทุกคนที่อยู่ด้วยกัน แล้วเขาก็ถอนหายใจยาว จนมีฟองอากาศผุดขึ้นมาเต็มเลย"
+   },
+   {
+    "s": "grumble",
+    "en": "“Oh, fine,”",
+    "th": "“เฮ้อ ก็ได้”"
+   },
+   {
+    "s": "narrator",
+    "en": "muttered Grumble.",
+    "th": "กรัมเบิ้ลบ่นพึมพำ"
+   },
+   {
+    "s": "grumble",
+    "en": "“I’ll go and find a darker place to sleep.”",
+    "th": "“ข้าจะไปหาที่มืดๆ นอนก็แล้วกัน”"
+   },
+   {
+    "s": "narrator",
+    "en": "And he swam away.",
+    "th": "แล้วเขาก็ว่ายจากไป"
+   }
+  ],
+  [
+   {
+    "s": "narrator",
+    "en": "When Grumble was gone, Moku gently lifted the rock away.",
+    "th": "พอกรัมเบิ้ลไปแล้ว โมกุก็ค่อยๆ ยกก้อนหินออก"
+   },
+   {
+    "s": "narrator",
+    "en": "Out came Glim’s family, one little light after another. Granny, Mum, Dad and all the little ones. They swam straight to Glim and hugged him. Then they hugged Pip, Coral, Otto, Nori and even Moku’s big toe.",
+    "th": "ครอบครัวของกลิมออกมา แสงไฟดวงเล็กๆ ทีละดวง คุณยาย แม่ พ่อ และตัวเล็กๆ ทุกตัว พวกเขาว่ายตรงไปกอดกลิม แล้วก็กอดพิพ คอรัล ออตโต้ โนริ แม้แต่นิ้วเท้าใหญ่ๆ ของโมกุด้วย"
+   },
+   {
+    "s": "glim",
+    "en": "“Thank you for helping us!”",
+    "th": "“ขอบคุณที่ช่วยพวกเรานะครับ!”"
+   },
+   {
+    "s": "narrator",
+    "en": "said Glim.",
+    "th": "กลิมพูด"
+   },
+   {
+    "s": "narrator",
+    "en": "All the little lights twinkled at once. It looked like the stars had fallen into the sea. Pip blew a stream of tiny bubbles. They floated up and popped, one by one.",
+    "th": "แสงไฟดวงเล็กๆ ทุกดวงกะพริบพร้อมกัน ดูเหมือนดวงดาวหล่นลงมาในทะเล พิพเป่าฟองอากาศเล็กๆ ออกมาเป็นสาย พวกมันลอยขึ้นไป แล้วแตกดังป๊อก ทีละลูก"
+   },
+   {
+    "s": "coral",
+    "en": "“Nori, you were so calm,”",
+    "th": "“โนริ เธอใจเย็นมากเลย”"
+   },
+   {
+    "s": "narrator",
+    "en": "said Coral.",
+    "th": "คอรัลบอก"
+   },
+   {
+    "s": "pip",
+    "en": "“Otto, you were so silly,”",
+    "th": "“ออตโต้ นายตลกสุดๆ เลย”"
+   },
+   {
+    "s": "narrator",
+    "en": "said Pip.",
+    "th": "พิพบอก"
+   },
+   {
+    "s": "otto",
+    "en": "“Hee hee, thank you!”",
+    "th": "“ฮิ ฮิ ขอบคุณนะ!”"
+   },
+   {
+    "s": "narrator",
+    "en": "giggled Otto.",
+    "th": "ออตโต้หัวเราะคิกคัก"
+   }
+  ],
+  [
+   {
+    "s": "nori",
+    "en": "“And Moku,”",
+    "th": "“แล้วก็โมกุ”"
+   },
+   {
+    "s": "narrator",
+    "en": "said Nori softly,",
+    "th": "โนริพูดเบาๆ"
+   },
+   {
+    "s": "nori",
+    "en": "“you were strong and gentle at the same time.”",
+    "th": "“นายทั้งแข็งแรง ทั้งอ่อนโยน ในเวลาเดียวกันเลย”"
+   },
+   {
+    "s": "narrator",
+    "en": "Moku smiled his slow smile. Then he gave Glim a tiny, careful pat with one big finger.",
+    "th": "โมกุยิ้มช้าๆ แบบของเขา แล้วเขาก็ใช้นิ้วใหญ่ๆ นิ้วเดียว ตบหัวกลิมเบาๆ อย่างระมัดระวัง"
+   },
+   {
+    "s": "coral",
+    "en": "“Brave doesn’t mean fighting,”",
+    "th": "“กล้าหาญไม่ได้แปลว่าต้องต่อสู้”"
+   },
+   {
+    "s": "narrator",
+    "en": "said Coral.",
+    "th": "คอรัลบอก"
+   },
+   {
+    "s": "coral",
+    "en": "“We didn’t hurt Grumble. We just kept everyone safe.”",
+    "th": "“เราไม่ได้ทำร้ายกรัมเบิ้ลเลย เราแค่ดูแลให้ทุกคนปลอดภัย”"
+   },
+   {
+    "s": "pip",
+    "en": "“That’s the best kind of brave,”",
+    "th": "“นั่นแหละความกล้าหาญที่ดีที่สุด”"
+   },
+   {
+    "s": "narrator",
+    "en": "said Pip.",
+    "th": "พิพบอก"
+   },
+   {
+    "s": "narrator",
+    "en": "Glim’s granny gave them a little pouch of Rainbow Jellyfish for the road. Then Glim’s family waved their lights goodbye. Twinkle, twinkle, twinkle.",
+    "th": "คุณยายของกลิมให้ถุงเล็กๆ ใส่แมงกะพรุนสายรุ้งไว้กินระหว่างทาง แล้วครอบครัวของกลิมก็โบกแสงไฟบอกลา วิบวับ วิบวับ วิบวับ"
+   },
+   {
+    "s": "narrator",
+    "en": "The friends continued their journey towards the seventh island.",
+    "th": "เพื่อนๆ เดินทางต่อไปยังเกาะที่เจ็ด"
+   },
+   {
+    "s": "narrator",
+    "en": "Lesson: Courage means helping someone who needs you, and being brave never means being unkind or looking for fights.",
+    "th": "บทเรียน ความกล้าหาญคือการช่วยคนที่ต้องการเรา และการเป็นคนกล้า ไม่ได้แปลว่าต้องใจร้ายหรือหาเรื่องต่อสู้"
+   }
+  ]
+ ]
+}

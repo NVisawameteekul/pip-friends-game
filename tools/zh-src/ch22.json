@@ -1,0 +1,782 @@
+{
+ "chapter": 22,
+ "title": {
+  "en": "The Treasure of Wisdom",
+  "th": "ขุมทรัพย์แห่งปัญญา"
+ },
+ "pages": [
+  [
+   {
+    "s": "narrator",
+    "en": "The next morning, the sea sparkled like a bowl full of diamonds. The port city was waking up. Boats bobbed. Seagulls called. The smell of fresh sun buns floated through the air.",
+    "th": "เช้าวันต่อมา ทะเลระยิบระยับเหมือนชามที่ใส่เพชรไว้เต็มเลย เมืองท่ากำลังตื่นนอน เรือโคลงเคลงไปมา นกนางนวลส่งเสียงร้อง กลิ่นขนมปังพระอาทิตย์อบใหม่ๆ ลอยมาตามลม"
+   },
+   {
+    "s": "narrator",
+    "en": "The Philosopher gathered Pip and his friends by the harbour. Pip, Coral, Otto, Nori and Moku sat in a row on the warm wooden dock, with their feet dangling over the water.",
+    "th": "ท่านนักปราชญ์เรียกพิพกับเพื่อนๆ มารวมกันที่ท่าเรือ พิพ คอรัล ออตโต้ โนริ และโมกุ นั่งเรียงกันบนสะพานไม้อุ่นๆ ห้อยเท้าลงไปเหนือน้ำ"
+   },
+   {
+    "s": "philosopher",
+    "en": "“You have passed the final challenge,”",
+    "th": "“พวกเจ้าผ่านบททดสอบสุดท้ายแล้ว”"
+   },
+   {
+    "s": "narrator",
+    "en": "said the Philosopher.",
+    "th": "ท่านนักปราชญ์บอก"
+   },
+   {
+    "s": "pip",
+    "en": "“The final one? Really?”",
+    "th": "“บทสุดท้ายเหรอครับ จริงเหรอ”"
+   },
+   {
+    "s": "narrator",
+    "en": "asked Pip.",
+    "th": "พิพถาม"
+   },
+   {
+    "s": "philosopher",
+    "en": "“Really. Not by defeating someone in battle, but by showing courage, teamwork, honesty, patience, and respect,”",
+    "th": "“จริงสิ ไม่ใช่เพราะชนะใครในการต่อสู้ แต่เพราะพวกเจ้าแสดงความกล้าหาญ การทำงานเป็นทีม ความซื่อสัตย์ ความอดทน และความเคารพผู้อื่น”"
+   },
+   {
+    "s": "narrator",
+    "en": "said the Philosopher.",
+    "th": "ท่านนักปราชญ์บอก"
+   }
+  ],
+  [
+   {
+    "s": "narrator",
+    "en": "The friends looked at each other. They had come all this way to face the Demon Generals and the Demon King. And in the end, there had been no battle at all. Only games, and lessons, and new friends.",
+    "th": "เพื่อนๆ มองหน้ากัน พวกเขาเดินทางมาไกลขนาดนี้ เพื่อมาเจอนายพลปีศาจกับราชาปีศาจ แล้วสุดท้าย ก็ไม่มีการต่อสู้เลยสักครั้ง มีแค่เกม บทเรียน และเพื่อนใหม่"
+   },
+   {
+    "s": "otto",
+    "en": "“Is that good?”",
+    "th": "“แบบนี้ดีไหมครับ”"
+   },
+   {
+    "s": "narrator",
+    "en": "whispered Otto.",
+    "th": "ออตโต้กระซิบ"
+   },
+   {
+    "s": "philosopher",
+    "en": "“That is the very best,”",
+    "th": "“ดีที่สุดเลยล่ะ”"
+   },
+   {
+    "s": "narrator",
+    "en": "said the Philosopher, smiling.",
+    "th": "ท่านนักปราชญ์บอก พลางยิ้ม"
+   },
+   {
+    "s": "pip",
+    "en": "“So now do we get the treasure?”",
+    "th": "“งั้นตอนนี้เราจะได้สมบัติแล้วใช่ไหมครับ”"
+   },
+   {
+    "s": "narrator",
+    "en": "asked Pip, wiggling with excitement.",
+    "th": "พิพถาม ตัวดุ๊กดิ๊กด้วยความตื่นเต้น"
+   },
+   {
+    "s": "philosopher",
+    "en": "“Patience, little one. The treasure is far away, in the Kingdom of Lumina. Today we travel to the kingdom with the King and Queen,”",
+    "th": "“ใจเย็นๆ นะเจ้าตัวน้อย สมบัติอยู่ไกลออกไป ที่อาณาจักรลูมินา วันนี้เราจะเดินทางไปอาณาจักรพร้อมกับพระราชาและพระราชินี”"
+   },
+   {
+    "s": "narrator",
+    "en": "said the Philosopher.",
+    "th": "ท่านนักปราชญ์บอก"
+   },
+   {
+    "s": "narrator",
+    "en": "Pip wiggled even more. Coral put a calm hand on his shoulder.",
+    "th": "พิพยิ่งดุ๊กดิ๊กหนักกว่าเดิม คอรัลวางมือบนไหล่เขาเบาๆ ให้ใจเย็นลง"
+   },
+   {
+    "s": "coral",
+    "en": "“We have waited a long time. We can wait a little longer,”",
+    "th": "“เรารอมาตั้งนานแล้ว รออีกนิดก็ได้นะ”"
+   },
+   {
+    "s": "narrator",
+    "en": "said Coral.",
+    "th": "คอรัลบอก"
+   }
+  ],
+  [
+   {
+    "s": "narrator",
+    "en": "The King and Queen had a fine royal ship with white sails waiting in the harbour. It would carry everybody back along the coast to the Kingdom of Lumina.",
+    "th": "พระราชากับพระราชินีมีเรือหลวงลำงาม ใบเรือสีขาว จอดรออยู่ที่ท่าเรือ เรือลำนี้จะพาทุกคนแล่นเลียบชายฝั่ง กลับไปที่อาณาจักรลูมินา"
+   },
+   {
+    "s": "narrator",
+    "en": "Suriya and Chandra were already at the dock. They were keeping their promise. Suriya carried heavy boxes of food onto the ship, two at a time. Chandra checked the ropes and helped people step on board safely.",
+    "th": "สุริยะกับจันทรามารออยู่ที่ท่าเรือแล้ว พวกเขากำลังทำตามสัญญา สุริยะแบกกล่องอาหารหนักๆ ขึ้นเรือ ทีละสองกล่อง จันทราตรวจเชือก และช่วยให้ผู้คนก้าวขึ้นเรืออย่างปลอดภัย"
+   },
+   {
+    "s": "suriya",
+    "en": "“We’re helping the island already,”",
+    "th": "“เราเริ่มช่วยเกาะแล้วนะ”"
+   },
+   {
+    "s": "narrator",
+    "en": "said Suriya, grinning.",
+    "th": "สุริยะบอก พลางยิ้มกว้าง"
+   },
+   {
+    "s": "chandra",
+    "en": "“Respect, laws, and no trouble. We remember,”",
+    "th": "“เคารพผู้อื่น ทำตามกฎ และไม่สร้างความเดือดร้อน เราจำได้”"
+   },
+   {
+    "s": "narrator",
+    "en": "said Chandra.",
+    "th": "จันทราบอก"
+   },
+   {
+    "s": "nori",
+    "en": "“Will we see you again?”",
+    "th": "“เราจะได้เจอกันอีกไหม”"
+   },
+   {
+    "s": "narrator",
+    "en": "asked Nori softly.",
+    "th": "โนริถามเบาๆ"
+   },
+   {
+    "s": "chandra",
+    "en": "“Of course. You are our friends now,”",
+    "th": "“ได้เจอแน่นอน ตอนนี้พวกเธอเป็นเพื่อนของเราแล้ว”"
+   },
+   {
+    "s": "narrator",
+    "en": "said Chandra.",
+    "th": "จันทราบอก"
+   }
+  ],
+  [
+   {
+    "s": "narrator",
+    "en": "Everyone climbed aboard. But Pip and Coral had a better idea.",
+    "th": "ทุกคนขึ้นเรือ แต่พิพกับคอรัลมีความคิดที่ดีกว่านั้น"
+   },
+   {
+    "s": "pip",
+    "en": "“Let’s go! Let’s swim beside the ship!”",
+    "th": "“ไปกันเถอะ! ว่ายน้ำไปข้างๆ เรือกัน!”"
+   },
+   {
+    "s": "narrator",
+    "en": "said Pip.",
+    "th": "พิพบอก"
+   },
+   {
+    "s": "coral",
+    "en": "“Only if we stay close to the ship, near the shore, away from the Great Tide,”",
+    "th": "“ได้ แต่ต้องว่ายใกล้ๆ เรือนะ ใกล้ฝั่ง แล้วก็อยู่ห่างจากกระแสน้ำใหญ่”"
+   },
+   {
+    "s": "narrator",
+    "en": "said Coral.",
+    "th": "คอรัลบอก"
+   },
+   {
+    "s": "narrator",
+    "en": "They dived into the sea. SPLASH! Pip kicked his feet. Beside him Coral’s pink tail swept back and forth. Their hands glided through the bright blue waves.",
+    "th": "พวกเขากระโดดลงทะเล ตูม! พิพตีเท้า ข้างๆ เขา หางสีชมพูของคอรัลสะบัดไปมา มือของพวกเขาแหวกผ่านคลื่นสีฟ้าสดใส"
+   },
+   {
+    "s": "narrator",
+    "en": "The whole port city waved goodbye. Suriya waved with both arms. Chandra waved one calm hand. The little demon girl ran along the dock with her sun kite.",
+    "th": "ชาวเมืองท่าทุกคนโบกมือลา สุริยะโบกแขนทั้งสองข้าง จันทราโบกมือข้างเดียวอย่างสงบ หนูน้อยปีศาจวิ่งไปตามท่าเรือพร้อมว่าวพระอาทิตย์"
+   },
+   {
+    "s": "demon_girl",
+    "en": "“Goodbye! Come back soon!”",
+    "th": "“ลาก่อน! กลับมาอีกเร็วๆ นะ!”"
+   },
+   {
+    "s": "narrator",
+    "en": "called the little demon girl.",
+    "th": "หนูน้อยปีศาจร้องบอก"
+   },
+   {
+    "s": "all",
+    "en": "“Goodbye!”",
+    "th": "“ลาก่อน!”"
+   },
+   {
+    "s": "narrator",
+    "en": "called everyone on the ship.",
+    "th": "ทุกคนบนเรือร้องตอบ"
+   }
+  ],
+  [
+   {
+    "s": "narrator",
+    "en": "After a long, happy journey along the coast, the ship arrived at the Kingdom of Lumina. Pip climbed the harbour steps. POP! Coral’s tail turned into two feet, and she climbed up after him.",
+    "th": "หลังจากเดินทางเลียบชายฝั่งอย่างมีความสุขมาเป็นเวลานาน เรือก็มาถึงอาณาจักรลูมินา พิพปีนขึ้นบันไดท่าเรือ ป๊อก! หางของคอรัลกลายเป็นเท้าสองข้าง แล้วเธอก็ปีนตามขึ้นมา"
+   },
+   {
+    "s": "narrator",
+    "en": "At the palace they changed out of their swim clothes. Pip fastened the gold shell on his jade jacket, and Coral smoothed her lilac skirt.",
+    "th": "ที่พระราชวัง พวกเขาเปลี่ยนชุดว่ายน้ำออก พิพติดเปลือกหอยสีทองบนเสื้อแจ็กเก็ตสีหยกของเขา และคอรัลก็ลูบกระโปรงสีม่วงอ่อนของเธอให้เรียบ"
+   },
+   {
+    "s": "narrator",
+    "en": "The Philosopher led everybody through the castle and down a long, winding staircase. Down, down, down they went. The air became cool and quiet. Their footsteps echoed.",
+    "th": "ท่านนักปราชญ์พาทุกคนเดินผ่านปราสาท แล้วลงบันไดวนยาวๆ ลงไป ลงไป ลงไปเรื่อยๆ อากาศเย็นลงและเงียบสงบ เสียงฝีเท้าดังก้อง"
+   },
+   {
+    "s": "narrator",
+    "en": "At the bottom was a quiet stone chamber, deep beneath the kingdom. The walls shimmered with a gentle blue light.",
+    "th": "ข้างล่างสุดเป็นห้องหินเงียบๆ อยู่ลึกลงไปใต้อาณาจักร ผนังส่องประกายเป็นแสงสีฟ้าอ่อนๆ"
+   },
+   {
+    "s": "narrator",
+    "en": "In the very centre stood a stone pedestal. And on top of it rested a beautiful book. Its cover was the colour of gold, and it glowed softly, like a lantern on a dark night.",
+    "th": "ตรงกลางห้องพอดีมีแท่นหินตั้งอยู่ แล้วบนแท่นก็มีหนังสือสวยงามเล่มหนึ่งวางอยู่ ปกของมันเป็นสีทอง และเรืองแสงเบาๆ เหมือนตะเกียงในคืนที่มืดมิด"
+   }
+  ],
+  [
+   {
+    "s": "narrator",
+    "en": "The friends tiptoed closer. Even Otto was quiet, which almost never happened. Coral’s flower crown glowed softly too, like a tiny night light beside the big glowing walls.",
+    "th": "เพื่อนๆ ย่องเข้าไปใกล้ แม้แต่ออตโต้ก็เงียบ แบบนี้แทบไม่เคยเกิดขึ้นเลย มงกุฎดอกไม้ของคอรัลก็เรืองแสงเบาๆ เหมือนกัน เหมือนไฟดวงจิ๋วข้างผนังเรืองแสงใหญ่ๆ"
+   },
+   {
+    "s": "philosopher",
+    "en": "“This is the Magical Book of Lessons. It is the treasure you have travelled across the Seven Islands to find,”",
+    "th": "“นี่คือสมุดแห่งบทเรียนวิเศษ สมบัติที่พวกเจ้าเดินทางข้ามเจ็ดเกาะมาตามหา”"
+   },
+   {
+    "s": "narrator",
+    "en": "said the Philosopher.",
+    "th": "ท่านนักปราชญ์บอก"
+   },
+   {
+    "s": "otto",
+    "en": "“A book?”",
+    "th": "“หนังสือเหรอ”"
+   },
+   {
+    "s": "narrator",
+    "en": "whispered Otto.",
+    "th": "ออตโต้กระซิบ"
+   },
+   {
+    "s": "pip",
+    "en": "“Not gold? Not jewels?”",
+    "th": "“ไม่ใช่ทองเหรอ ไม่ใช่เพชรพลอยเหรอ”"
+   },
+   {
+    "s": "narrator",
+    "en": "whispered Pip.",
+    "th": "พิพกระซิบ"
+   },
+   {
+    "s": "philosopher",
+    "en": "“Something better than gold. Look,”",
+    "th": "“เป็นสิ่งที่ดีกว่าทองอีก ดูสิ”"
+   },
+   {
+    "s": "narrator",
+    "en": "said the Philosopher, smiling.",
+    "th": "ท่านนักปราชญ์บอก พลางยิ้ม"
+   },
+   {
+    "s": "narrator",
+    "en": "The book glowed a little brighter, as if it was saying hello.",
+    "th": "หนังสือเรืองแสงสว่างขึ้นอีกนิด เหมือนกำลังทักทายว่าสวัสดี"
+   },
+   {
+    "s": "nori",
+    "en": "“I think it knows we’re here,”",
+    "th": "“ผมว่ามันรู้นะว่าเรามาแล้ว”"
+   },
+   {
+    "s": "narrator",
+    "en": "said Nori softly, holding the end of his purple scarf.",
+    "th": "โนริพูดเบาๆ พลางจับปลายผ้าพันคอสีม่วงของเขาไว้"
+   }
+  ],
+  [
+   {
+    "s": "narrator",
+    "en": "Pip stepped up to the pedestal. He reached out his hand and gently, very gently, opened the book.",
+    "th": "พิพก้าวขึ้นไปที่แท่นหิน เขายื่นมือออกไป แล้วค่อยๆ เปิดหนังสืออย่างเบามือ เบามือมากๆ"
+   },
+   {
+    "s": "narrator",
+    "en": "Golden light spilled out over everybody’s faces. And on the pages, there were pictures. Pictures that moved!",
+    "th": "แสงสีทองสาดออกมาส่องหน้าทุกคน แล้วบนหน้ากระดาษ ก็มีรูปภาพ รูปภาพที่ขยับได้ด้วย!"
+   },
+   {
+    "s": "pip",
+    "en": "“Look! It’s us!”",
+    "th": "“ดูสิ! นั่นพวกเรา!”"
+   },
+   {
+    "s": "narrator",
+    "en": "said Pip.",
+    "th": "พิพบอก"
+   },
+   {
+    "s": "narrator",
+    "en": "There they were, sharing coconuts on Coconut Island, on the very first day they met Otto.",
+    "th": "นั่นไง พวกเขากำลังแบ่งมะพร้าวกินกันบนเกาะมะพร้าว ในวันแรกที่ได้เจอออตโต้"
+   },
+   {
+    "s": "otto",
+    "en": "“That’s me! With a coconut! Of course,”",
+    "th": "“นั่นผม! กับมะพร้าว! แน่นอนอยู่แล้ว”"
+   },
+   {
+    "s": "narrator",
+    "en": "giggled Otto.",
+    "th": "ออตโต้หัวเราะคิกคัก"
+   },
+   {
+    "s": "narrator",
+    "en": "Pip turned the page. There they were building the safe bridge over Lava Land, and choosing wisely in the forest.",
+    "th": "พิพพลิกหน้าต่อไป นั่นไง พวกเขากำลังสร้างสะพานที่ปลอดภัยข้ามแดนลาวา แล้วก็เลือกทางอย่างฉลาดในป่า"
+   },
+   {
+    "s": "narrator",
+    "en": "Another page. There they were helping Elder Turtle on the salad farm, and finding one another at the lighthouse when the mist was thick.",
+    "th": "อีกหน้าหนึ่ง นั่นไง พวกเขากำลังช่วยปู่เต่าที่ฟาร์มผักสลัด แล้วก็ตามหากันจนเจอที่ประภาคาร ตอนที่หมอกลงหนา"
+   }
+  ],
+  [
+   {
+    "s": "coral",
+    "en": "“I remember. I was so happy to find you,”",
+    "th": "“ฉันจำได้ ตอนนั้นฉันดีใจมากเลยที่หานายเจอ”"
+   },
+   {
+    "s": "narrator",
+    "en": "said Coral.",
+    "th": "คอรัลบอก"
+   },
+   {
+    "s": "narrator",
+    "en": "Another page. There they were rescuing the penguins.",
+    "th": "อีกหน้าหนึ่ง นั่นไง พวกเขากำลังช่วยเหล่าเพนกวิน"
+   },
+   {
+    "s": "nori",
+    "en": "“That’s where I met you,”",
+    "th": "“ตรงนั้นแหละที่ผมได้เจอพวกนาย”"
+   },
+   {
+    "s": "narrator",
+    "en": "said Nori softly, with shining eyes.",
+    "th": "โนริพูดเบาๆ ตาเป็นประกาย"
+   },
+   {
+    "s": "narrator",
+    "en": "Another page. There they were welcoming Moku, when he was hiding all alone.",
+    "th": "อีกหน้าหนึ่ง นั่นไง พวกเขากำลังต้อนรับโมกุ ตอนที่เขาซ่อนตัวอยู่คนเดียว"
+   },
+   {
+    "s": "narrator",
+    "en": "Moku touched the picture with one big finger. He did not say anything. He just smiled a slow, happy smile.",
+    "th": "โมกุแตะรูปภาพด้วยนิ้วใหญ่ๆ นิ้วเดียว เขาไม่พูดอะไรเลย เขาแค่ยิ้มช้าๆ อย่างมีความสุข"
+   },
+   {
+    "s": "narrator",
+    "en": "Another page. There they were helping Glim the anglerfish and his family. And on the last picture page, they were all together at the Great Island Sportday.",
+    "th": "อีกหน้าหนึ่ง นั่นไง พวกเขากำลังช่วยกลิมเจ้าปลาตะเกียงกับครอบครัวของเขา แล้วในหน้ารูปภาพหน้าสุดท้าย พวกเขาก็อยู่ด้วยกันทุกคนที่มหกรรมกีฬาเกาะใหญ่"
+   },
+   {
+    "s": "pip",
+    "en": "“Every page is a memory,”",
+    "th": "“ทุกหน้าคือความทรงจำ”"
+   },
+   {
+    "s": "narrator",
+    "en": "whispered Pip.",
+    "th": "พิพกระซิบ"
+   },
+   {
+    "s": "philosopher",
+    "en": "“Every memory is a lesson,”",
+    "th": "“และทุกความทรงจำคือบทเรียน”"
+   },
+   {
+    "s": "narrator",
+    "en": "said the Philosopher.",
+    "th": "ท่านนักปราชญ์บอก"
+   }
+  ],
+  [
+   {
+    "s": "narrator",
+    "en": "Pip turned to the next page. It was clean and white. There was nothing on it at all.",
+    "th": "พิพพลิกไปหน้าถัดไป หน้านั้นขาวสะอาด ไม่มีอะไรอยู่เลย"
+   },
+   {
+    "s": "pip",
+    "en": "“It’s empty,”",
+    "th": "“ว่างเปล่าเลย”"
+   },
+   {
+    "s": "narrator",
+    "en": "said Pip.",
+    "th": "พิพบอก"
+   },
+   {
+    "s": "narrator",
+    "en": "But then, slowly, the page began to glow. Little sparkles danced across it like stars. The friends leaned in close, and the sparkles twinkled in their wide eyes. And one by one, golden words appeared.",
+    "th": "แต่แล้ว หน้ากระดาษก็ค่อยๆ เรืองแสง ประกายระยิบระยับเต้นระบำไปทั่วหน้าเหมือนดวงดาว เพื่อนๆ ชะโงกเข้าไปใกล้ๆ ประกายระยิบระยับสะท้อนอยู่ในดวงตากลมโตของพวกเขา แล้วทีละคำ ทีละคำ ตัวอักษรสีทองก็ปรากฏขึ้นมา"
+   },
+   {
+    "s": "coral",
+    "en": "“FRIENDSHIP,”",
+    "th": "“มิตรภาพ”"
+   },
+   {
+    "s": "narrator",
+    "en": "read Coral.",
+    "th": "คอรัลอ่าน"
+   },
+   {
+    "s": "nori",
+    "en": "“KINDNESS,”",
+    "th": "“ความใจดี”"
+   },
+   {
+    "s": "narrator",
+    "en": "read Nori softly.",
+    "th": "โนริอ่านเบาๆ"
+   },
+   {
+    "s": "pip",
+    "en": "“COURAGE,”",
+    "th": "“ความกล้าหาญ”"
+   },
+   {
+    "s": "narrator",
+    "en": "read Pip.",
+    "th": "พิพอ่าน"
+   },
+   {
+    "s": "otto",
+    "en": "“RESPONSIBILITY,”",
+    "th": "“ความ รับ ผิด ชอบ”"
+   },
+   {
+    "s": "narrator",
+    "en": "read Otto, very slowly, because it was a big word.",
+    "th": "ออตโต้อ่านช้ามากๆ เพราะเป็นคำยาว"
+   },
+   {
+    "s": "narrator",
+    "en": "Otto remembered the camels he had forgotten to look after, and how he had learned to take good care of others.",
+    "th": "ออตโต้นึกถึงพวกอูฐที่เขาลืมดูแล และนึกถึงตอนที่เขาได้เรียนรู้ที่จะดูแลคนอื่นให้ดี"
+   },
+   {
+    "s": "philosopher",
+    "en": "“HONESTY,”",
+    "th": "“ความซื่อสัตย์”"
+   },
+   {
+    "s": "narrator",
+    "en": "read the Philosopher.",
+    "th": "ท่านนักปราชญ์อ่าน"
+   }
+  ],
+  [
+   {
+    "s": "moku",
+    "en": "“TEAMWORK,”",
+    "th": "“การ ทำงาน เป็น ทีม”"
+   },
+   {
+    "s": "narrator",
+    "en": "read Moku, slowly and proudly.",
+    "th": "โมกุอ่าน ช้าๆ อย่างภูมิใจ"
+   },
+   {
+    "s": "narrator",
+    "en": "The friends waited. There was one more word coming. The sparkles danced and twirled.",
+    "th": "เพื่อนๆ รอ ยังมีอีกคำหนึ่งกำลังจะมา ประกายระยิบระยับเต้นระบำและหมุนวน"
+   },
+   {
+    "s": "all",
+    "en": "“PERSEVERANCE!”",
+    "th": "“ความพากเพียร!”"
+   },
+   {
+    "s": "narrator",
+    "en": "said everybody together.",
+    "th": "ทุกคนพูดพร้อมกัน"
+   },
+   {
+    "s": "narrator",
+    "en": "Seven golden words shone on the page. Seven lessons they had learned, one step at a time, on their long, long journey.",
+    "th": "คำสีทองเจ็ดคำส่องประกายอยู่บนหน้ากระดาษ บทเรียนเจ็ดบท ที่พวกเขาได้เรียนรู้ทีละก้าว ตลอดการเดินทางที่ยาวไกลแสนไกล"
+   },
+   {
+    "s": "philosopher",
+    "en": "“Every time you do one of these things, the book will glow. It reminds you that good actions are worth more than gold,”",
+    "th": "“ทุกครั้งที่พวกเจ้าทำสิ่งเหล่านี้ หนังสือจะเรืองแสง เพื่อเตือนใจว่า การทำความดีมีค่ามากกว่าทอง”"
+   },
+   {
+    "s": "narrator",
+    "en": "said the Philosopher.",
+    "th": "ท่านนักปราชญ์บอก"
+   },
+   {
+    "s": "narrator",
+    "en": "Pip counted on his fingers. Friendship. Kindness. Courage. Responsibility. Honesty. Teamwork. Perseverance.",
+    "th": "พิพนับนิ้ว มิตรภาพ ความใจดี ความกล้าหาญ ความรับผิดชอบ ความซื่อสัตย์ การทำงานเป็นทีม ความพากเพียร"
+   },
+   {
+    "s": "pip",
+    "en": "“We found all of them,”",
+    "th": "“เราเจอครบทุกคำเลย”"
+   },
+   {
+    "s": "narrator",
+    "en": "said Pip, amazed.",
+    "th": "พิพพูดอย่างทึ่ง"
+   },
+   {
+    "s": "philosopher",
+    "en": "“You did more than find them. You lived them,”",
+    "th": "“พวกเจ้าไม่ได้แค่หาเจอ พวกเจ้าทำมันได้จริงๆ ทุกวัน”"
+   },
+   {
+    "s": "narrator",
+    "en": "said the Philosopher.",
+    "th": "ท่านนักปราชญ์บอก"
+   }
+  ],
+  [
+   {
+    "s": "narrator",
+    "en": "Footsteps came down the staircase. It was the King and Queen of Wisdom.",
+    "th": "มีเสียงฝีเท้าลงบันไดมา นั่นคือพระราชาและพระราชินีแห่งปัญญา"
+   },
+   {
+    "s": "king",
+    "en": "“We have one more gift for you,”",
+    "th": "“เรามีของขวัญให้อีกหนึ่งชิ้น”"
+   },
+   {
+    "s": "narrator",
+    "en": "said the King.",
+    "th": "พระราชาตรัส"
+   },
+   {
+    "s": "narrator",
+    "en": "The Queen held out her hands. In them was a small round orb. It shone with the deep blue colours of the ocean and the tiny twinkles of the stars. Inside, the colours swirled slowly round and round.",
+    "th": "พระราชินียื่นมือออกมา ในมือมีลูกแก้วกลมๆ ลูกเล็ก มันส่องแสงเป็นสีน้ำเงินเข้มเหมือนมหาสมุทร และมีประกายระยิบระยับเล็กๆ เหมือนดวงดาว ข้างในมีสีหมุนวนไปรอบๆ ช้าๆ"
+   },
+   {
+    "s": "queen",
+    "en": "“This is the Explorer’s Orb,”",
+    "th": "“นี่คือลูกแก้วนักสำรวจ”"
+   },
+   {
+    "s": "narrator",
+    "en": "said the Queen.",
+    "th": "พระราชินีตรัส"
+   },
+   {
+    "s": "narrator",
+    "en": "She placed it gently in Pip’s hands. It felt warm, like holding a cup of cocoa.",
+    "th": "พระนางวางมันลงในมือพิพอย่างเบามือ มันอุ่นๆ เหมือนถือแก้วโกโก้ร้อน"
+   },
+   {
+    "s": "queen",
+    "en": "“Hold it together and think of a place you wish to visit. It will open a safe path and carry your group there in an instant,”",
+    "th": "“จับมันไว้ด้วยกัน แล้วนึกถึงที่ที่อยากไป มันจะเปิดทางที่ปลอดภัย แล้วพาทั้งกลุ่มไปถึงที่นั่นในพริบตา”"
+   },
+   {
+    "s": "narrator",
+    "en": "said the Queen.",
+    "th": "พระราชินีตรัส"
+   }
+  ],
+  [
+   {
+    "s": "pip",
+    "en": "“Anywhere?”",
+    "th": "“ที่ไหนก็ได้เหรอครับ”"
+   },
+   {
+    "s": "narrator",
+    "en": "asked Pip, his eyes huge.",
+    "th": "พิพถาม ตาโตเลย"
+   },
+   {
+    "s": "queen",
+    "en": "“Anywhere in the world. But listen carefully. Use it wisely, and always make sure your friends are ready before you travel,”",
+    "th": "“ที่ไหนก็ได้ในโลก แต่ฟังให้ดีนะ ใช้มันอย่างฉลาด และต้องแน่ใจทุกครั้งว่าเพื่อนๆ พร้อมแล้ว ก่อนจะออกเดินทาง”"
+   },
+   {
+    "s": "narrator",
+    "en": "said the Queen.",
+    "th": "พระราชินีตรัส"
+   },
+   {
+    "s": "king",
+    "en": "“Everyone must agree, and everyone must be ready. It carries the whole team, never just one,”",
+    "th": "“ทุกคนต้องตกลงกัน และทุกคนต้องพร้อม มันพาไปทั้งทีม ไม่เคยพาไปแค่คนเดียว”"
+   },
+   {
+    "s": "narrator",
+    "en": "said the King.",
+    "th": "พระราชาตรัส"
+   },
+   {
+    "s": "coral",
+    "en": "“Agree, ready, and together,”",
+    "th": "“ตกลงกัน พร้อม และไปด้วยกัน”"
+   },
+   {
+    "s": "narrator",
+    "en": "said Coral, nodding seriously.",
+    "th": "คอรัลบอก พลางพยักหน้าอย่างจริงจัง"
+   },
+   {
+    "s": "narrator",
+    "en": "The orb glowed softly in Pip’s hands.",
+    "th": "ลูกแก้วเรืองแสงเบาๆ อยู่ในมือพิพ"
+   },
+   {
+    "s": "narrator",
+    "en": "The Philosopher smiled at them all.",
+    "th": "ท่านนักปราชญ์ยิ้มให้ทุกคน"
+   },
+   {
+    "s": "philosopher",
+    "en": "“The book reminds you what matters. The orb will help you explore the world. But the choices you make will decide what kind of adventurers you become,”",
+    "th": "“หนังสือจะเตือนพวกเจ้าว่าอะไรสำคัญ ลูกแก้วจะช่วยให้พวกเจ้าออกสำรวจโลก แต่สิ่งที่พวกเจ้าเลือกทำ จะเป็นตัวบอกว่าพวกเจ้าจะเป็นนักผจญภัยแบบไหน”"
+   },
+   {
+    "s": "narrator",
+    "en": "said the Philosopher.",
+    "th": "ท่านนักปราชญ์บอก"
+   }
+  ],
+  [
+   {
+    "s": "narrator",
+    "en": "Pip and his friends bowed to the King and Queen.",
+    "th": "พิพกับเพื่อนๆ ก้มคำนับพระราชาและพระราชินี"
+   },
+   {
+    "s": "all",
+    "en": "“Thank you,”",
+    "th": "“ขอบคุณครับ ขอบคุณค่ะ”"
+   },
+   {
+    "s": "narrator",
+    "en": "said Pip, Coral, Otto, Nori and Moku together.",
+    "th": "พิพ คอรัล ออตโต้ โนริ และโมกุ พูดพร้อมกัน"
+   },
+   {
+    "s": "narrator",
+    "en": "Captain Bram, Sela, Brother Ansel, Kaia and Young Tom stood tall and saluted. Young Tom’s helmet slipped over his eyes one last time.",
+    "th": "กัปตันแบรม เซล่า พี่แอนเซล ไคอา และทอมน้อย ยืนตัวตรงแล้วทำความเคารพ หมวกเหล็กของทอมน้อยเลื่อนลงมาปิดตาอีกครั้ง เป็นครั้งสุดท้าย"
+   },
+   {
+    "s": "narrator",
+    "en": "That night, the friends stood together on a high balcony with their treasure. The stars were twinkling over the Kingdom of Lumina.",
+    "th": "คืนนั้น เพื่อนๆ ยืนอยู่ด้วยกันบนระเบียงสูงพร้อมกับสมบัติของพวกเขา ดวงดาวกำลังกะพริบระยิบระยับอยู่เหนืออาณาจักรลูมินา"
+   },
+   {
+    "s": "pip",
+    "en": "“We travelled a long way to find a treasure. But we also found something along the way,”",
+    "th": "“เราเดินทางมาไกลมากเพื่อตามหาสมบัติ แต่ระหว่างทาง เราก็เจออย่างอื่นด้วยนะ”"
+   },
+   {
+    "s": "narrator",
+    "en": "said Pip.",
+    "th": "พิพบอก"
+   },
+   {
+    "s": "otto",
+    "en": "“What was that?”",
+    "th": "“เจออะไรเหรอ”"
+   },
+   {
+    "s": "narrator",
+    "en": "asked Otto.",
+    "th": "ออตโต้ถาม"
+   },
+   {
+    "s": "pip",
+    "en": "“Each other,”",
+    "th": "“เจอกันและกันไง”"
+   },
+   {
+    "s": "narrator",
+    "en": "said Pip.",
+    "th": "พิพบอก"
+   }
+  ],
+  [
+   {
+    "s": "narrator",
+    "en": "Everyone laughed and squeezed together in a big, warm hug. Coral hugged Pip. Otto hugged Nori. Moku hugged everybody all at once.",
+    "th": "ทุกคนหัวเราะ แล้วเบียดเข้ามากอดกันกลมใหญ่อุ่นๆ คอรัลกอดพิพ ออตโต้กอดโนริ โมกุกอดทุกคนพร้อมกันเลย"
+   },
+   {
+    "s": "narrator",
+    "en": "The Magical Book of Lessons glowed. The Explorer’s Orb gave a tiny twinkle.",
+    "th": "สมุดแห่งบทเรียนวิเศษเรืองแสง ลูกแก้วนักสำรวจกะพริบวิบวับเบาๆ"
+   },
+   {
+    "s": "otto",
+    "en": "“Where shall we go first?”",
+    "th": "“เราจะไปที่ไหนก่อนดี”"
+   },
+   {
+    "s": "narrator",
+    "en": "whispered Otto.",
+    "th": "ออตโต้กระซิบ"
+   },
+   {
+    "s": "coral",
+    "en": "“Wait, let’s think first,”",
+    "th": "“เดี๋ยวก่อน คิดก่อนนะ”"
+   },
+   {
+    "s": "narrator",
+    "en": "said Coral, with a smile.",
+    "th": "คอรัลบอก พลางยิ้ม"
+   },
+   {
+    "s": "coral",
+    "en": "“First, let’s go home and tell our mums and dads.”",
+    "th": "“ก่อนอื่น กลับบ้านไปเล่าให้พ่อแม่ฟังกันก่อนเถอะ”"
+   },
+   {
+    "s": "narrator",
+    "en": "Their journey across the Seven Islands was complete. But with a magical book to guide their hearts and an orb that could take them anywhere, a new adventure was only one wish away.",
+    "th": "การเดินทางข้ามเจ็ดเกาะของพวกเขาจบลงแล้ว แต่เมื่อมีหนังสือวิเศษคอยนำทางหัวใจ และมีลูกแก้วที่พาไปได้ทุกที่ การผจญภัยครั้งใหม่ก็อยู่ห่างไปแค่คำอธิษฐานเดียวเท่านั้น"
+   },
+   {
+    "s": "narrator",
+    "en": "The End, for now!",
+    "th": "จบแล้ว แค่ตอนนี้นะ!"
+   },
+   {
+    "s": "narrator",
+    "en": "Lesson: The greatest treasure is not being the strongest or the fastest, but being a kind, honest and helpful friend.",
+    "th": "บทเรียน สมบัติที่ยิ่งใหญ่ที่สุด ไม่ใช่การเป็นคนที่แข็งแรงที่สุดหรือเร็วที่สุด แต่คือการเป็นเพื่อนที่ใจดี ซื่อสัตย์ และชอบช่วยเหลือ"
+   }
+  ]
+ ]
+}

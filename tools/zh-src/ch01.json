@@ -1,0 +1,957 @@
+{
+ "chapter": 1,
+ "title": {
+  "en": "The Treasure Map",
+  "th": "แผนที่ขุมทรัพย์"
+ },
+ "pages": [
+  [
+   {
+    "s": "narrator",
+    "en": "Deep beneath the beautiful blue ocean lived a curious little merboy named Pip.",
+    "th": "ลึกลงไปใต้ท้องทะเลสีฟ้าแสนสวย มีเด็กชายเงือกตัวน้อยขี้สงสัยคนหนึ่ง ชื่อพิพ"
+   },
+   {
+    "s": "narrator",
+    "en": "Pip had tousled brown hair, hands and little green fins along his calves. Over his green swim shirt he wore a necklace of glowing seashells. His sharp eyes were very useful for finding things.",
+    "th": "พิพมีผมสีน้ำตาลยุ่งๆ มีมือ และมีครีบสีเขียวเล็กๆ ที่น่อง เขาใส่เสื้อว่ายน้ำสีเขียว แล้วก็สวมสร้อยเปลือกหอยที่เรืองแสงได้ ตาของพิพคมมาก ช่วยให้เขาหาของเจอเก่งสุดๆ"
+   },
+   {
+    "s": "narrator",
+    "en": "One sunny morning, Pip was playing hide and seek with his best friend, Coral the sea sprite. She was a little smaller than Pip. She wore a lilac swim top and a crown of purple sea flowers. Beneath her top shimmered a pink tail. It glowed softly, like a night light.",
+    "th": "เช้าวันหนึ่งที่แดดสดใส พิพเล่นซ่อนหากับคอรัล เพื่อนรักของเขา คอรัลเป็นภูตทะเล ตัวเล็กกว่าพิพนิดหนึ่ง เธอใส่เสื้อว่ายน้ำสีม่วงอ่อน และสวมมงกุฎดอกไม้ทะเลสีม่วง ใต้เสื้อมีหางสีชมพูวิบวับ หางเรืองแสงเบาๆ เหมือนไฟกลางคืน"
+   },
+   {
+    "s": "pip",
+    "en": "“Ready or not, here I come!”",
+    "th": "“พร้อมไม่พร้อม ผมไปหาแล้วนะ!”"
+   },
+   {
+    "s": "narrator",
+    "en": "called Pip, kicking his feet.",
+    "th": "พิพร้องบอก แล้วตีขาว่ายออกไป"
+   },
+   {
+    "s": "narrator",
+    "en": "Coral was hiding behind a big pink sea fan. Her pink tail was sticking out, wiggle, wiggle, wiggle.",
+    "th": "คอรัลแอบอยู่หลังพัดทะเลสีชมพูต้นใหญ่ แต่หางสีชมพูของเธอโผล่ออกมา ดุ๊กดิ๊ก ดุ๊กดิ๊ก ดุ๊กดิ๊ก"
+   },
+   {
+    "s": "pip",
+    "en": "“I see you, Coral!”",
+    "th": "“เห็นแล้ว คอรัล!”"
+   },
+   {
+    "s": "narrator",
+    "en": "Pip laughed.",
+    "th": "พิพหัวเราะ"
+   }
+  ],
+  [
+   {
+    "s": "coral",
+    "en": "“Oh no, my tail gave me away again,”",
+    "th": "“แย่จัง หางฟ้องอีกแล้ว”"
+   },
+   {
+    "s": "narrator",
+    "en": "said Coral with a giggle.",
+    "th": "คอรัลพูดพลางหัวเราะคิกคัก"
+   },
+   {
+    "s": "coral",
+    "en": "“Next time I will tuck it in.”",
+    "th": "“คราวหน้าจะซุกหางให้มิดเลย”"
+   },
+   {
+    "s": "narrator",
+    "en": "The two friends swam in happy circles. Pip blew tiny magic bubbles. They shone, then pop, pop, pop!",
+    "th": "เพื่อนทั้งสองว่ายวนเป็นวงกลมอย่างมีความสุข พิพเป่าฟองวิเศษเล็กๆ ฟองส่องแสงวิบวับ แล้วก็ ป๊อก ป๊อก ป๊อก!"
+   },
+   {
+    "s": "narrator",
+    "en": "Pip kicked his feet, and Coral swept her tail from side to side. Swish, swish, they could swim all around the reef.",
+    "th": "พิพตีขา คอรัลสะบัดหางไปมา ฟิ้ว ฟิ้ว สองเพื่อนว่ายไปได้ทั่วแนวปะการังเลย"
+   },
+   {
+    "s": "coral",
+    "en": "“What shall we play next?”",
+    "th": "“เราเล่นอะไรกันต่อดีนะ”"
+   },
+   {
+    "s": "narrator",
+    "en": "asked Coral.",
+    "th": "คอรัลถาม"
+   },
+   {
+    "s": "narrator",
+    "en": "Far away, past the seaweed, there was a dark round hole in the rocks.",
+    "th": "ไกลออกไป เลยดงสาหร่ายไป มีรูกลมๆ มืดๆ อยู่ในโขดหิน"
+   },
+   {
+    "s": "pip",
+    "en": "“A cave!”",
+    "th": "“ถ้ำ!”"
+   },
+   {
+    "s": "narrator",
+    "en": "said Pip.",
+    "th": "พิพบอก"
+   },
+   {
+    "s": "pip",
+    "en": "“Let’s go exploring!”",
+    "th": "“ไปสำรวจกันเถอะ!”"
+   }
+  ],
+  [
+   {
+    "s": "narrator",
+    "en": "The cave was cool and quiet. Glowing green plants grew on the walls, so it was not too dark. They gave off a soft light, like little night lights.",
+    "th": "ในถ้ำเย็นสบายและเงียบสงบ มีต้นไม้สีเขียวเรืองแสงขึ้นอยู่ตามผนัง ถ้ำเลยไม่มืดมาก ต้นไม้ส่องแสงนวลๆ เหมือนไฟกลางคืนดวงเล็กๆ"
+   },
+   {
+    "s": "coral",
+    "en": "“Stay close to me, Pip,”",
+    "th": "“อยู่ใกล้ๆ ฉันนะ พิพ”"
+   },
+   {
+    "s": "narrator",
+    "en": "said Coral.",
+    "th": "คอรัลบอก"
+   },
+   {
+    "s": "coral",
+    "en": "“We don’t know this cave yet.”",
+    "th": "“เรายังไม่รู้จักถ้ำนี้เลย”"
+   },
+   {
+    "s": "pip",
+    "en": "“I’m right here,”",
+    "th": "“ผมอยู่ตรงนี้แล้ว”"
+   },
+   {
+    "s": "narrator",
+    "en": "said Pip.",
+    "th": "พิพบอก"
+   },
+   {
+    "s": "pip",
+    "en": "“Look how the plants glow! It’s like a party for fish.”",
+    "th": "“ดูสิ ต้นไม้เรืองแสงด้วย! เหมือนงานปาร์ตี้ของปลาเลย”"
+   },
+   {
+    "s": "narrator",
+    "en": "Drip, drip, went the water from the roof. Bubble, bubble, went the sand on the floor.",
+    "th": "ติ๋ง ติ๋ง น้ำหยดลงมาจากเพดาน ปุด ปุด ทรายที่พื้นก็ทำเสียงฟองน้ำ"
+   },
+   {
+    "s": "narrator",
+    "en": "Then Pip saw something unusual. In the corner sat an old wooden box with a broken lid. Poking out of it was a roll of paper, tied with a faded red string.",
+    "th": "แล้วพิพก็เห็นของแปลกๆ ที่มุมถ้ำมีกล่องไม้เก่าๆ ฝาแตก มีกระดาษม้วนหนึ่งโผล่ออกมา ผูกด้วยเชือกสีแดงซีดๆ"
+   }
+  ],
+  [
+   {
+    "s": "pip",
+    "en": "“Coral! Coral! Come and see!”",
+    "th": "“คอรัล! คอรัล! มาดูนี่เร็ว!”"
+   },
+   {
+    "s": "narrator",
+    "en": "said Pip.",
+    "th": "พิพเรียก"
+   },
+   {
+    "s": "narrator",
+    "en": "Coral swam over slowly and carefully, the way she always did.",
+    "th": "คอรัลว่ายมาช้าๆ อย่างระมัดระวัง เหมือนที่เธอทำเสมอ"
+   },
+   {
+    "s": "coral",
+    "en": "“Is it a letter?”",
+    "th": "“จดหมายเหรอ”"
+   },
+   {
+    "s": "narrator",
+    "en": "asked Coral.",
+    "th": "คอรัลถาม"
+   },
+   {
+    "s": "coral",
+    "en": "“Is it a drawing? Is it a sandwich?”",
+    "th": "“รูปวาดเหรอ หรือว่าแซนด์วิช”"
+   },
+   {
+    "s": "pip",
+    "en": "“Nobody keeps a sandwich in a box under the sea,”",
+    "th": "“ไม่มีใครเก็บแซนด์วิชไว้ในกล่องใต้ทะเลหรอก”"
+   },
+   {
+    "s": "narrator",
+    "en": "said Pip, laughing.",
+    "th": "พิพพูดพลางหัวเราะ"
+   },
+   {
+    "s": "narrator",
+    "en": "Pip leaned in, and his seashell necklace glowed. He gently pulled the string. The paper unrolled with a soft crinkle. There were wavy lines, little pictures and a big red cross.",
+    "th": "พิพชะโงกเข้าไปดู สร้อยเปลือกหอยของเขาเรืองแสงขึ้น เขาค่อยๆ ดึงเชือก กระดาษคลี่ออกมา กรอบแกรบ เบาๆ ข้างในมีเส้นหยักๆ มีรูปเล็กๆ และมีกากบาทสีแดงตัวใหญ่"
+   },
+   {
+    "s": "narrator",
+    "en": "Pip’s eyes grew wide, as wide as two round shells.",
+    "th": "ตาของพิพเบิกกว้าง กว้างเหมือนเปลือกหอยกลมๆ สองฝา"
+   },
+   {
+    "s": "pip",
+    "en": "“Look, Coral! I found something! It’s a treasure map!”",
+    "th": "“ดูสิ คอรัล! ผมเจออะไรบางอย่าง! แผนที่ขุมทรัพย์!”"
+   },
+   {
+    "s": "narrator",
+    "en": "Pip exclaimed.",
+    "th": "พิพร้องเสียงดัง"
+   }
+  ],
+  [
+   {
+    "s": "narrator",
+    "en": "Coral swam closer and looked at the map with Pip.",
+    "th": "คอรัลว่ายเข้ามาใกล้ แล้วดูแผนที่ด้วยกันกับพิพ"
+   },
+   {
+    "s": "coral",
+    "en": "“Wow! That looks exciting!”",
+    "th": "“ว้าว! น่าตื่นเต้นจังเลย!”"
+   },
+   {
+    "s": "narrator",
+    "en": "said Coral.",
+    "th": "คอรัลบอก"
+   },
+   {
+    "s": "coral",
+    "en": "“Let’s follow it and find the treasure!”",
+    "th": "“ไปตามแผนที่ แล้วหาขุมทรัพย์กันเถอะ!”"
+   },
+   {
+    "s": "narrator",
+    "en": "The two friends counted the islands together, pointing with their fingers.",
+    "th": "สองเพื่อนช่วยกันนับเกาะ ใช้นิ้วชี้ไปทีละเกาะ"
+   },
+   {
+    "s": "pip",
+    "en": "“One, two, three,”",
+    "th": "“หนึ่ง สอง สาม”"
+   },
+   {
+    "s": "narrator",
+    "en": "said Pip.",
+    "th": "พิพนับ"
+   },
+   {
+    "s": "coral",
+    "en": "“Four, five, six,”",
+    "th": "“สี่ ห้า หก”"
+   },
+   {
+    "s": "narrator",
+    "en": "said Coral.",
+    "th": "คอรัลนับต่อ"
+   },
+   {
+    "s": "all",
+    "en": "“And SEVEN!”",
+    "th": "“และเจ็ด!”"
+   },
+   {
+    "s": "narrator",
+    "en": "they shouted together.",
+    "th": "ทั้งสองตะโกนพร้อมกัน"
+   },
+   {
+    "s": "narrator",
+    "en": "A thin silver line ran from their home reef to each island in turn, like beads on a string.",
+    "th": "มีเส้นสีเงินเส้นบางๆ ลากจากแนวปะการังบ้านของพวกเขา ไปที่เกาะทีละเกาะ เหมือนลูกปัดที่ร้อยอยู่บนเชือก"
+   },
+   {
+    "s": "narrator",
+    "en": "Small words were written beside each island. Pip could not read them all, but Coral was good at letters.",
+    "th": "ข้างๆ แต่ละเกาะมีตัวหนังสือเล็กๆ เขียนไว้ พิพอ่านไม่ได้ทั้งหมด แต่คอรัลเก่งเรื่องตัวหนังสือ"
+   },
+   {
+    "s": "coral",
+    "en": "“That line says Silver Ribbon,”",
+    "th": "“เส้นนั้นเขียนว่า สายริบบิ้นเงิน”"
+   },
+   {
+    "s": "narrator",
+    "en": "read Coral.",
+    "th": "คอรัลอ่านให้ฟัง"
+   },
+   {
+    "s": "coral",
+    "en": "“These six islands are places to stop along the way. We can rest there and gather food and supplies.”",
+    "th": "“หกเกาะนี้เป็นที่แวะพักระหว่างทาง เราพักที่นั่นได้ แล้วก็หาอาหารกับของใช้ด้วย”"
+   }
+  ],
+  [
+   {
+    "s": "pip",
+    "en": "“And the treasure is on the seventh island!”",
+    "th": "“แล้วขุมทรัพย์ก็อยู่ที่เกาะที่เจ็ด!”"
+   },
+   {
+    "s": "narrator",
+    "en": "said Pip, tapping the big red cross.",
+    "th": "พิพพูดพลางแตะที่กากบาทสีแดงตัวใหญ่"
+   },
+   {
+    "s": "pip",
+    "en": "“Right there!”",
+    "th": "“ตรงนั้นเลย!”"
+   },
+   {
+    "s": "narrator",
+    "en": "There was a little drawing next to the cross. It looked like a book with light shining out of it.",
+    "th": "ข้างกากบาทมีรูปวาดเล็กๆ ดูเหมือนหนังสือที่มีแสงส่องออกมา"
+   },
+   {
+    "s": "pip",
+    "en": "“What kind of treasure is a book?”",
+    "th": "“ขุมทรัพย์อะไรเป็นหนังสือล่ะ”"
+   },
+   {
+    "s": "narrator",
+    "en": "asked Pip.",
+    "th": "พิพถาม"
+   },
+   {
+    "s": "coral",
+    "en": "“Maybe a very special one,”",
+    "th": "“อาจจะเป็นหนังสือที่พิเศษมากๆ ก็ได้นะ”"
+   },
+   {
+    "s": "narrator",
+    "en": "said Coral.",
+    "th": "คอรัลบอก"
+   },
+   {
+    "s": "narrator",
+    "en": "Pip did a happy flip in the water. His feet went swish, his hands went clap.",
+    "th": "พิพตีลังกาในน้ำอย่างดีใจ เท้าไป ฟิ้ว มือไป แปะ"
+   },
+   {
+    "s": "pip",
+    "en": "“Let’s go right now!”",
+    "th": "“ไปกันเดี๋ยวนี้เลย!”"
+   },
+   {
+    "s": "narrator",
+    "en": "he said.",
+    "th": "พิพบอก"
+   },
+   {
+    "s": "pip",
+    "en": "“Come on, Coral! Let’s go!”",
+    "th": "“มาเร็ว คอรัล! ไปกันเถอะ!”"
+   },
+   {
+    "s": "narrator",
+    "en": "He was already swimming towards the cave door, fast as a little rocket.",
+    "th": "พิพว่ายไปที่ปากถ้ำแล้ว เร็วเหมือนจรวดลำน้อย"
+   }
+  ],
+  [
+   {
+    "s": "coral",
+    "en": "“Wait!”",
+    "th": "“เดี๋ยวก่อน!”"
+   },
+   {
+    "s": "narrator",
+    "en": "called Coral.",
+    "th": "คอรัลร้องเรียก"
+   },
+   {
+    "s": "narrator",
+    "en": "Pip stopped so fast that a bubble popped out of his mouth. Pop!",
+    "th": "พิพหยุดกึก เร็วจนฟองอากาศหลุดออกจากปาก ป๊อก!"
+   },
+   {
+    "s": "pip",
+    "en": "“What is it?”",
+    "th": "“อะไรเหรอ”"
+   },
+   {
+    "s": "narrator",
+    "en": "asked Pip.",
+    "th": "พิพถาม"
+   },
+   {
+    "s": "narrator",
+    "en": "Coral swam up beside him and held his hand gently. Her fingers were cool and soft, and Pip felt calm at once.",
+    "th": "คอรัลว่ายมาข้างๆ แล้วจับมือพิพเบาๆ นิ้วของเธอเย็นและนุ่ม พิพรู้สึกใจสงบขึ้นทันที"
+   },
+   {
+    "s": "coral",
+    "en": "“Wait, let’s think first,”",
+    "th": "“เดี๋ยวนะ คิดก่อนดีกว่า”"
+   },
+   {
+    "s": "narrator",
+    "en": "said Coral.",
+    "th": "คอรัลบอก"
+   },
+   {
+    "s": "coral",
+    "en": "“We should ask our parents first. We need to tell them where we’re going.”",
+    "th": "“เราต้องขอพ่อแม่ก่อน ต้องบอกท่านว่าเราจะไปไหน”"
+   },
+   {
+    "s": "narrator",
+    "en": "Pip thought about it. He thought about his mother, who always gave him a kiss on his messy brown hair. He thought about his father, who always said goodnight with a big warm smile.",
+    "th": "พิพคิดดู เขาคิดถึงแม่ ที่หอมผมสีน้ำตาลยุ่งๆ ของเขาทุกวัน เขาคิดถึงพ่อ ที่บอกฝันดีพร้อมรอยยิ้มกว้างอบอุ่นทุกคืน"
+   },
+   {
+    "s": "narrator",
+    "en": "If Pip swam away without telling them, they would look everywhere. They would look under the rocks and behind the seaweed. They would be so worried.",
+    "th": "ถ้าพิพว่ายหนีไปโดยไม่บอก พ่อกับแม่ต้องตามหาทุกที่แน่ๆ หาใต้ก้อนหิน หาหลังดงสาหร่าย ท่านคงเป็นห่วงมาก"
+   }
+  ],
+  [
+   {
+    "s": "pip",
+    "en": "“You’re right, Coral,”",
+    "th": "“คอรัลพูดถูก”"
+   },
+   {
+    "s": "narrator",
+    "en": "said Pip.",
+    "th": "พิพบอก"
+   },
+   {
+    "s": "pip",
+    "en": "“If they didn’t know where we were, they would be very sad.”",
+    "th": "“ถ้าพ่อแม่ไม่รู้ว่าเราอยู่ไหน ท่านคงเสียใจมากๆ”"
+   },
+   {
+    "s": "coral",
+    "en": "“And they might have good advice for us,”",
+    "th": "“แล้วท่านอาจจะมีคำแนะนำดีๆ ให้เราด้วยนะ”"
+   },
+   {
+    "s": "narrator",
+    "en": "said Coral.",
+    "th": "คอรัลบอก"
+   },
+   {
+    "s": "coral",
+    "en": "“Grown ups know lots of things.”",
+    "th": "“ผู้ใหญ่รู้อะไรตั้งเยอะ”"
+   },
+   {
+    "s": "pip",
+    "en": "“Like where the best snacks are,”",
+    "th": "“อย่างเช่น ขนมอร่อยที่สุดอยู่ตรงไหน”"
+   },
+   {
+    "s": "narrator",
+    "en": "said Pip.",
+    "th": "พิพพูด"
+   },
+   {
+    "s": "coral",
+    "en": "“Like that,”",
+    "th": "“ก็ประมาณนั้นแหละ”"
+   },
+   {
+    "s": "narrator",
+    "en": "said Coral, smiling.",
+    "th": "คอรัลพูดพลางยิ้ม"
+   },
+   {
+    "s": "narrator",
+    "en": "Pip rolled up the map carefully and tied the red string again.",
+    "th": "พิพม้วนแผนที่อย่างระวัง แล้วผูกเชือกสีแดงไว้เหมือนเดิม"
+   },
+   {
+    "s": "pip",
+    "en": "“Okay,”",
+    "th": "“โอเค”"
+   },
+   {
+    "s": "narrator",
+    "en": "said Pip.",
+    "th": "พิพบอก"
+   },
+   {
+    "s": "pip",
+    "en": "“First we ask. Then we go!”",
+    "th": "“ขอก่อน แล้วค่อยไป!”"
+   },
+   {
+    "s": "narrator",
+    "en": "So the two little friends turned around and swam home, side by side, as fast as they could swim.",
+    "th": "แล้วสองเพื่อนตัวน้อยก็หันหลัง ว่ายกลับบ้านเคียงข้างกัน เร็วที่สุดเท่าที่จะว่ายได้"
+   }
+  ],
+  [
+   {
+    "s": "narrator",
+    "en": "Pip’s home was a round shell house. Coral’s family lived next door. Both families came out to see what all the swishing was about.",
+    "th": "บ้านของพิพเป็นบ้านเปลือกหอยทรงกลม ครอบครัวของคอรัลอยู่บ้านข้างๆ ทั้งสองครอบครัวออกมาดูว่าเสียงฟิ้วๆ นั่นคืออะไร"
+   },
+   {
+    "s": "pip",
+    "en": "“Mum! Dad!”",
+    "th": "“แม่ครับ! พ่อครับ!”"
+   },
+   {
+    "s": "narrator",
+    "en": "said Pip.",
+    "th": "พิพเรียก"
+   },
+   {
+    "s": "pip",
+    "en": "“We found a treasure map!”",
+    "th": "“เราเจอแผนที่ขุมทรัพย์!”"
+   },
+   {
+    "s": "narrator",
+    "en": "He unrolled it.",
+    "th": "แล้วเขาก็คลี่แผนที่ออก"
+   },
+   {
+    "s": "coral",
+    "en": "“We want to follow it to the seventh island,”",
+    "th": "“เราอยากไปตามแผนที่ ไปให้ถึงเกาะที่เจ็ดค่ะ”"
+   },
+   {
+    "s": "narrator",
+    "en": "said Coral politely.",
+    "th": "คอรัลพูดอย่างสุภาพ"
+   },
+   {
+    "s": "coral",
+    "en": "“May we go, please?”",
+    "th": "“ให้เราไปได้ไหมคะ”"
+   },
+   {
+    "s": "narrator",
+    "en": "Pip’s mother looked at the map for a long time.",
+    "th": "แม่ของพิพมองแผนที่อยู่นานมาก"
+   },
+   {
+    "s": "pip_mum",
+    "en": "“That is a long way,”",
+    "th": "“ไกลมากเลยนะจ๊ะ”"
+   },
+   {
+    "s": "narrator",
+    "en": "she said.",
+    "th": "แม่บอก"
+   },
+   {
+    "s": "pip",
+    "en": "“Can we swim straight to the seventh island?”",
+    "th": "“เราว่ายตรงไปที่เกาะที่เจ็ดเลยได้ไหมครับ”"
+   },
+   {
+    "s": "narrator",
+    "en": "asked Pip.",
+    "th": "พิพถาม"
+   },
+   {
+    "s": "pip",
+    "en": "“It’s much faster!”",
+    "th": "“เร็วกว่าตั้งเยอะ!”"
+   },
+   {
+    "s": "coral_mum",
+    "en": "“No, Pip,”",
+    "th": "“ไม่ได้จ้ะ พิพ”"
+   },
+   {
+    "s": "narrator",
+    "en": "said Coral’s mother gently.",
+    "th": "แม่ของคอรัลบอกอย่างอ่อนโยน"
+   },
+   {
+    "s": "coral_mum",
+    "en": "“Out at sea, the Great Tide pulls even strong swimmers away. Far off in the deep sleeps the sea monster of the old stories, bigger than a boat. Only the Silver Ribbon is calm, and it goes from one island to the next. So the safe way is one island at a time.”",
+    "th": "“กลางทะเลมีกระแสน้ำใหญ่ ดึงได้แม้แต่คนที่ว่ายน้ำเก่งๆ ให้ลอยไปไกล ลึกลงไปในทะเลลึก มีสัตว์ประหลาดทะเลในนิทานเก่านอนหลับอยู่ ตัวใหญ่กว่าเรือเสียอีก มีแค่สายริบบิ้นเงินเท่านั้นที่น้ำสงบ และมันพาไปจากเกาะหนึ่งไปอีกเกาะหนึ่ง ทางที่ปลอดภัยก็คือ ไปทีละเกาะจ้ะ”"
+   }
+  ],
+  [
+   {
+    "s": "coral",
+    "en": "“One island at a time,”",
+    "th": "“ไปทีละเกาะ”"
+   },
+   {
+    "s": "narrator",
+    "en": "said Coral.",
+    "th": "คอรัลพูดตาม"
+   },
+   {
+    "s": "coral_dad",
+    "en": "“You are growing up, and you are good friends,”",
+    "th": "“พวกหนูโตขึ้นแล้ว แล้วก็เป็นเพื่อนที่ดีต่อกัน”"
+   },
+   {
+    "s": "narrator",
+    "en": "said Coral’s father.",
+    "th": "พ่อของคอรัลบอก"
+   },
+   {
+    "s": "coral_dad",
+    "en": "“You may go, if you promise to remember some very important things.”",
+    "th": "“ไปได้ ถ้าสัญญาว่าจะจำเรื่องสำคัญมากๆ บางอย่างไว้”"
+   },
+   {
+    "s": "narrator",
+    "en": "Pip and Coral nodded so hard they wobbled.",
+    "th": "พิพกับคอรัลพยักหน้าแรงมาก จนตัวโยกไปมา"
+   },
+   {
+    "s": "all",
+    "en": "“We promise!”",
+    "th": "“สัญญา!”"
+   },
+   {
+    "s": "narrator",
+    "en": "they said together.",
+    "th": "ทั้งสองพูดพร้อมกัน"
+   },
+   {
+    "s": "narrator",
+    "en": "Pip’s father smiled his big warm smile.",
+    "th": "พ่อของพิพยิ้มกว้างอย่างอบอุ่นเหมือนทุกที"
+   },
+   {
+    "s": "pip_dad",
+    "en": "“Then listen carefully,”",
+    "th": "“งั้นฟังให้ดีนะ”"
+   },
+   {
+    "s": "narrator",
+    "en": "he said.",
+    "th": "พ่อบอก"
+   },
+   {
+    "s": "pip_dad",
+    "en": "“These are the rules for a great adventure.”",
+    "th": "“นี่คือกฎของการผจญภัยครั้งยิ่งใหญ่”"
+   },
+   {
+    "s": "narrator",
+    "en": "The two friends floated very still. Even Pip did not wiggle once.",
+    "th": "สองเพื่อนลอยตัวนิ่งมาก แม้แต่พิพก็ไม่ดุ๊กดิ๊กเลยสักนิด"
+   }
+  ],
+  [
+   {
+    "s": "narrator",
+    "en": "Pip’s mother held up one hand. The reef was quiet. Even the little fish stopped swimming to listen.",
+    "th": "แม่ของพิพยกมือขึ้นหนึ่งข้าง แนวปะการังเงียบกริบ แม้แต่ปลาตัวเล็กๆ ก็หยุดว่ายมาฟัง"
+   },
+   {
+    "s": "pip_mum",
+    "en": "“Be kind and help others,”",
+    "th": "“ใจดี และช่วยเหลือคนอื่น”"
+   },
+   {
+    "s": "narrator",
+    "en": "said Pip’s mother.",
+    "th": "แม่ของพิพบอก"
+   },
+   {
+    "s": "narrator",
+    "en": "Coral’s mother held up her hand too.",
+    "th": "แม่ของคอรัลก็ยกมือขึ้นเหมือนกัน"
+   },
+   {
+    "s": "coral_mum",
+    "en": "“Stay together and look after one another,”",
+    "th": "“อยู่ด้วยกัน และดูแลกันและกัน”"
+   },
+   {
+    "s": "narrator",
+    "en": "said Coral’s mother.",
+    "th": "แม่ของคอรัลบอก"
+   },
+   {
+    "s": "pip_dad",
+    "en": "“Listen to advice from elders,”",
+    "th": "“ฟังคำแนะนำของผู้ใหญ่”"
+   },
+   {
+    "s": "narrator",
+    "en": "said Pip’s father.",
+    "th": "พ่อของพิพบอก"
+   },
+   {
+    "s": "coral_dad",
+    "en": "“Be careful when exploring unfamiliar places,”",
+    "th": "“ระวังตัวเวลาไปสำรวจที่ที่ไม่รู้จัก”"
+   },
+   {
+    "s": "narrator",
+    "en": "said Coral’s father.",
+    "th": "พ่อของคอรัลบอก"
+   },
+   {
+    "s": "pip_mum",
+    "en": "“Share food and supplies,”",
+    "th": "“แบ่งปันอาหารและของใช้”"
+   },
+   {
+    "s": "narrator",
+    "en": "said Pip’s mother.",
+    "th": "แม่ของพิพบอก"
+   },
+   {
+    "s": "coral_mum",
+    "en": "“And never give up when facing a challenge,”",
+    "th": "“และไม่ยอมแพ้ เวลาเจอเรื่องยาก”"
+   },
+   {
+    "s": "narrator",
+    "en": "said Coral’s mother.",
+    "th": "แม่ของคอรัลบอก"
+   },
+   {
+    "s": "narrator",
+    "en": "Six rules. Pip counted them on his fingers, one, two, three, four, five on one hand, and one more on the other.",
+    "th": "หกข้อ พิพนับด้วยนิ้ว หนึ่ง สอง สาม สี่ ห้า ครบมือหนึ่ง แล้วอีกหนึ่งที่มืออีกข้าง"
+   },
+   {
+    "s": "pip_dad",
+    "en": "“Can you say them back to us?”",
+    "th": "“พูดทวนให้ฟังหน่อยได้ไหม”"
+   },
+   {
+    "s": "narrator",
+    "en": "asked Pip’s father.",
+    "th": "พ่อของพิพถาม"
+   }
+  ],
+  [
+   {
+    "s": "pip",
+    "en": "“Be kind and help others!”",
+    "th": "“ใจดี และช่วยเหลือคนอื่น!”"
+   },
+   {
+    "s": "narrator",
+    "en": "said Pip.",
+    "th": "พิพพูด"
+   },
+   {
+    "s": "coral",
+    "en": "“Stay together and look after one another,”",
+    "th": "“อยู่ด้วยกัน และดูแลกันและกัน”"
+   },
+   {
+    "s": "narrator",
+    "en": "said Coral.",
+    "th": "คอรัลพูด"
+   },
+   {
+    "s": "pip",
+    "en": "“Listen to elders. Be careful. Share our food,”",
+    "th": "“ฟังผู้ใหญ่ ระวังตัว แบ่งอาหารกัน”"
+   },
+   {
+    "s": "narrator",
+    "en": "said Pip.",
+    "th": "พิพพูด"
+   },
+   {
+    "s": "coral",
+    "en": "“And never, ever give up,”",
+    "th": "“และไม่ยอมแพ้ ไม่ยอมแพ้เด็ดขาด”"
+   },
+   {
+    "s": "narrator",
+    "en": "said Coral.",
+    "th": "คอรัลพูด"
+   },
+   {
+    "s": "narrator",
+    "en": "Can you say them too? Be kind. Stay together. Listen. Be careful. Share. Never give up.",
+    "th": "หนูพูดตามได้ไหมจ๊ะ ใจดี อยู่ด้วยกัน ฟัง ระวังตัว แบ่งปัน ไม่ยอมแพ้"
+   },
+   {
+    "s": "coral_mum",
+    "en": "“Well done,”",
+    "th": "“เก่งมากจ้ะ”"
+   },
+   {
+    "s": "narrator",
+    "en": "said Coral’s mother.",
+    "th": "แม่ของคอรัลบอก"
+   },
+   {
+    "s": "coral_mum",
+    "en": "“Keep these rules in your hearts, and they will help you on every island.”",
+    "th": "“เก็บกฎพวกนี้ไว้ในใจนะ แล้วกฎจะช่วยหนูๆ ได้ทุกเกาะเลย”"
+   },
+   {
+    "s": "narrator",
+    "en": "Pip put his hand on his chest, right where his heart was.",
+    "th": "พิพเอามือแตะที่อก ตรงที่หัวใจอยู่"
+   },
+   {
+    "s": "pip",
+    "en": "“They are in here now,”",
+    "th": "“อยู่ในนี้แล้วครับ”"
+   },
+   {
+    "s": "narrator",
+    "en": "said Pip. Coral’s crown glowed softly beside him.",
+    "th": "พิพบอก มงกุฎของคอรัลเรืองแสงเบาๆ อยู่ข้างๆ"
+   },
+   {
+    "s": "narrator",
+    "en": "Pip’s mother smiled, and her eyes were shiny and warm.",
+    "th": "แม่ของพิพยิ้ม ตาของแม่เป็นประกายและอบอุ่น"
+   }
+  ],
+  [
+   {
+    "s": "narrator",
+    "en": "The next morning, the reef was bright and calm. All the little fish came to watch, and the old crab clicked his claws to say good luck.",
+    "th": "เช้าวันต่อมา แนวปะการังสว่างและสงบ ปลาตัวเล็กๆ ทุกตัวมาดู ปูแก่ก็หนีบก้ามดัง แกร๊ก แกร๊ก เพื่ออวยพรให้โชคดี"
+   },
+   {
+    "s": "narrator",
+    "en": "Pip’s mother packed seaweed snacks in a small bag. Coral’s father put the treasure map in a little bag and tied it safely to Coral’s back, because Coral was the careful one.",
+    "th": "แม่ของพิพห่อขนมสาหร่ายใส่ถุงใบเล็ก พ่อของคอรัลใส่แผนที่ขุมทรัพย์ไว้ในกระเป๋าใบน้อย แล้วผูกไว้ที่หลังคอรัลอย่างแน่นหนา เพราะคอรัลเป็นคนรอบคอบ"
+   },
+   {
+    "s": "pip_mum",
+    "en": "“Don’t forget to eat your snacks,”",
+    "th": "“อย่าลืมกินขนมนะจ๊ะ”"
+   },
+   {
+    "s": "narrator",
+    "en": "said Pip’s mother.",
+    "th": "แม่ของพิพบอก"
+   },
+   {
+    "s": "coral_mum",
+    "en": "“And don’t forget to rest,”",
+    "th": "“แล้วก็อย่าลืมพักด้วยนะ”"
+   },
+   {
+    "s": "narrator",
+    "en": "said Coral’s mother.",
+    "th": "แม่ของคอรัลบอก"
+   },
+   {
+    "s": "pip",
+    "en": "“We won’t forget!”",
+    "th": "“ไม่ลืมครับ!”"
+   },
+   {
+    "s": "narrator",
+    "en": "said Pip.",
+    "th": "พิพบอก"
+   },
+   {
+    "s": "narrator",
+    "en": "Then their parents gave them a big, warm hug. It was a squeezy, snuggly hug, the kind that makes you feel brave inside.",
+    "th": "แล้วพ่อแม่ก็กอดพวกเขาแน่นๆ อุ่นๆ เป็นกอดแบบแน่นๆ นุ่มๆ แบบที่ทำให้ข้างในใจรู้สึกกล้าหาญ"
+   },
+   {
+    "s": "pip_dad",
+    "en": "“We love you,”",
+    "th": "“รักนะ”"
+   },
+   {
+    "s": "narrator",
+    "en": "said Pip’s father.",
+    "th": "พ่อของพิพบอก"
+   },
+   {
+    "s": "all",
+    "en": "“We love you too!”",
+    "th": "“รักเหมือนกัน!”"
+   },
+   {
+    "s": "narrator",
+    "en": "said Pip and Coral.",
+    "th": "พิพกับคอรัลบอก"
+   }
+  ],
+  [
+   {
+    "s": "narrator",
+    "en": "The two friends swam to the edge of the reef. Beyond it, the open ocean was wide and blue and full of surprises. And there, just like on the map, a path of calm water shone like silver. The Silver Ribbon!",
+    "th": "สองเพื่อนว่ายไปที่ขอบแนวปะการัง ข้างหน้าคือทะเลกว้าง สีฟ้า เต็มไปด้วยเรื่องน่าประหลาดใจ และตรงนั้น เหมือนในแผนที่เป๊ะ มีทางน้ำสงบส่องแสงเป็นสีเงิน สายริบบิ้นเงินนั่นเอง!"
+   },
+   {
+    "s": "pip",
+    "en": "“Are you ready?”",
+    "th": "“พร้อมไหม”"
+   },
+   {
+    "s": "narrator",
+    "en": "asked Pip.",
+    "th": "พิพถาม"
+   },
+   {
+    "s": "coral",
+    "en": "“I’m ready,”",
+    "th": "“พร้อมแล้ว”"
+   },
+   {
+    "s": "narrator",
+    "en": "said Coral.",
+    "th": "คอรัลบอก"
+   },
+   {
+    "s": "coral",
+    "en": "“But let’s stay together, okay?”",
+    "th": "“แต่เราอยู่ด้วยกันนะ ตกลงไหม”"
+   },
+   {
+    "s": "pip",
+    "en": "“Always,”",
+    "th": "“ตลอดไปเลย”"
+   },
+   {
+    "s": "narrator",
+    "en": "said Pip.",
+    "th": "พิพบอก"
+   },
+   {
+    "s": "narrator",
+    "en": "They waved one last time. Wave, wave, wave.",
+    "th": "สองเพื่อนโบกมือลาเป็นครั้งสุดท้าย โบก โบก โบก"
+   },
+   {
+    "s": "pip",
+    "en": "“Let’s go!”",
+    "th": "“ไปกันเลย!”"
+   },
+   {
+    "s": "narrator",
+    "en": "shouted Pip.",
+    "th": "พิพตะโกน"
+   },
+   {
+    "s": "narrator",
+    "en": "Off they swam along the Silver Ribbon. And so, their great adventure began!",
+    "th": "แล้วทั้งสองก็ว่ายไปตามสายริบบิ้นเงิน การผจญภัยครั้งยิ่งใหญ่ของพวกเขาก็เริ่มต้นขึ้นแล้ว!"
+   },
+   {
+    "s": "narrator",
+    "en": "Lesson: Always ask your parents before you go, and remember their good advice.",
+    "th": "บทเรียน ก่อนจะไปไหน ต้องขอพ่อแม่ก่อนเสมอ และจำคำแนะนำดีๆ ของท่านไว้นะ"
+   }
+  ]
+ ]
+}

@@ -1,0 +1,652 @@
+{
+ "chapter": 16,
+ "title": {
+  "en": "The Great Obstacle Relay",
+  "th": "วิ่งผลัดฝ่าด่าน"
+ },
+ "pages": [
+  [
+   {
+    "s": "narrator",
+    "en": "Coach Parrot flew in a big circle over the field.",
+    "th": "โค้ชนกแก้วบินวนเป็นวงกลมใหญ่เหนือสนาม"
+   },
+   {
+    "s": "parrot",
+    "en": "“The first event is the Great Obstacle Relay! Squawk!”",
+    "th": "“การแข่งขันแรก คือวิ่งผลัดฝ่าด่านสุดยิ่งใหญ่! แก้ก!”"
+   },
+   {
+    "s": "narrator",
+    "en": "said Coach Parrot.",
+    "th": "โค้ชนกแก้วพูด"
+   },
+   {
+    "s": "narrator",
+    "en": "Below her was a long, twisty course. First came a row of soft red hurdles, puffy like pillows. Then came a long blue crawl tunnel and some heavy padded blocks. Then came round stepping stones, like big biscuits on the grass. And at the very end was a small green hill, with a flag at the top.",
+    "th": "ข้างล่างเป็นทางวิ่งยาวคดเคี้ยว ด่านแรกเป็นรั้วกระโดดสีแดงนุ่มๆ เรียงเป็นแถว ฟูเหมือนหมอน ต่อมาเป็นอุโมงค์คลานสีฟ้ายาวๆ กับกล่องบุนุ่มที่หนักมาก ต่อมาเป็นหินกลมๆ ให้ก้าวข้าม เหมือนบิสกิตชิ้นโตวางบนหญ้า และที่ปลายสุด เป็นเนินสีเขียวเล็กๆ มีธงปักอยู่บนยอด"
+   },
+   {
+    "s": "parrot",
+    "en": "“Each team must pass a baton through the whole course. One runner runs a part, then passes the baton to the next runner. The last runner crosses the finish line,”",
+    "th": "“แต่ละทีมต้องส่งไม้ผลัดไปจนสุดทาง นักวิ่งคนหนึ่งวิ่งช่วงหนึ่ง แล้วส่งไม้ผลัดให้นักวิ่งคนต่อไป นักวิ่งคนสุดท้ายจะวิ่งเข้าเส้นชัย”"
+   },
+   {
+    "s": "narrator",
+    "en": "said Coach Parrot.",
+    "th": "โค้ชนกแก้วพูด"
+   },
+   {
+    "s": "narrator",
+    "en": "She held up two batons. One was gold for the Island Guardians. One was blue for the Adventurers.",
+    "th": "เธอชูไม้ผลัดขึ้นสองอัน อันหนึ่งสีทองสำหรับทีมผู้พิทักษ์เกาะ อีกอันสีฟ้าสำหรับทีมนักผจญภัย"
+   }
+  ],
+  [
+   {
+    "s": "otto",
+    "en": "“What is a baton?”",
+    "th": "“ไม้ผลัดคืออะไรเหรอ”"
+   },
+   {
+    "s": "narrator",
+    "en": "asked Otto.",
+    "th": "ออตโต้ถาม"
+   },
+   {
+    "s": "coral",
+    "en": "“It’s a stick that you pass along, like a secret message,”",
+    "th": "“เป็นไม้ที่เราส่งต่อกันไปเรื่อยๆ เหมือนข้อความลับไง”"
+   },
+   {
+    "s": "narrator",
+    "en": "said Coral.",
+    "th": "คอรัลพูด"
+   },
+   {
+    "s": "otto",
+    "en": "“Can I eat it?”",
+    "th": "“กินได้ไหม”"
+   },
+   {
+    "s": "narrator",
+    "en": "asked Otto.",
+    "th": "ออตโต้ถาม"
+   },
+   {
+    "s": "all",
+    "en": "“No!”",
+    "th": "“ไม่ได้!”"
+   },
+   {
+    "s": "narrator",
+    "en": "said everybody together.",
+    "th": "ทุกคนพูดพร้อมกัน"
+   },
+   {
+    "s": "narrator",
+    "en": "Otto giggled. He had only been joking. Mostly.",
+    "th": "ออตโต้หัวเราะคิกคัก เขาแค่ล้อเล่นเท่านั้นเอง ก็ เกือบๆ จะล้อเล่นนะ"
+   },
+   {
+    "s": "parrot",
+    "en": "“And remember, if you knock something over, you must stop and put it back. Rules are rules!”",
+    "th": "“แล้วอย่าลืมนะ ถ้าทำอะไรล้ม ต้องหยุดแล้วตั้งกลับให้เหมือนเดิม กติกาก็คือกติกา!”"
+   },
+   {
+    "s": "narrator",
+    "en": "said Coach Parrot.",
+    "th": "โค้ชนกแก้วพูด"
+   },
+   {
+    "s": "narrator",
+    "en": "Coral wrote that down in her notes. Pip looked at the long course and bounced on his little legs. He wanted to start right away.",
+    "th": "คอรัลจดข้อนี้ลงในสมุด พิพมองทางวิ่งยาวๆ แล้วกระโดดดึ๋งๆ ด้วยขาเล็กๆ ของเขา เขาอยากเริ่มเดี๋ยวนี้เลย"
+   }
+  ],
+  [
+   {
+    "s": "narrator",
+    "en": "The two teams lined up at the start. Suriya held the gold baton for the Island Guardians. He crouched down low, ready to run.",
+    "th": "สองทีมเข้าแถวที่จุดเริ่มต้น สุริยะถือไม้ผลัดสีทองของทีมผู้พิทักษ์เกาะ เขาย่อตัวลงต่ำ พร้อมวิ่ง"
+   },
+   {
+    "s": "narrator",
+    "en": "Coach Parrot lifted her whistle. Everyone held their breath.",
+    "th": "โค้ชนกแก้วยกนกหวีดขึ้น ทุกคนกลั้นหายใจ"
+   },
+   {
+    "s": "narrator",
+    "en": "TWEET!",
+    "th": "ปี๊ด!"
+   },
+   {
+    "s": "narrator",
+    "en": "Suriya shot off the start line like a ray of sunshine. ZOOOOM! A puff of dust flew up behind him.",
+    "th": "สุริยะพุ่งออกจากเส้นเริ่มต้น เหมือนลำแสงอาทิตย์ ฟิ้วววว! ฝุ่นฟุ้งขึ้นมาข้างหลังเขา"
+   },
+   {
+    "s": "all",
+    "en": "“Go, Suriya! Go!”",
+    "th": "“สู้ๆ สุริยะ! สู้ๆ!”"
+   },
+   {
+    "s": "narrator",
+    "en": "cheered the crowd.",
+    "th": "ผู้ชมส่งเสียงเชียร์"
+   },
+   {
+    "s": "narrator",
+    "en": "He reached the first hurdle in a flash. He leaped over one, two, three hurdles without even slowing down. His golden cape flapped behind him like a flag.",
+    "th": "เขาไปถึงรั้วแรกในพริบตา เขากระโดดข้ามรั้ว หนึ่ง สอง สาม โดยไม่ช้าลงเลย ผ้าคลุมสีทองปลิวไสวอยู่ข้างหลังเหมือนธง"
+   },
+   {
+    "s": "pip",
+    "en": "“Wow, he’s so fast,”",
+    "th": "“ว้าว เขาเร็วมากเลย”"
+   },
+   {
+    "s": "narrator",
+    "en": "said Pip.",
+    "th": "พิพพูด"
+   }
+  ],
+  [
+   {
+    "s": "narrator",
+    "en": "Pip wanted to run too. He wanted to grab the blue baton and race off right that second. His little legs were already moving.",
+    "th": "พิพก็อยากวิ่งบ้าง เขาอยากคว้าไม้ผลัดสีฟ้าแล้ววิ่งออกไปเดี๋ยวนั้นเลย ขาเล็กๆ ของเขาเริ่มขยับแล้ว"
+   },
+   {
+    "s": "narrator",
+    "en": "But Coral held up a hand.",
+    "th": "แต่คอรัลยกมือขึ้นห้ามไว้"
+   },
+   {
+    "s": "coral",
+    "en": "“Wait, let’s think first. Let’s make a plan,”",
+    "th": "“เดี๋ยวก่อน คิดก่อนนะ มาวางแผนกันก่อน”"
+   },
+   {
+    "s": "narrator",
+    "en": "said Coral.",
+    "th": "คอรัลพูด"
+   },
+   {
+    "s": "narrator",
+    "en": "Pip stopped. It was hard to wait. His toes were twitching with excitement. But he remembered the river, and how the plan had helped everyone get across safely.",
+    "th": "พิพหยุด การรอมันยากนะ นิ้วเท้าของเขากระดิกด้วยความตื่นเต้น แต่เขานึกถึงแม่น้ำ และนึกได้ว่าแผนช่วยให้ทุกคนข้ามไปได้อย่างปลอดภัย"
+   },
+   {
+    "s": "pip",
+    "en": "“Okay. Let’s make a plan. Quickly!”",
+    "th": "“โอเค มาวางแผนกัน เร็วๆ นะ!”"
+   },
+   {
+    "s": "narrator",
+    "en": "said Pip.",
+    "th": "พิพพูด"
+   },
+   {
+    "s": "narrator",
+    "en": "Suriya passed the gold baton to a fast Island Guardian runner, who zoomed off towards the next part of the course. The crowd was cheering loudly. The Island Guardians were already far ahead.",
+    "th": "สุริยะส่งไม้ผลัดสีทองให้นักวิ่งเท้าไวของทีมผู้พิทักษ์เกาะ เขาวิ่งฉิวไปยังด่านต่อไป ผู้ชมเชียร์เสียงดัง ทีมผู้พิทักษ์เกาะนำไปไกลแล้ว"
+   }
+  ],
+  [
+   {
+    "s": "narrator",
+    "en": "The next Island Guardian runner was in a very big hurry. He wanted to be as fast as Suriya. He did not look carefully at the hurdles.",
+    "th": "นักวิ่งคนต่อไปของทีมผู้พิทักษ์เกาะรีบร้อนมาก เขาอยากเร็วให้เท่าสุริยะ เขาไม่ได้มองรั้วให้ดีๆ"
+   },
+   {
+    "s": "narrator",
+    "en": "He ran, and he jumped, and his foot caught the top of a soft red hurdle.",
+    "th": "เขาวิ่ง แล้วก็กระโดด แล้วเท้าของเขาก็ไปเกี่ยวยอดรั้วสีแดงนุ่มๆ เข้า"
+   },
+   {
+    "s": "narrator",
+    "en": "BOINK! The hurdle wobbled. Then it toppled over onto the grass. FLOP! The crowd went OOOH, and everybody looked at the runner.",
+    "th": "ปึ๋ง! รั้วโยกไปมา แล้วล้มลงบนหญ้า ตุ้บ! ผู้ชมร้อง โอ้ววว แล้วทุกคนก็หันไปมองนักวิ่ง"
+   },
+   {
+    "s": "narrator",
+    "en": "TWEET! went Coach Parrot’s whistle.",
+    "th": "ปี๊ด! เสียงนกหวีดของโค้ชนกแก้วดังขึ้น"
+   },
+   {
+    "s": "parrot",
+    "en": "“Stop! You knocked it over. You must put it back before you can go on. Rules are rules!”",
+    "th": "“หยุด! เธอทำรั้วล้ม ต้องตั้งกลับให้เรียบร้อยก่อน ถึงจะไปต่อได้ กติกาก็คือกติกา!”"
+   },
+   {
+    "s": "narrator",
+    "en": "said Coach Parrot.",
+    "th": "โค้ชนกแก้วพูด"
+   }
+  ],
+  [
+   {
+    "s": "narrator",
+    "en": "The runner was not hurt, because the hurdle was soft. But he had to stop, turn around, and stand the hurdle up again. The other Island Guardians had to wait too.",
+    "th": "นักวิ่งไม่เจ็บ เพราะรั้วนุ่ม แต่เขาต้องหยุด หันกลับ แล้วตั้งรั้วขึ้นใหม่ เพื่อนๆ ในทีมผู้พิทักษ์เกาะก็ต้องรอด้วย"
+   },
+   {
+    "s": "suriya",
+    "en": "“Oh no, hurry, hurry!”",
+    "th": "“โอ๊ย แย่แล้ว เร็วเข้า เร็วเข้า!”"
+   },
+   {
+    "s": "narrator",
+    "en": "said Suriya, putting his hands on his head.",
+    "th": "สุริยะพูดพลางเอามือกุมหัว"
+   },
+   {
+    "s": "chandra",
+    "en": "“Rushing is what made it fall, brother,”",
+    "th": "“ก็เพราะรีบนั่นแหละ รั้วถึงล้ม พี่”"
+   },
+   {
+    "s": "narrator",
+    "en": "said Chandra calmly.",
+    "th": "จันทราพูดอย่างใจเย็น"
+   },
+   {
+    "s": "narrator",
+    "en": "The runner set the hurdle straight. It was crooked. He fixed it again. Now it was straight. Then he ran on, but the Island Guardians had lost lots of time.",
+    "th": "นักวิ่งตั้งรั้วขึ้น แต่มันเบี้ยว เขาจัดใหม่อีกที คราวนี้ตรงแล้ว แล้วเขาก็วิ่งต่อ แต่ทีมผู้พิทักษ์เกาะเสียเวลาไปเยอะมาก"
+   },
+   {
+    "s": "narrator",
+    "en": "On the Adventurers’ side, Coral watched carefully.",
+    "th": "ฝั่งทีมนักผจญภัย คอรัลดูอย่างตั้งใจ"
+   },
+   {
+    "s": "coral",
+    "en": "“See? Going fast is good. But going fast and careful is better,”",
+    "th": "“เห็นไหม วิ่งเร็วน่ะดี แต่วิ่งเร็วแล้วระวังด้วย ดีกว่าอีก”"
+   },
+   {
+    "s": "narrator",
+    "en": "said Coral.",
+    "th": "คอรัลพูด"
+   },
+   {
+    "s": "narrator",
+    "en": "Pip nodded. He was still bouncing a little bit. But he was listening.",
+    "th": "พิพพยักหน้า เขายังกระโดดดึ๋งๆ อยู่นิดหน่อย แต่เขาก็ฟังอยู่"
+   }
+  ],
+  [
+   {
+    "s": "narrator",
+    "en": "The Adventurers had made a plan. Everybody had a job that matched their strength.",
+    "th": "ทีมนักผจญภัยวางแผนกันเสร็จแล้ว ทุกคนได้หน้าที่ที่เหมาะกับความเก่งของตัวเอง"
+   },
+   {
+    "s": "narrator",
+    "en": "Sela the Swift took the blue baton first. She ran the fast section over the hurdles. She was so fast she looked like a blue blur, but she watched every hurdle carefully. Not one fell down.",
+    "th": "เซล่าผู้ว่องไวรับไม้ผลัดสีฟ้าเป็นคนแรก เธอวิ่งช่วงเร็วข้ามรั้วกระโดด เธอเร็วมากจนดูเหมือนเงาสีฟ้าวูบไป แต่เธอก็มองทุกรั้วอย่างระวัง ไม่มีรั้วล้มเลยสักอัน"
+   },
+   {
+    "s": "narrator",
+    "en": "Then Otto wriggled through the blue crawl tunnel. Wiggle, wiggle!",
+    "th": "แล้วออตโต้ก็มุดผ่านอุโมงค์คลานสีฟ้า ดุ๊กดิ๊ก ดุ๊กดิ๊ก!"
+   },
+   {
+    "s": "narrator",
+    "en": "Next came a part with heavy padded blocks in the way. Moku moved them carefully, one at a time, so the path was clear.",
+    "th": "ต่อมาเป็นช่วงที่มีกล่องบุนุ่มหนักๆ ขวางทางอยู่ โมกุค่อยๆ ยกออกทีละกล่องอย่างระวัง จนทางโล่ง"
+   },
+   {
+    "s": "moku",
+    "en": "“Careful. Slow. Strong,”",
+    "th": "“ระวัง ช้าๆ แข็งแรง”"
+   },
+   {
+    "s": "narrator",
+    "en": "said Moku.",
+    "th": "โมกุพูด"
+   }
+  ],
+  [
+   {
+    "s": "narrator",
+    "en": "Then came the stepping stones. They were round and slippery, and some were far apart. But Nori was a penguin, and penguins are very good at hopping.",
+    "th": "แล้วก็ถึงหินก้าวข้าม หินกลมๆ ลื่นๆ บางก้อนอยู่ห่างกันมาก แต่โนริเป็นเพนกวิน และเพนกวินกระโดดเก่งมาก"
+   },
+   {
+    "s": "nori",
+    "en": "“Follow me. Step where I step,”",
+    "th": "“ตามผมมานะ เหยียบตรงที่ผมเหยียบ”"
+   },
+   {
+    "s": "narrator",
+    "en": "said Nori softly.",
+    "th": "โนริพูดเบาๆ"
+   },
+   {
+    "s": "narrator",
+    "en": "Hop. Hop. Hop. Nori led the way, his purple scarf bouncing behind him. Coral followed with her little legs, landing on every stone just right.",
+    "th": "กระโดด กระโดด กระโดด โนรินำทาง ผ้าพันคอสีม่วงเด้งดึ๋งอยู่ข้างหลัง คอรัลเดินตามมาด้วยขาเล็กๆ ของเธอ เหยียบลงบนหินทุกก้อนได้พอดีเป๊ะ"
+   },
+   {
+    "s": "coral",
+    "en": "“One stone, two stones, three stones!”",
+    "th": "“หินหนึ่งก้อน สองก้อน สามก้อน!”"
+   },
+   {
+    "s": "narrator",
+    "en": "counted Coral.",
+    "th": "คอรัลนับ"
+   },
+   {
+    "s": "narrator",
+    "en": "Young Tom waited at the bottom of the small green hill. His turn was last. He did not jump up and down. He did not rush. He stood very still and watched everything carefully, so he would know exactly what to do when the baton came to him.",
+    "th": "ทอมน้อยรออยู่ที่ตีนเนินสีเขียวเล็กๆ เขาเป็นคนสุดท้าย เขาไม่กระโดดขึ้นลง เขาไม่รีบร้อน เขายืนนิ่งๆ แล้วดูทุกอย่างอย่างตั้งใจ จะได้รู้ว่าต้องทำยังไง ตอนที่ไม้ผลัดมาถึงเขา"
+   },
+   {
+    "s": "tom",
+    "en": "“Watching helps me learn,”",
+    "th": "“การดู ช่วยให้ผมเรียนรู้”"
+   },
+   {
+    "s": "narrator",
+    "en": "said Young Tom to himself.",
+    "th": "ทอมน้อยพูดกับตัวเอง"
+   }
+  ],
+  [
+   {
+    "s": "narrator",
+    "en": "Finally, the blue baton came to Young Tom. It was the final leg of the relay. He held the baton tightly and ran up the small green hill.",
+    "th": "ในที่สุด ไม้ผลัดสีฟ้าก็มาถึงทอมน้อย นี่คือช่วงสุดท้ายของการวิ่งผลัด เขากำไม้ผลัดไว้แน่น แล้ววิ่งขึ้นเนินสีเขียวเล็กๆ"
+   },
+   {
+    "s": "narrator",
+    "en": "Up, up, up he went. The Island Guardians were catching up behind him. The crowd was shouting. Young Tom ran faster and faster.",
+    "th": "ขึ้นไป ขึ้นไป ขึ้นไป ทีมผู้พิทักษ์เกาะกำลังไล่ตามมาข้างหลัง ผู้ชมตะโกนเสียงดัง ทอมน้อยวิ่งเร็วขึ้น เร็วขึ้นอีก"
+   },
+   {
+    "s": "narrator",
+    "en": "Then his big boot slipped on the grass.",
+    "th": "แล้วรองเท้าบู๊ตคู่โตของเขาก็ลื่นบนหญ้า"
+   },
+   {
+    "s": "narrator",
+    "en": "WHOOPS! Young Tom stumbled and fell onto his knees. His helmet slid down over his eyes. He was not hurt, because the grass was soft. But he looked very worried.",
+    "th": "อุ๊ย! ทอมน้อยสะดุดล้มลงคุกเข่า หมวกเหล็กเลื่อนลงมาปิดตา เขาไม่เจ็บ เพราะหญ้านุ่ม แต่เขาดูกังวลมาก"
+   },
+   {
+    "s": "narrator",
+    "en": "Everyone was watching him. The Island Guardians were coming closer. His tummy felt tight and wobbly.",
+    "th": "ทุกคนกำลังมองเขาอยู่ ทีมผู้พิทักษ์เกาะเข้ามาใกล้ขึ้นเรื่อยๆ ท้องของเขารู้สึกตึงๆ สั่นๆ"
+   },
+   {
+    "s": "tom",
+    "en": "“Oh no. I’m going to make us lose,”",
+    "th": "“แย่แล้ว ผมจะทำให้ทีมแพ้”"
+   },
+   {
+    "s": "narrator",
+    "en": "whispered Young Tom.",
+    "th": "ทอมน้อยกระซิบ"
+   }
+  ],
+  [
+   {
+    "s": "narrator",
+    "en": "Pip saw his face. He remembered how he felt when he made a mistake. He did not tell Tom to hurry up. Instead, he cupped his hands around his mouth.",
+    "th": "พิพเห็นหน้าของทอม เขานึกถึงตอนที่ตัวเองทำผิดพลาด ว่ารู้สึกยังไง เขาไม่ได้บอกให้ทอมรีบ แต่เขาเอามือป้องปากแทน"
+   },
+   {
+    "s": "pip",
+    "en": "“Take your time. You can do it!”",
+    "th": "“ค่อยๆ ทำนะ พี่ทำได้!”"
+   },
+   {
+    "s": "narrator",
+    "en": "called Pip.",
+    "th": "พิพตะโกน"
+   },
+   {
+    "s": "coral",
+    "en": "“Take your time, Tom!”",
+    "th": "“ค่อยๆ ทำนะ ทอม!”"
+   },
+   {
+    "s": "narrator",
+    "en": "called Coral.",
+    "th": "คอรัลตะโกน"
+   },
+   {
+    "s": "otto",
+    "en": "“You can do it, Tom!”",
+    "th": "“ทำได้อยู่แล้ว ทอม!”"
+   },
+   {
+    "s": "narrator",
+    "en": "giggled Otto, jumping up and down.",
+    "th": "ออตโต้หัวเราะคิกคัก พลางกระโดดขึ้นลง"
+   },
+   {
+    "s": "nori",
+    "en": "“We believe in you,”",
+    "th": "“พวกเราเชื่อในตัวพี่นะ”"
+   },
+   {
+    "s": "narrator",
+    "en": "said Nori softly.",
+    "th": "โนริพูดเบาๆ"
+   },
+   {
+    "s": "narrator",
+    "en": "Young Tom pushed his helmet back up. He looked at all his friends cheering for him. The tight feeling in his tummy began to melt away.",
+    "th": "ทอมน้อยดันหมวกขึ้น เขามองเพื่อนๆ ทุกคนที่กำลังเชียร์เขาอยู่ ความรู้สึกตึงๆ ในท้องเริ่มละลายหายไป"
+   }
+  ],
+  [
+   {
+    "s": "narrator",
+    "en": "Young Tom took a big breath. In through his nose. Out through his mouth.",
+    "th": "ทอมน้อยหายใจเข้าลึกๆ เข้าทางจมูก ออกทางปาก"
+   },
+   {
+    "s": "narrator",
+    "en": "He stood up slowly. He steadied himself, first one foot, then the other foot. He held the blue baton tightly. Then he ran again, not wild and wobbly, but steady and strong.",
+    "th": "เขาค่อยๆ ลุกขึ้นยืน ตั้งหลักให้มั่น ทีละเท้า ข้างหนึ่ง แล้วอีกข้างหนึ่ง เขากำไม้ผลัดสีฟ้าไว้แน่น แล้ววิ่งอีกครั้ง ไม่ใช่วิ่งเปะปะโยกเยก แต่วิ่งอย่างมั่นคงและแข็งแรง"
+   },
+   {
+    "s": "narrator",
+    "en": "Up, up, up the hill. Past the flag. Over the top. And across the finish line!",
+    "th": "ขึ้นไป ขึ้นไป ขึ้นไปบนเนิน ผ่านธง ข้ามยอดเนิน แล้วก็เข้าเส้นชัย!"
+   },
+   {
+    "s": "narrator",
+    "en": "TWEET! went Coach Parrot’s whistle.",
+    "th": "ปี๊ด! เสียงนกหวีดของโค้ชนกแก้วดังขึ้น"
+   },
+   {
+    "s": "parrot",
+    "en": "“The Adventurers reach the finish first!”",
+    "th": "“ทีมนักผจญภัยเข้าเส้นชัยก่อน!”"
+   },
+   {
+    "s": "narrator",
+    "en": "squawked Coach Parrot.",
+    "th": "โค้ชนกแก้วร้องเสียงแหลม"
+   },
+   {
+    "s": "narrator",
+    "en": "The crowd went wild. HOORAY! The whole Adventurers team leaped into the air. Otto did three cartwheels in a row. Moku clapped his giant hands, CLAP, CLAP.",
+    "th": "ผู้ชมเฮกันลั่น ไชโย! ทีมนักผจญภัยทั้งทีมกระโดดขึ้นฟ้า ออตโต้ตีลังกาวงล้อสามรอบติดกัน โมกุปรบมือยักษ์ของเขา แปะ แปะ"
+   }
+  ],
+  [
+   {
+    "s": "pip",
+    "en": "“Young Tom, you did it!”",
+    "th": "“ทอมน้อย พี่ทำได้แล้ว!”"
+   },
+   {
+    "s": "narrator",
+    "en": "said Pip, running to give him a hug.",
+    "th": "พิพพูดพลางวิ่งไปกอดเขา"
+   },
+   {
+    "s": "tom",
+    "en": "“I fell down,”",
+    "th": "“ผมล้มนะ”"
+   },
+   {
+    "s": "narrator",
+    "en": "said Young Tom.",
+    "th": "ทอมน้อยพูด"
+   },
+   {
+    "s": "pip",
+    "en": "“Yes, and then you got back up. That’s the best part,”",
+    "th": "“ใช่ แล้วพี่ก็ลุกขึ้นมาใหม่ไง นั่นแหละตอนที่เจ๋งที่สุด”"
+   },
+   {
+    "s": "narrator",
+    "en": "said Pip.",
+    "th": "พิพพูด"
+   },
+   {
+    "s": "narrator",
+    "en": "Captain Bram put his hand on Young Tom’s shoulder.",
+    "th": "กัปตันแบรมวางมือบนไหล่ของทอมน้อย"
+   },
+   {
+    "s": "bram",
+    "en": "“You stayed calm and finished the job. I’m proud of you, guard,”",
+    "th": "“เธอใจเย็น แล้วก็ทำหน้าที่จนสำเร็จ ฉันภูมิใจในตัวเธอนะ องครักษ์”"
+   },
+   {
+    "s": "narrator",
+    "en": "said Captain Bram.",
+    "th": "กัปตันแบรมพูด"
+   },
+   {
+    "s": "narrator",
+    "en": "Young Tom’s cheeks turned pink with happiness. His helmet slipped over his eyes again, but this time he just laughed.",
+    "th": "แก้มของทอมน้อยเป็นสีชมพูเพราะดีใจ หมวกเหล็กเลื่อนลงมาปิดตาอีกแล้ว แต่คราวนี้เขาแค่หัวเราะ"
+   },
+   {
+    "s": "narrator",
+    "en": "A moment later, the Island Guardians’ last runner crossed the line too. They had been very fast, but the knocked over hurdle had cost them time.",
+    "th": "ครู่ต่อมา นักวิ่งคนสุดท้ายของทีมผู้พิทักษ์เกาะก็เข้าเส้นชัยตามมา พวกเขาเร็วมาก แต่รั้วที่ล้มทำให้เสียเวลาไป"
+   }
+  ],
+  [
+   {
+    "s": "narrator",
+    "en": "Suriya stood with his arms folded. His face was scrunched up. He had wanted to win the very first game so much.",
+    "th": "สุริยะยืนกอดอก หน้ายู่ เขาอยากชนะเกมแรกมากๆ"
+   },
+   {
+    "s": "suriya",
+    "en": "“Hmph,”",
+    "th": "“ฮึ่ม”"
+   },
+   {
+    "s": "narrator",
+    "en": "said Suriya.",
+    "th": "สุริยะพูด"
+   },
+   {
+    "s": "narrator",
+    "en": "But Chandra walked straight over to the Adventurers. She shook hands with Sela, and with Nori, and with Young Tom.",
+    "th": "แต่จันทราเดินตรงไปหาทีมนักผจญภัย เธอจับมือกับเซล่า กับโนริ แล้วก็กับทอมน้อย"
+   },
+   {
+    "s": "chandra",
+    "en": "“Well done. They planned well and helped each other,”",
+    "th": "“เก่งมาก พวกเขาวางแผนได้ดี แล้วก็ช่วยเหลือกัน”"
+   },
+   {
+    "s": "narrator",
+    "en": "said Chandra.",
+    "th": "จันทราพูด"
+   },
+   {
+    "s": "narrator",
+    "en": "Suriya watched his sister. He thought about the hurdle that fell down. He thought about how everyone on Pip’s team had a special job. He thought about how they had cheered for Young Tom when he fell. Slowly, his arms unfolded.",
+    "th": "สุริยะมองน้องสาว เขานึกถึงรั้วกระโดดข้ามที่ล้มลง เขานึกถึงตอนที่ทุกคนในทีมของพิพมีหน้าที่พิเศษ เขานึกถึงตอนที่ทุกคนเชียร์ทอมน้อยตอนล้ม แล้วแขนที่กอดอกอยู่ก็ค่อยๆ คลายออก"
+   },
+   {
+    "s": "suriya",
+    "en": "“We were fast, but we forgot to work together,”",
+    "th": "“พวกเราเร็ว แต่เราลืมทำงานเป็นทีม”"
+   },
+   {
+    "s": "narrator",
+    "en": "said Suriya, nodding.",
+    "th": "สุริยะพูดพลางพยักหน้า"
+   },
+   {
+    "s": "old_athlete",
+    "en": "“Next time, we’ll make a plan too,”",
+    "th": "“คราวหน้า เราจะวางแผนกันบ้าง”"
+   },
+   {
+    "s": "narrator",
+    "en": "said the older planning athlete, smiling.",
+    "th": "นักกีฬาสูงวัยนักวางแผนพูดพลางยิ้ม"
+   },
+   {
+    "s": "suriya",
+    "en": "“Yes. Next time, a plan,”",
+    "th": "“ใช่ คราวหน้า ต้องมีแผน”"
+   },
+   {
+    "s": "narrator",
+    "en": "said Suriya.",
+    "th": "สุริยะพูด"
+   }
+  ],
+  [
+   {
+    "s": "narrator",
+    "en": "Coach Parrot flew up to the tall scoreboard. She hung a big shiny shell on the Adventurers’ side.",
+    "th": "โค้ชนกแก้วบินขึ้นไปที่ป้ายคะแนนสูงๆ เธอแขวนเปลือกหอยใบโตแวววาวไว้ฝั่งทีมนักผจญภัย"
+   },
+   {
+    "s": "parrot",
+    "en": "“The first point goes to the Adventurers! Squawk!”",
+    "th": "“คะแนนแรก เป็นของทีมนักผจญภัย! แก้ก!”"
+   },
+   {
+    "s": "narrator",
+    "en": "said Coach Parrot.",
+    "th": "โค้ชนกแก้วพูด"
+   },
+   {
+    "s": "narrator",
+    "en": "The Adventurers cheered. But they did not tease the other team. Pip walked over and gave Suriya a little wave.",
+    "th": "ทีมนักผจญภัยดีใจกันใหญ่ แต่พวกเขาไม่ล้อเลียนอีกทีมเลย พิพเดินไปโบกมือให้สุริยะเบาๆ"
+   },
+   {
+    "s": "pip",
+    "en": "“Good race. You were so fast,”",
+    "th": "“แข่งกันสนุกมากครับ คุณเร็วมากเลย”"
+   },
+   {
+    "s": "narrator",
+    "en": "said Pip.",
+    "th": "พิพพูด"
+   },
+   {
+    "s": "narrator",
+    "en": "A small smile came back to Suriya’s face, like the sun peeking out from behind a cloud.",
+    "th": "รอยยิ้มเล็กๆ กลับมาบนหน้าของสุริยะ เหมือนดวงอาทิตย์ที่แอบโผล่ออกมาจากหลังก้อนเมฆ"
+   },
+   {
+    "s": "narrator",
+    "en": "Lesson: A good plan and teamwork can be more powerful than speed alone.",
+    "th": "บทเรียน แผนที่ดีกับการทำงานเป็นทีม มีพลังมากกว่าความเร็วอย่างเดียว"
+   }
+  ]
+ ]
+}
