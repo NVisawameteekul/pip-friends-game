@@ -98,3 +98,12 @@ python3 tools/zh_cast.py build <work folder> --install
 The story text has been trimmed: "said Pip" style lines are left out wherever the speaker is already clear, in all three languages, and the recordings were cut to match (`tools/trim_tags.py`). Run it again after a fresh import, before recording or aligning narration.
 
 `import_content.py` needs `pypinyin`; `align_audio.py` needs `ffmpeg`. The Chinese story text lives in `tools/zh/` (one file per chapter, with the name glossary in `tools/zh/GLOSSARY.md`) and can be edited by hand before re-running the import.
+
+## Question sources
+
+- Built-in generators in `js/quiz-gen.js` make most questions with fresh numbers and words each time.
+- `data/k2math.json` holds the K2 maths worksheet questions (dots, column sums without carrying, comparing). The **K2 maths practice** subject uses a third of them as printed and builds the rest in the same forms with new numbers and new ways of asking.
+- `data/bank/*.json` hold questions written from the K2 homework booklet and the English and Chinese vocabulary books, about 2.5 to 3.5 times as many as the source questions. Check a bank with `python3 tools/check_bank.py data/bank/*.json`.
+- Writing questions (`js/write.js`) give a finger-writing pad sized to the screen. Tracing compares the strokes with the letter; one-digit answers are recognised. After three tries the answer is shown and the game moves on.
+
+Storybook narration plays at 1.2x in English, 1.15x in Thai and 1.1x in Chinese (`RATE` in `js/audio.js`).

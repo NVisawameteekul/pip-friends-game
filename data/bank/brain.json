@@ -1,0 +1,4518 @@
+{
+"items": [
+{
+"lv": 1,
+"src": "homework p061",
+"kind": "choice",
+"prompt": {
+"en": "What goes with this?",
+"th": "อะไรเข้าคู่กับภาพนี้",
+"zh": "什么和它是一对？"
+},
+"visual": "🔒",
+"vlang": "",
+"answer": "🔑",
+"wrong": [
+"🕶️",
+"🎨"
+]
+},
+{
+"lv": 1,
+"src": "homework p061",
+"kind": "choice",
+"prompt": {
+"en": "What goes with this?",
+"th": "อะไรเข้าคู่กับภาพนี้",
+"zh": "什么和它是一对？"
+},
+"visual": "🪥",
+"vlang": "",
+"answer": "🦷",
+"wrong": [
+"🕸️",
+"📚"
+]
+},
+{
+"lv": 1,
+"src": "homework p035",
+"kind": "choice",
+"prompt": {
+"en": "What goes with this?",
+"th": "อะไรเข้าคู่กับภาพนี้",
+"zh": "什么和它是一对？"
+},
+"visual": "🍼",
+"vlang": "",
+"answer": "👶",
+"wrong": [
+"👀",
+"🍜"
+]
+},
+{
+"lv": 1,
+"src": "homework p055",
+"kind": "choice",
+"prompt": {
+"en": "What goes with this?",
+"th": "อะไรเข้าคู่กับภาพนี้",
+"zh": "什么和它是一对？"
+},
+"visual": "🎂",
+"vlang": "",
+"answer": "🕯️",
+"wrong": [
+"👂",
+"🦷"
+]
+},
+{
+"lv": 1,
+"src": "homework p035",
+"kind": "choice",
+"prompt": {
+"en": "What goes with this?",
+"th": "อะไรเข้าคู่กับภาพนี้",
+"zh": "什么和它是一对？"
+},
+"visual": "🕷️",
+"vlang": "",
+"answer": "🕸️",
+"wrong": [
+"🍯",
+"📚"
+]
+},
+{
+"lv": 2,
+"src": "homework p043",
+"kind": "choice",
+"prompt": {
+"en": "What goes with this?",
+"th": "อะไรเข้าคู่กับภาพนี้",
+"zh": "什么和它是一对？"
+},
+"visual": "🔦",
+"vlang": "",
+"answer": "🔋",
+"wrong": [
+"🎬",
+"🛤️",
+"👶"
+]
+},
+{
+"lv": 1,
+"src": "homework p003",
+"kind": "choice",
+"prompt": {
+"en": "What goes with this?",
+"th": "อะไรเข้าคู่กับภาพนี้",
+"zh": "什么和它是一对？"
+},
+"visual": "🍔",
+"vlang": "",
+"answer": "🍟",
+"wrong": [
+"🔑",
+"🎶"
+]
+},
+{
+"lv": 2,
+"src": "homework p035",
+"kind": "choice",
+"prompt": {
+"en": "What goes with this?",
+"th": "อะไรเข้าคู่กับภาพนี้",
+"zh": "什么和它是一对？"
+},
+"visual": "🥢",
+"vlang": "",
+"answer": "🍜",
+"wrong": [
+"👂",
+"🪐",
+"👶"
+]
+},
+{
+"lv": 1,
+"src": "homework p039",
+"kind": "choice",
+"prompt": {
+"en": "What goes with this?",
+"th": "อะไรเข้าคู่กับภาพนี้",
+"zh": "什么和它是一对？"
+},
+"visual": "🧦",
+"vlang": "",
+"answer": "👟",
+"wrong": [
+"🥚",
+"👂"
+]
+},
+{
+"lv": 1,
+"src": "homework p041",
+"kind": "choice",
+"prompt": {
+"en": "What goes with this?",
+"th": "อะไรเข้าคู่กับภาพนี้",
+"zh": "什么和它是一对？"
+},
+"visual": "☀️",
+"vlang": "",
+"answer": "🕶️",
+"wrong": [
+"🍟",
+"🐟"
+]
+},
+{
+"lv": 1,
+"src": "homework p003",
+"kind": "choice",
+"prompt": {
+"en": "What goes with this?",
+"th": "อะไรเข้าคู่กับภาพนี้",
+"zh": "什么和它是一对？"
+},
+"visual": "❄️",
+"vlang": "",
+"answer": "⛄",
+"wrong": [
+"👶",
+"👀"
+]
+},
+{
+"lv": 2,
+"src": "homework p055",
+"kind": "choice",
+"prompt": {
+"en": "What goes with this?",
+"th": "อะไรเข้าคู่กับภาพนี้",
+"zh": "什么和它是一对？"
+},
+"visual": "🎣",
+"vlang": "",
+"answer": "🐟",
+"wrong": [
+"🕶️",
+"🍜",
+"👟"
+]
+},
+{
+"lv": 2,
+"src": "homework p055",
+"kind": "choice",
+"prompt": {
+"en": "What goes with this?",
+"th": "อะไรเข้าคู่กับภาพนี้",
+"zh": "什么和它是一对？"
+},
+"visual": "🚂",
+"vlang": "",
+"answer": "🛤️",
+"wrong": [
+"🦷",
+"🎨",
+"🎶"
+]
+},
+{
+"lv": 2,
+"src": "homework p043",
+"kind": "choice",
+"prompt": {
+"en": "What goes with this?",
+"th": "อะไรเข้าคู่กับภาพนี้",
+"zh": "什么和它是一对？"
+},
+"visual": "🚢",
+"vlang": "",
+"answer": "⚓",
+"wrong": [
+"⛄",
+"🕶️",
+"👀"
+]
+},
+{
+"lv": 2,
+"src": "homework p003",
+"kind": "choice",
+"prompt": {
+"en": "What goes with this?",
+"th": "อะไรเข้าคู่กับภาพนี้",
+"zh": "什么和它是一对？"
+},
+"visual": "🖌️",
+"vlang": "",
+"answer": "🎨",
+"wrong": [
+"👟",
+"🥚",
+"🥛"
+]
+},
+{
+"lv": 1,
+"src": "homework p035",
+"kind": "choice",
+"prompt": {
+"en": "What goes with this?",
+"th": "อะไรเข้าคู่กับภาพนี้",
+"zh": "什么和它是一对？"
+},
+"visual": "👓",
+"vlang": "",
+"answer": "👀",
+"wrong": [
+"🍜",
+"⛄"
+]
+},
+{
+"lv": 2,
+"src": "homework p035",
+"kind": "choice",
+"prompt": {
+"en": "What goes with this?",
+"th": "อะไรเข้าคู่กับภาพนี้",
+"zh": "什么和它是一对？"
+},
+"visual": "🎧",
+"vlang": "",
+"answer": "👂",
+"wrong": [
+"🛤️",
+"🥛",
+"🚗"
+]
+},
+{
+"lv": 2,
+"src": "homework p043",
+"kind": "choice",
+"prompt": {
+"en": "What goes with this?",
+"th": "อะไรเข้าคู่กับภาพนี้",
+"zh": "什么和它是一对？"
+},
+"visual": "🛁",
+"vlang": "",
+"answer": "🧼",
+"wrong": [
+"🎬",
+"🥛",
+"👀"
+]
+},
+{
+"lv": 1,
+"src": "homework p061",
+"kind": "choice",
+"prompt": {
+"en": "What goes with this?",
+"th": "อะไรเข้าคู่กับภาพนี้",
+"zh": "什么和它是一对？"
+},
+"visual": "🍪",
+"vlang": "",
+"answer": "🥛",
+"wrong": [
+"🧼",
+"🛤️"
+]
+},
+{
+"lv": 2,
+"src": "homework p041",
+"kind": "choice",
+"prompt": {
+"en": "What goes with this?",
+"th": "อะไรเข้าคู่กับภาพนี้",
+"zh": "什么和它是一对？"
+},
+"visual": "🍞",
+"vlang": "",
+"answer": "🧈",
+"wrong": [
+"🦷",
+"🐟",
+"🛤️"
+]
+},
+{
+"lv": 2,
+"src": "homework p003",
+"kind": "choice",
+"prompt": {
+"en": "What goes with this?",
+"th": "อะไรเข้าคู่กับภาพนี้",
+"zh": "什么和它是一对？"
+},
+"visual": "🚀",
+"vlang": "",
+"answer": "🪐",
+"wrong": [
+"🐟",
+"🚽",
+"🥚"
+]
+},
+{
+"lv": 2,
+"src": "homework p043",
+"kind": "choice",
+"prompt": {
+"en": "What goes with this?",
+"th": "อะไรเข้าคู่กับภาพนี้",
+"zh": "什么和它是一对？"
+},
+"visual": "⛽",
+"vlang": "",
+"answer": "🚗",
+"wrong": [
+"🍜",
+"🕯️",
+"🕶️"
+]
+},
+{
+"lv": 2,
+"src": "homework p041",
+"kind": "choice",
+"prompt": {
+"en": "What goes with this?",
+"th": "อะไรเข้าคู่กับภาพนี้",
+"zh": "什么和它是一对？"
+},
+"visual": "🎤",
+"vlang": "",
+"answer": "🎶",
+"wrong": [
+"👟",
+"🛤️",
+"🧶"
+]
+},
+{
+"lv": 1,
+"src": "homework p035",
+"kind": "choice",
+"prompt": {
+"en": "What goes with this?",
+"th": "อะไรเข้าคู่กับภาพนี้",
+"zh": "什么和它是一对？"
+},
+"visual": "🎒",
+"vlang": "",
+"answer": "📚",
+"wrong": [
+"⛄",
+"⚓"
+]
+},
+{
+"lv": 2,
+"src": "homework p039",
+"kind": "choice",
+"prompt": {
+"en": "What goes with this?",
+"th": "อะไรเข้าคู่กับภาพนี้",
+"zh": "什么和它是一对？"
+},
+"visual": "🧻",
+"vlang": "",
+"answer": "🚽",
+"wrong": [
+"🥚",
+"🍜",
+"🥛"
+]
+},
+{
+"lv": 2,
+"src": "homework p055",
+"kind": "choice",
+"prompt": {
+"en": "What goes with this?",
+"th": "อะไรเข้าคู่กับภาพนี้",
+"zh": "什么和它是一对？"
+},
+"visual": "🍿",
+"vlang": "",
+"answer": "🎬",
+"wrong": [
+"🔑",
+"🚗",
+"🍜"
+]
+},
+{
+"lv": 1,
+"src": "homework p035",
+"kind": "choice",
+"prompt": {
+"en": "What goes with this?",
+"th": "อะไรเข้าคู่กับภาพนี้",
+"zh": "什么和它是一对？"
+},
+"visual": "🐄",
+"vlang": "",
+"answer": "🥛",
+"wrong": [
+"🔑",
+"🍜"
+]
+},
+{
+"lv": 1,
+"src": "homework p041",
+"kind": "choice",
+"prompt": {
+"en": "What goes with this?",
+"th": "อะไรเข้าคู่กับภาพนี้",
+"zh": "什么和它是一对？"
+},
+"visual": "🐔",
+"vlang": "",
+"answer": "🥚",
+"wrong": [
+"👂",
+"🍟"
+]
+},
+{
+"lv": 2,
+"src": "homework p043",
+"kind": "choice",
+"prompt": {
+"en": "What goes with this?",
+"th": "อะไรเข้าคู่กับภาพนี้",
+"zh": "什么和它是一对？"
+},
+"visual": "🐑",
+"vlang": "",
+"answer": "🧶",
+"wrong": [
+"⚓",
+"⛄",
+"🧈"
+]
+},
+{
+"lv": 1,
+"src": "homework p041",
+"kind": "choice",
+"prompt": {
+"en": "What goes with this?",
+"th": "อะไรเข้าคู่กับภาพนี้",
+"zh": "什么和它是一对？"
+},
+"visual": "🐝",
+"vlang": "",
+"answer": "🍯",
+"wrong": [
+"🍜",
+"👀"
+]
+},
+{
+"lv": 3,
+"src": "homework p063",
+"kind": "choice",
+"prompt": {
+"en": "What does this person use at work?",
+"th": "คนนี้ใช้อะไรทำงาน",
+"zh": "这个人工作时用什么？"
+},
+"visual": "🧑‍🚒",
+"vlang": "",
+"answer": "🚒",
+"wrong": [
+"🚀",
+"🚓",
+"🔬"
+]
+},
+{
+"lv": 3,
+"src": "homework p063",
+"kind": "choice",
+"prompt": {
+"en": "What does this person use at work?",
+"th": "คนนี้ใช้อะไรทำงาน",
+"zh": "这个人工作时用什么？"
+},
+"visual": "👮",
+"vlang": "",
+"answer": "🚓",
+"wrong": [
+"🚜",
+"🩺",
+"🚀"
+]
+},
+{
+"lv": 3,
+"src": "homework p063",
+"kind": "choice",
+"prompt": {
+"en": "What does this person use at work?",
+"th": "คนนี้ใช้อะไรทำงาน",
+"zh": "这个人工作时用什么？"
+},
+"visual": "🧑‍🚀",
+"vlang": "",
+"answer": "🚀",
+"wrong": [
+"🩺",
+"🚜",
+"🔬"
+]
+},
+{
+"lv": 3,
+"src": "homework p063",
+"kind": "choice",
+"prompt": {
+"en": "What does this person use at work?",
+"th": "คนนี้ใช้อะไรทำงาน",
+"zh": "这个人工作时用什么？"
+},
+"visual": "🧑‍✈️",
+"vlang": "",
+"answer": "✈️",
+"wrong": [
+"🚀",
+"🔬",
+"🚜"
+]
+},
+{
+"lv": 3,
+"src": "homework p063",
+"kind": "choice",
+"prompt": {
+"en": "What does this person use at work?",
+"th": "คนนี้ใช้อะไรทำงาน",
+"zh": "这个人工作时用什么？"
+},
+"visual": "🧑‍🌾",
+"vlang": "",
+"answer": "🚜",
+"wrong": [
+"🍳",
+"✈️",
+"💻"
+]
+},
+{
+"lv": 3,
+"src": "homework p063",
+"kind": "choice",
+"prompt": {
+"en": "What does this person use at work?",
+"th": "คนนี้ใช้อะไรทำงาน",
+"zh": "这个人工作时用什么？"
+},
+"visual": "🧑‍💻",
+"vlang": "",
+"answer": "💻",
+"wrong": [
+"🔬",
+"🚀",
+"✈️"
+]
+},
+{
+"lv": 3,
+"src": "homework p063",
+"kind": "choice",
+"prompt": {
+"en": "What does this person use at work?",
+"th": "คนนี้ใช้อะไรทำงาน",
+"zh": "这个人工作时用什么？"
+},
+"visual": "🧑‍🔬",
+"vlang": "",
+"answer": "🔬",
+"wrong": [
+"🚓",
+"🚀",
+"💻"
+]
+},
+{
+"lv": 3,
+"src": "homework p063",
+"kind": "choice",
+"prompt": {
+"en": "What does this person use at work?",
+"th": "คนนี้ใช้อะไรทำงาน",
+"zh": "这个人工作时用什么？"
+},
+"visual": "🧑‍🍳",
+"vlang": "",
+"answer": "🍳",
+"wrong": [
+"🚜",
+"🚒",
+"💻"
+]
+},
+{
+"lv": 3,
+"src": "homework p063",
+"kind": "choice",
+"prompt": {
+"en": "What does this person use at work?",
+"th": "คนนี้ใช้อะไรทำงาน",
+"zh": "这个人工作时用什么？"
+},
+"visual": "🧑‍⚕️",
+"vlang": "",
+"answer": "🩺",
+"wrong": [
+"✈️",
+"💻",
+"🔬"
+]
+},
+{
+"lv": 3,
+"src": "homework p063",
+"kind": "choice",
+"prompt": {
+"en": "Who uses this at work?",
+"th": "ใครใช้สิ่งนี้ทำงาน",
+"zh": "谁工作时用这个？"
+},
+"visual": "🚒",
+"vlang": "",
+"answer": "🧑‍🚒",
+"wrong": [
+"👮",
+"🧑‍🌾",
+"🧑‍🔬"
+]
+},
+{
+"lv": 3,
+"src": "homework p063",
+"kind": "choice",
+"prompt": {
+"en": "Who uses this at work?",
+"th": "ใครใช้สิ่งนี้ทำงาน",
+"zh": "谁工作时用这个？"
+},
+"visual": "🩺",
+"vlang": "",
+"answer": "🧑‍⚕️",
+"wrong": [
+"🧑‍🌾",
+"🧑‍💻",
+"🧑‍🚒"
+]
+},
+{
+"lv": 3,
+"src": "homework p063",
+"kind": "choice",
+"prompt": {
+"en": "Who uses this at work?",
+"th": "ใครใช้สิ่งนี้ทำงาน",
+"zh": "谁工作时用这个？"
+},
+"visual": "🔬",
+"vlang": "",
+"answer": "🧑‍🔬",
+"wrong": [
+"👮",
+"🧑‍✈️",
+"🧑‍🍳"
+]
+},
+{
+"lv": 3,
+"src": "homework p063",
+"kind": "choice",
+"prompt": {
+"en": "Who uses this at work?",
+"th": "ใครใช้สิ่งนี้ทำงาน",
+"zh": "谁工作时用这个？"
+},
+"visual": "🚀",
+"vlang": "",
+"answer": "🧑‍🚀",
+"wrong": [
+"🧑‍💻",
+"🧑‍🚒",
+"🧑‍✈️"
+]
+},
+{
+"lv": 3,
+"src": "homework p063",
+"kind": "choice",
+"prompt": {
+"en": "Who uses this at work?",
+"th": "ใครใช้สิ่งนี้ทำงาน",
+"zh": "谁工作时用这个？"
+},
+"visual": "💻",
+"vlang": "",
+"answer": "🧑‍💻",
+"wrong": [
+"👮",
+"🧑‍✈️",
+"🧑‍🔬"
+]
+},
+{
+"lv": 3,
+"src": "homework p063",
+"kind": "choice",
+"prompt": {
+"en": "Who uses this at work?",
+"th": "ใครใช้สิ่งนี้ทำงาน",
+"zh": "谁工作时用这个？"
+},
+"visual": "🍳",
+"vlang": "",
+"answer": "🧑‍🍳",
+"wrong": [
+"🧑‍🔬",
+"🧑‍✈️",
+"🧑‍💻"
+]
+},
+{
+"lv": 2,
+"src": "new",
+"kind": "choice",
+"prompt": {
+"en": "The first two go together. What goes with the third one?",
+"th": "สองภาพแรกเข้าคู่กัน ภาพที่สามเข้าคู่กับอะไร",
+"zh": "前两个是一对。第三个和什么是一对？"
+},
+"visual": "🐔🥚 🐄❓",
+"vlang": "",
+"answer": "🥛",
+"wrong": [
+"🍞",
+"🥕",
+"🍌"
+]
+},
+{
+"lv": 2,
+"src": "new",
+"kind": "choice",
+"prompt": {
+"en": "The first two go together. What goes with the third one?",
+"th": "สองภาพแรกเข้าคู่กัน ภาพที่สามเข้าคู่กับอะไร",
+"zh": "前两个是一对。第三个和什么是一对？"
+},
+"visual": "🐶🦴 🐰❓",
+"vlang": "",
+"answer": "🥕",
+"wrong": [
+"🦴",
+"🐟",
+"🧀"
+]
+},
+{
+"lv": 2,
+"src": "new",
+"kind": "choice",
+"prompt": {
+"en": "The first two go together. What goes with the third one?",
+"th": "สองภาพแรกเข้าคู่กัน ภาพที่สามเข้าคู่กับอะไร",
+"zh": "前两个是一对。第三个和什么是一对？"
+},
+"visual": "🐒🍌 🐼❓",
+"vlang": "",
+"answer": "🎋",
+"wrong": [
+"🍌",
+"🥕",
+"🐟"
+]
+},
+{
+"lv": 2,
+"src": "new",
+"kind": "choice",
+"prompt": {
+"en": "The first two go together. What goes with the third one?",
+"th": "สองภาพแรกเข้าคู่กัน ภาพที่สามเข้าคู่กับอะไร",
+"zh": "前两个是一对。第三个和什么是一对？"
+},
+"visual": "🧤✋ 🧦❓",
+"vlang": "",
+"answer": "🦶",
+"wrong": [
+"✋",
+"👂",
+"👀"
+]
+},
+{
+"lv": 2,
+"src": "new",
+"kind": "choice",
+"prompt": {
+"en": "The first two go together. What goes with the third one?",
+"th": "สองภาพแรกเข้าคู่กัน ภาพที่สามเข้าคู่กับอะไร",
+"zh": "前两个是一对。第三个和什么是一对？"
+},
+"visual": "👓👀 🎧❓",
+"vlang": "",
+"answer": "👂",
+"wrong": [
+"👀",
+"🦶",
+"✋"
+]
+},
+{
+"lv": 2,
+"src": "new",
+"kind": "choice",
+"prompt": {
+"en": "The first two go together. What goes with the third one?",
+"th": "สองภาพแรกเข้าคู่กัน ภาพที่สามเข้าคู่กับอะไร",
+"zh": "前两个是一对。第三个和什么是一对？"
+},
+"visual": "🐟🌊 🐦❓",
+"vlang": "",
+"answer": "🪺",
+"wrong": [
+"🌊",
+"🏜️",
+"🧊"
+]
+},
+{
+"lv": 2,
+"src": "new",
+"kind": "choice",
+"prompt": {
+"en": "The first two go together. What goes with the third one?",
+"th": "สองภาพแรกเข้าคู่กัน ภาพที่สามเข้าคู่กับอะไร",
+"zh": "前两个是一对。第三个和什么是一对？"
+},
+"visual": "👶🍼 🐶❓",
+"vlang": "",
+"answer": "🦴",
+"wrong": [
+"🍼",
+"🥕",
+"🎋"
+]
+},
+{
+"lv": 2,
+"src": "new",
+"kind": "choice",
+"prompt": {
+"en": "The first two go together. What goes with the third one?",
+"th": "สองภาพแรกเข้าคู่กัน ภาพที่สามเข้าคู่กับอะไร",
+"zh": "前两个是一对。第三个和什么是一对？"
+},
+"visual": "🐱🐟 🐭❓",
+"vlang": "",
+"answer": "🧀",
+"wrong": [
+"🐟",
+"🦴",
+"🎋"
+]
+},
+{
+"lv": 2,
+"src": "new",
+"kind": "choice",
+"prompt": {
+"en": "The first two go together. What goes with the third one?",
+"th": "สองภาพแรกเข้าคู่กัน ภาพที่สามเข้าคู่กับอะไร",
+"zh": "前两个是一对。第三个和什么是一对？"
+},
+"visual": "🌧️☔ ☀️❓",
+"vlang": "",
+"answer": "🕶️",
+"wrong": [
+"☔",
+"⛄",
+"🧤"
+]
+},
+{
+"lv": 2,
+"src": "new",
+"kind": "choice",
+"prompt": {
+"en": "The first two go together. What goes with the third one?",
+"th": "สองภาพแรกเข้าคู่กัน ภาพที่สามเข้าคู่กับอะไร",
+"zh": "前两个是一对。第三个和什么是一对？"
+},
+"visual": "🍔🍟 🍪❓",
+"vlang": "",
+"answer": "🥛",
+"wrong": [
+"🍟",
+"🥕",
+"🧂"
+]
+},
+{
+"lv": 3,
+"src": "new",
+"kind": "choice",
+"prompt": {
+"en": "The first two go together. What goes with the third one?",
+"th": "สองภาพแรกเข้าคู่กัน ภาพที่สามเข้าคู่กับอะไร",
+"zh": "前两个是一对。第三个和什么是一对？"
+},
+"visual": "🐣🐔 🐛❓",
+"vlang": "",
+"answer": "🦋",
+"wrong": [
+"🐝",
+"🐞",
+"🐜"
+]
+},
+{
+"lv": 3,
+"src": "new",
+"kind": "choice",
+"prompt": {
+"en": "The first two go together. What goes with the third one?",
+"th": "สองภาพแรกเข้าคู่กัน ภาพที่สามเข้าคู่กับอะไร",
+"zh": "前两个是一对。第三个和什么是一对？"
+},
+"visual": "🚗🛣️ 🚂❓",
+"vlang": "",
+"answer": "🛤️",
+"wrong": [
+"🛣️",
+"🌊",
+"☁️"
+]
+},
+{
+"lv": 3,
+"src": "new",
+"kind": "choice",
+"prompt": {
+"en": "The first two go together. What goes with the third one?",
+"th": "สองภาพแรกเข้าคู่กัน ภาพที่สามเข้าคู่กับอะไร",
+"zh": "前两个是一对。第三个和什么是一对？"
+},
+"visual": "🚢🌊 ✈️❓",
+"vlang": "",
+"answer": "☁️",
+"wrong": [
+"🌊",
+"🛤️",
+"🌳"
+]
+},
+{
+"lv": 3,
+"src": "new",
+"kind": "choice",
+"prompt": {
+"en": "The first two go together. What goes with the third one?",
+"th": "สองภาพแรกเข้าคู่กัน ภาพที่สามเข้าคู่กับอะไร",
+"zh": "前两个是一对。第三个和什么是一对？"
+},
+"visual": "🧑‍🚒🚒 👮❓",
+"vlang": "",
+"answer": "🚓",
+"wrong": [
+"🚒",
+"🚜",
+"🚌"
+]
+},
+{
+"lv": 3,
+"src": "new",
+"kind": "choice",
+"prompt": {
+"en": "The first two go together. What goes with the third one?",
+"th": "สองภาพแรกเข้าคู่กัน ภาพที่สามเข้าคู่กับอะไร",
+"zh": "前两个是一对。第三个和什么是一对？"
+},
+"visual": "🧑‍🌾🚜 🧑‍✈️❓",
+"vlang": "",
+"answer": "✈️",
+"wrong": [
+"🚜",
+"🚂",
+"🚢"
+]
+},
+{
+"lv": 3,
+"src": "new",
+"kind": "choice",
+"prompt": {
+"en": "The first two go together. What goes with the third one?",
+"th": "สองภาพแรกเข้าคู่กัน ภาพที่สามเข้าคู่กับอะไร",
+"zh": "前两个是一对。第三个和什么是一对？"
+},
+"visual": "🧑‍🍳🍳 🧑‍🎨❓",
+"vlang": "",
+"answer": "🎨",
+"wrong": [
+"🍳",
+"📚",
+"🔧"
+]
+},
+{
+"lv": 3,
+"src": "new",
+"kind": "choice",
+"prompt": {
+"en": "The first two go together. What goes with the third one?",
+"th": "สองภาพแรกเข้าคู่กัน ภาพที่สามเข้าคู่กับอะไร",
+"zh": "前两个是一对。第三个和什么是一对？"
+},
+"visual": "🐘🐭 🌳❓",
+"vlang": "",
+"answer": "🌱",
+"wrong": [
+"🏔️",
+"🏠",
+"🌲"
+]
+},
+{
+"lv": 2,
+"src": "new",
+"kind": "choice",
+"prompt": {
+"en": "The first two go together. What goes with the third one?",
+"th": "สองภาพแรกเข้าคู่กัน ภาพที่สามเข้าคู่กับอะไร",
+"zh": "前两个是一对。第三个和什么是一对？"
+},
+"visual": "🐄🥛 🐔❓",
+"vlang": "",
+"answer": "🥚",
+"wrong": [
+"🥛",
+"🍞",
+"🍎"
+]
+},
+{
+"lv": 2,
+"src": "new",
+"kind": "choice",
+"prompt": {
+"en": "The first two go together. What goes with the third one?",
+"th": "สองภาพแรกเข้าคู่กัน ภาพที่สามเข้าคู่กับอะไร",
+"zh": "前两个是一对。第三个和什么是一对？"
+},
+"visual": "🐼🎋 🐒❓",
+"vlang": "",
+"answer": "🍌",
+"wrong": [
+"🎋",
+"🥕",
+"🦴"
+]
+},
+{
+"lv": 3,
+"src": "new",
+"kind": "choice",
+"prompt": {
+"en": "The first two go together. What goes with the third one?",
+"th": "สองภาพแรกเข้าคู่กัน ภาพที่สามเข้าคู่กับอะไร",
+"zh": "前两个是一对。第三个和什么是一对？"
+},
+"visual": "🦶🧦 ✋❓",
+"vlang": "",
+"answer": "🧤",
+"wrong": [
+"🧦",
+"👓",
+"🎧"
+]
+},
+{
+"lv": 3,
+"src": "new",
+"kind": "choice",
+"prompt": {
+"en": "The first two go together. What goes with the third one?",
+"th": "สองภาพแรกเข้าคู่กัน ภาพที่สามเข้าคู่กับอะไร",
+"zh": "前两个是一对。第三个和什么是一对？"
+},
+"visual": "🐦🪺 🐟❓",
+"vlang": "",
+"answer": "🌊",
+"wrong": [
+"🪺",
+"🌵",
+"☁️"
+]
+},
+{
+"lv": 3,
+"src": "new",
+"kind": "choice",
+"prompt": {
+"en": "The first two go together. What goes with the third one?",
+"th": "สองภาพแรกเข้าคู่กัน ภาพที่สามเข้าคู่กับอะไร",
+"zh": "前两个是一对。第三个和什么是一对？"
+},
+"visual": "🔑🔒 🪥❓",
+"vlang": "",
+"answer": "🦷",
+"wrong": [
+"🔒",
+"👂",
+"🦶"
+]
+},
+{
+"lv": 1,
+"src": "homework p081",
+"kind": "choice",
+"prompt": {
+"en": "Which one has no partner?",
+"th": "ภาพไหนไม่มีคู่",
+"zh": "哪个没有一样的伙伴？"
+},
+"visual": "🎈🧸🎁🎈🎁",
+"vlang": "",
+"answer": "🧸",
+"wrong": [
+"🎁",
+"🎈"
+]
+},
+{
+"lv": 1,
+"src": "homework p081",
+"kind": "choice",
+"prompt": {
+"en": "Which one has no partner?",
+"th": "ภาพไหนไม่มีคู่",
+"zh": "哪个没有一样的伙伴？"
+},
+"visual": "🍎🍇🍎🍊🍊",
+"vlang": "",
+"answer": "🍇",
+"wrong": [
+"🍎",
+"🍊"
+]
+},
+{
+"lv": 1,
+"src": "homework p081",
+"kind": "choice",
+"prompt": {
+"en": "Which one has no partner?",
+"th": "ภาพไหนไม่มีคู่",
+"zh": "哪个没有一样的伙伴？"
+},
+"visual": "🐬🐙🦈🦈🐬",
+"vlang": "",
+"answer": "🐙",
+"wrong": [
+"🦈",
+"🐬"
+]
+},
+{
+"lv": 1,
+"src": "homework p081",
+"kind": "choice",
+"prompt": {
+"en": "Which one has no partner?",
+"th": "ภาพไหนไม่มีคู่",
+"zh": "哪个没有一样的伙伴？"
+},
+"visual": "🍎🍉🍎🍌🍌",
+"vlang": "",
+"answer": "🍉",
+"wrong": [
+"🍎",
+"🍌"
+]
+},
+{
+"lv": 2,
+"src": "homework p081",
+"kind": "choice",
+"prompt": {
+"en": "Which one has no partner?",
+"th": "ภาพไหนไม่มีคู่",
+"zh": "哪个没有一样的伙伴？"
+},
+"visual": "🐷🐼🐮🐼🐻🐮🐻",
+"vlang": "",
+"answer": "🐷",
+"wrong": [
+"🐼",
+"🐮",
+"🐻"
+]
+},
+{
+"lv": 2,
+"src": "homework p081",
+"kind": "choice",
+"prompt": {
+"en": "Which one has no partner?",
+"th": "ภาพไหนไม่มีคู่",
+"zh": "哪个没有一样的伙伴？"
+},
+"visual": "🍎🍊🍌🍓🍊🍌🍓",
+"vlang": "",
+"answer": "🍎",
+"wrong": [
+"🍌",
+"🍓",
+"🍊"
+]
+},
+{
+"lv": 2,
+"src": "homework p081",
+"kind": "choice",
+"prompt": {
+"en": "Which one has no partner?",
+"th": "ภาพไหนไม่มีคู่",
+"zh": "哪个没有一样的伙伴？"
+},
+"visual": "🐰🦊🐼🐮🐰🦊🐮",
+"vlang": "",
+"answer": "🐼",
+"wrong": [
+"🐮",
+"🦊",
+"🐰"
+]
+},
+{
+"lv": 2,
+"src": "homework p081",
+"kind": "choice",
+"prompt": {
+"en": "Which one has no partner?",
+"th": "ภาพไหนไม่มีคู่",
+"zh": "哪个没有一样的伙伴？"
+},
+"visual": "🐮🐶🐮🐨🐶🐨🐸",
+"vlang": "",
+"answer": "🐸",
+"wrong": [
+"🐮",
+"🐨",
+"🐶"
+]
+},
+{
+"lv": 3,
+"src": "homework p081",
+"kind": "choice",
+"prompt": {
+"en": "Which one has no partner?",
+"th": "ภาพไหนไม่มีคู่",
+"zh": "哪个没有一样的伙伴？"
+},
+"visual": "🐟🦈🦀🦑🦈🐳🦑🐟🐳",
+"vlang": "",
+"answer": "🦀",
+"wrong": [
+"🦈",
+"🐳",
+"🐟"
+]
+},
+{
+"lv": 3,
+"src": "homework p081",
+"kind": "choice",
+"prompt": {
+"en": "Which one has no partner?",
+"th": "ภาพไหนไม่มีคู่",
+"zh": "哪个没有一样的伙伴？"
+},
+"visual": "🐱🐸🦊🐸🦊🐼🐼🐷🐷",
+"vlang": "",
+"answer": "🐱",
+"wrong": [
+"🐷",
+"🐸",
+"🦊"
+]
+},
+{
+"lv": 3,
+"src": "homework p081",
+"kind": "choice",
+"prompt": {
+"en": "Which one has no partner?",
+"th": "ภาพไหนไม่มีคู่",
+"zh": "哪个没有一样的伙伴？"
+},
+"visual": "🐯🦊🐻🐸🐱🐯🐻🐸🐱",
+"vlang": "",
+"answer": "🦊",
+"wrong": [
+"🐸",
+"🐯",
+"🐻"
+]
+},
+{
+"lv": 3,
+"src": "homework p081",
+"kind": "choice",
+"prompt": {
+"en": "Which one has no partner?",
+"th": "ภาพไหนไม่มีคู่",
+"zh": "哪个没有一样的伙伴？"
+},
+"visual": "🐨🐱🐰🐶🐮🐶🐰🐱🐮",
+"vlang": "",
+"answer": "🐨",
+"wrong": [
+"🐶",
+"🐱",
+"🐮"
+]
+},
+{
+"lv": 1,
+"src": "homework p089",
+"kind": "choice",
+"prompt": {
+"en": "Which one is exactly the same?",
+"th": "ภาพไหนเหมือนกันทุกอย่าง",
+"zh": "哪个完全一样？"
+},
+"visual": "💜🐰",
+"vlang": "",
+"answer": "💜🐰",
+"wrong": [
+"🐰💜",
+"🎈🐰"
+]
+},
+{
+"lv": 1,
+"src": "homework p095",
+"kind": "choice",
+"prompt": {
+"en": "Which one is exactly the same?",
+"th": "ภาพไหนเหมือนกันทุกอย่าง",
+"zh": "哪个完全一样？"
+},
+"visual": "💜🟨",
+"vlang": "",
+"answer": "💜🟨",
+"wrong": [
+"🎈🟨",
+"🍌🟨"
+]
+},
+{
+"lv": 1,
+"src": "homework p089",
+"kind": "choice",
+"prompt": {
+"en": "Which one is exactly the same?",
+"th": "ภาพไหนเหมือนกันทุกอย่าง",
+"zh": "哪个完全一样？"
+},
+"visual": "🚗🔺",
+"vlang": "",
+"answer": "🚗🔺",
+"wrong": [
+"🎈🔺",
+"🔺🚗"
+]
+},
+{
+"lv": 1,
+"src": "homework p095",
+"kind": "choice",
+"prompt": {
+"en": "Which one is exactly the same?",
+"th": "ภาพไหนเหมือนกันทุกอย่าง",
+"zh": "哪个完全一样？"
+},
+"visual": "🌸🚗",
+"vlang": "",
+"answer": "🌸🚗",
+"wrong": [
+"🚗🌸",
+"🌸🟢"
+]
+},
+{
+"lv": 2,
+"src": "homework p093",
+"kind": "choice",
+"prompt": {
+"en": "Which one is exactly the same?",
+"th": "ภาพไหนเหมือนกันทุกอย่าง",
+"zh": "哪个完全一样？"
+},
+"visual": "🎈🐶🔺",
+"vlang": "",
+"answer": "🎈🐶🔺",
+"wrong": [
+"🐶🎈🔺",
+"🎈🐶🍌",
+"🎈🔺🐶"
+]
+},
+{
+"lv": 2,
+"src": "homework p089",
+"kind": "choice",
+"prompt": {
+"en": "Which one is exactly the same?",
+"th": "ภาพไหนเหมือนกันทุกอย่าง",
+"zh": "哪个完全一样？"
+},
+"visual": "🚗🍌🔴",
+"vlang": "",
+"answer": "🚗🍌🔴",
+"wrong": [
+"⭐🍌🔴",
+"🚗⭐🔴",
+"🍎🍌🔴"
+]
+},
+{
+"lv": 2,
+"src": "homework p089",
+"kind": "choice",
+"prompt": {
+"en": "Which one is exactly the same?",
+"th": "ภาพไหนเหมือนกันทุกอย่าง",
+"zh": "哪个完全一样？"
+},
+"visual": "🟨💜🚗",
+"vlang": "",
+"answer": "🟨💜🚗",
+"wrong": [
+"🟨🟢🚗",
+"🐰💜🚗",
+"🟨💜🎈"
+]
+},
+{
+"lv": 2,
+"src": "homework p089",
+"kind": "choice",
+"prompt": {
+"en": "Which one is exactly the same?",
+"th": "ภาพไหนเหมือนกันทุกอย่าง",
+"zh": "哪个完全一样？"
+},
+"visual": "🐟🟦🐱",
+"vlang": "",
+"answer": "🐟🟦🐱",
+"wrong": [
+"🟦🐟🐱",
+"🍌🟦🐱",
+"🐟🐱🟦"
+]
+},
+{
+"lv": 3,
+"src": "homework p093",
+"kind": "choice",
+"prompt": {
+"en": "Which one is exactly the same?",
+"th": "ภาพไหนเหมือนกันทุกอย่าง",
+"zh": "哪个完全一样？"
+},
+"visual": "🐶🟢🐰🔴",
+"vlang": "",
+"answer": "🐶🟢🐰🔴",
+"wrong": [
+"🐶🟢🐰🟦",
+"🐶🟢🔴🐰",
+"🐶🐰🟢🔴"
+]
+},
+{
+"lv": 3,
+"src": "homework p089",
+"kind": "choice",
+"prompt": {
+"en": "Which one is exactly the same?",
+"th": "ภาพไหนเหมือนกันทุกอย่าง",
+"zh": "哪个完全一样？"
+},
+"visual": "🌸🟢🟨🍎",
+"vlang": "",
+"answer": "🌸🟢🟨🍎",
+"wrong": [
+"🌸🟢🟨🍌",
+"🌸🟨🟢🍎",
+"🌸🐰🟨🍎"
+]
+},
+{
+"lv": 3,
+"src": "homework p089",
+"kind": "choice",
+"prompt": {
+"en": "Which one is exactly the same?",
+"th": "ภาพไหนเหมือนกันทุกอย่าง",
+"zh": "哪个完全一样？"
+},
+"visual": "🐟🍎⭐🎈",
+"vlang": "",
+"answer": "🐟🍎⭐🎈",
+"wrong": [
+"🍎🐟⭐🎈",
+"🐟🍎⭐🍌",
+"🐟🐰⭐🎈"
+]
+},
+{
+"lv": 3,
+"src": "homework p089",
+"kind": "choice",
+"prompt": {
+"en": "Which one is exactly the same?",
+"th": "ภาพไหนเหมือนกันทุกอย่าง",
+"zh": "哪个完全一样？"
+},
+"visual": "🟨🟢🐟🟦",
+"vlang": "",
+"answer": "🟨🟢🐟🟦",
+"wrong": [
+"🟨🐟🟢🟦",
+"🟨🟢🚗🟦",
+"🟨🟢🟦🐟"
+]
+},
+{
+"lv": 1,
+"src": "homework p001",
+"kind": "choice",
+"prompt": {
+"en": "Which one is NOT in the picture?",
+"th": "อะไรไม่มีอยู่ในภาพ",
+"zh": "哪个不在图里？"
+},
+"visual": "🐱🐰🦊",
+"vlang": "",
+"answer": "🐶",
+"wrong": [
+"🐰",
+"🦊"
+]
+},
+{
+"lv": 1,
+"src": "homework p001",
+"kind": "choice",
+"prompt": {
+"en": "Which one is NOT in the picture?",
+"th": "อะไรไม่มีอยู่ในภาพ",
+"zh": "哪个不在图里？"
+},
+"visual": "🐬🦈🐳",
+"vlang": "",
+"answer": "🐟",
+"wrong": [
+"🐳",
+"🐬"
+]
+},
+{
+"lv": 1,
+"src": "homework p001",
+"kind": "choice",
+"prompt": {
+"en": "Which one is NOT in the picture?",
+"th": "อะไรไม่มีอยู่ในภาพ",
+"zh": "哪个不在图里？"
+},
+"visual": "🦑🐳🐟",
+"vlang": "",
+"answer": "🐬",
+"wrong": [
+"🐳",
+"🐟"
+]
+},
+{
+"lv": 1,
+"src": "homework p001",
+"kind": "choice",
+"prompt": {
+"en": "Which one is NOT in the picture?",
+"th": "อะไรไม่มีอยู่ในภาพ",
+"zh": "哪个不在图里？"
+},
+"visual": "🦈🦑🐢",
+"vlang": "",
+"answer": "🐬",
+"wrong": [
+"🦈",
+"🦑"
+]
+},
+{
+"lv": 2,
+"src": "homework p001",
+"kind": "choice",
+"prompt": {
+"en": "Which one is NOT in the picture?",
+"th": "อะไรไม่มีอยู่ในภาพ",
+"zh": "哪个不在图里？"
+},
+"visual": "🐸🐶🐰🐵",
+"vlang": "",
+"answer": "🐱",
+"wrong": [
+"🐰",
+"🐶",
+"🐸"
+]
+},
+{
+"lv": 2,
+"src": "homework p001",
+"kind": "choice",
+"prompt": {
+"en": "Which one is NOT in the picture?",
+"th": "อะไรไม่มีอยู่ในภาพ",
+"zh": "哪个不在图里？"
+},
+"visual": "🍇🥝🍉🍎",
+"vlang": "",
+"answer": "🍍",
+"wrong": [
+"🍎",
+"🥝",
+"🍇"
+]
+},
+{
+"lv": 2,
+"src": "homework p001",
+"kind": "choice",
+"prompt": {
+"en": "Which one is NOT in the picture?",
+"th": "อะไรไม่มีอยู่ในภาพ",
+"zh": "哪个不在图里？"
+},
+"visual": "🔔🧸🎁⚽",
+"vlang": "",
+"answer": "🚗",
+"wrong": [
+"🎁",
+"🔔",
+"⚽"
+]
+},
+{
+"lv": 2,
+"src": "homework p001",
+"kind": "choice",
+"prompt": {
+"en": "Which one is NOT in the picture?",
+"th": "อะไรไม่มีอยู่ในภาพ",
+"zh": "哪个不在图里？"
+},
+"visual": "🦊🐼🐰🐵",
+"vlang": "",
+"answer": "🐮",
+"wrong": [
+"🦊",
+"🐵",
+"🐼"
+]
+},
+{
+"lv": 3,
+"src": "homework p001",
+"kind": "choice",
+"prompt": {
+"en": "Which one is NOT in the picture?",
+"th": "อะไรไม่มีอยู่ในภาพ",
+"zh": "哪个不在图里？"
+},
+"visual": "🔵🟥🟦💚🔺",
+"vlang": "",
+"answer": "🟨",
+"wrong": [
+"🔺",
+"🟥",
+"🟦"
+]
+},
+{
+"lv": 3,
+"src": "homework p001",
+"kind": "choice",
+"prompt": {
+"en": "Which one is NOT in the picture?",
+"th": "อะไรไม่มีอยู่ในภาพ",
+"zh": "哪个不在图里？"
+},
+"visual": "🔴🔺🟡🟥🔵",
+"vlang": "",
+"answer": "💚",
+"wrong": [
+"🟥",
+"🟡",
+"🔵"
+]
+},
+{
+"lv": 3,
+"src": "homework p001",
+"kind": "choice",
+"prompt": {
+"en": "Which one is NOT in the picture?",
+"th": "อะไรไม่มีอยู่ในภาพ",
+"zh": "哪个不在图里？"
+},
+"visual": "⭐🔵🟡💚🟢",
+"vlang": "",
+"answer": "🟩",
+"wrong": [
+"🟡",
+"💚",
+"🔵"
+]
+},
+{
+"lv": 3,
+"src": "homework p001",
+"kind": "choice",
+"prompt": {
+"en": "Which one is NOT in the picture?",
+"th": "อะไรไม่มีอยู่ในภาพ",
+"zh": "哪个不在图里？"
+},
+"visual": "💚🟥⭐🟢🔴",
+"vlang": "",
+"answer": "🟩",
+"wrong": [
+"💚",
+"⭐",
+"🟢"
+]
+},
+{
+"lv": 1,
+"src": "homework p057",
+"kind": "choice",
+"prompt": {
+"en": "Which one cannot fly?",
+"th": "อะไรบินไม่ได้",
+"zh": "哪个不会飞？"
+},
+"visual": "",
+"vlang": "",
+"answer": "🐟",
+"wrong": [
+"🐝",
+"✈️"
+]
+},
+{
+"lv": 1,
+"src": "homework p031",
+"kind": "choice",
+"prompt": {
+"en": "Which one cannot fly?",
+"th": "อะไรบินไม่ได้",
+"zh": "哪个不会飞？"
+},
+"visual": "",
+"vlang": "",
+"answer": "🚗",
+"wrong": [
+"🦋",
+"🦅"
+]
+},
+{
+"lv": 1,
+"src": "homework p067",
+"kind": "choice",
+"prompt": {
+"en": "Which one does not live in water?",
+"th": "สัตว์ไหนไม่ได้อยู่ในน้ำ",
+"zh": "哪个不住在水里？"
+},
+"visual": "",
+"vlang": "",
+"answer": "🐒",
+"wrong": [
+"🐟",
+"🐬"
+]
+},
+{
+"lv": 1,
+"src": "homework p047",
+"kind": "choice",
+"prompt": {
+"en": "Which one does not live in water?",
+"th": "สัตว์ไหนไม่ได้อยู่ในน้ำ",
+"zh": "哪个不住在水里？"
+},
+"visual": "",
+"vlang": "",
+"answer": "🐓",
+"wrong": [
+"🐙",
+"🦈"
+]
+},
+{
+"lv": 1,
+"src": "homework p067",
+"kind": "choice",
+"prompt": {
+"en": "Which one is not red?",
+"th": "อะไรไม่ใช่สีแดง",
+"zh": "哪个不是红色的？"
+},
+"visual": "",
+"vlang": "",
+"answer": "🥦",
+"wrong": [
+"🍒",
+"🍎"
+]
+},
+{
+"lv": 1,
+"src": "homework p057",
+"kind": "choice",
+"prompt": {
+"en": "Which one is not red?",
+"th": "อะไรไม่ใช่สีแดง",
+"zh": "哪个不是红色的？"
+},
+"visual": "",
+"vlang": "",
+"answer": "🥒",
+"wrong": [
+"🍎",
+"🍓"
+]
+},
+{
+"lv": 1,
+"src": "homework p047",
+"kind": "choice",
+"prompt": {
+"en": "Which one is not yellow?",
+"th": "อะไรไม่ใช่สีเหลือง",
+"zh": "哪个不是黄色的？"
+},
+"visual": "",
+"vlang": "",
+"answer": "🍇",
+"wrong": [
+"🍌",
+"🌽"
+]
+},
+{
+"lv": 1,
+"src": "homework p031",
+"kind": "choice",
+"prompt": {
+"en": "Which one is not yellow?",
+"th": "อะไรไม่ใช่สีเหลือง",
+"zh": "哪个不是黄色的？"
+},
+"visual": "",
+"vlang": "",
+"answer": "🍎",
+"wrong": [
+"🌻",
+"🍋"
+]
+},
+{
+"lv": 2,
+"src": "homework p031",
+"kind": "choice",
+"prompt": {
+"en": "Which one is not green?",
+"th": "อะไรไม่ใช่สีเขียว",
+"zh": "哪个不是绿色的？"
+},
+"visual": "",
+"vlang": "",
+"answer": "🍌",
+"wrong": [
+"🐸",
+"🍀",
+"🥦"
+]
+},
+{
+"lv": 2,
+"src": "homework p057",
+"kind": "choice",
+"prompt": {
+"en": "Which one is not green?",
+"th": "อะไรไม่ใช่สีเขียว",
+"zh": "哪个不是绿色的？"
+},
+"visual": "",
+"vlang": "",
+"answer": "🍌",
+"wrong": [
+"🍀",
+"🐸",
+"🌵"
+]
+},
+{
+"lv": 2,
+"src": "homework p067",
+"kind": "choice",
+"prompt": {
+"en": "Which one has no wheels?",
+"th": "อะไรไม่มีล้อ",
+"zh": "哪个没有轮子？"
+},
+"visual": "",
+"vlang": "",
+"answer": "⛵",
+"wrong": [
+"🛴",
+"🚌",
+"🚗"
+]
+},
+{
+"lv": 2,
+"src": "homework p067",
+"kind": "choice",
+"prompt": {
+"en": "Which one has no wheels?",
+"th": "อะไรไม่มีล้อ",
+"zh": "哪个没有轮子？"
+},
+"visual": "",
+"vlang": "",
+"answer": "⛵",
+"wrong": [
+"🚲",
+"🛴",
+"🚜"
+]
+},
+{
+"lv": 2,
+"src": "homework p067",
+"kind": "choice",
+"prompt": {
+"en": "Which one is not cold?",
+"th": "อะไรไม่เย็น",
+"zh": "哪个不冷？"
+},
+"visual": "",
+"vlang": "",
+"answer": "🔥",
+"wrong": [
+"🧊",
+"⛄",
+"🍦"
+]
+},
+{
+"lv": 2,
+"src": "homework p031",
+"kind": "choice",
+"prompt": {
+"en": "Which one is not cold?",
+"th": "อะไรไม่เย็น",
+"zh": "哪个不冷？"
+},
+"visual": "",
+"vlang": "",
+"answer": "☀️",
+"wrong": [
+"❄️",
+"🍦",
+"🧊"
+]
+},
+{
+"lv": 2,
+"src": "homework p057",
+"kind": "choice",
+"prompt": {
+"en": "Which one is not hot?",
+"th": "อะไรไม่ร้อน",
+"zh": "哪个不热？"
+},
+"visual": "",
+"vlang": "",
+"answer": "🍦",
+"wrong": [
+"🌋",
+"☀️",
+"☕"
+]
+},
+{
+"lv": 2,
+"src": "homework p031",
+"kind": "choice",
+"prompt": {
+"en": "Which one is not hot?",
+"th": "อะไรไม่ร้อน",
+"zh": "哪个不热？"
+},
+"visual": "",
+"vlang": "",
+"answer": "⛄",
+"wrong": [
+"☕",
+"🔥",
+"🌋"
+]
+},
+{
+"lv": 2,
+"src": "homework p047",
+"kind": "choice",
+"prompt": {
+"en": "Which one does not give light?",
+"th": "อะไรไม่ให้แสงสว่าง",
+"zh": "哪个不会发光？"
+},
+"visual": "",
+"vlang": "",
+"answer": "📦",
+"wrong": [
+"☀️",
+"🔦",
+"💡"
+]
+},
+{
+"lv": 2,
+"src": "homework p067",
+"kind": "choice",
+"prompt": {
+"en": "Which one does not give light?",
+"th": "อะไรไม่ให้แสงสว่าง",
+"zh": "哪个不会发光？"
+},
+"visual": "",
+"vlang": "",
+"answer": "🪑",
+"wrong": [
+"☀️",
+"💡",
+"🔦"
+]
+},
+{
+"lv": 3,
+"src": "homework p057",
+"kind": "choice",
+"prompt": {
+"en": "Which one does not grow on a tree?",
+"th": "อะไรไม่ได้ออกผลบนต้นไม้",
+"zh": "哪个不是长在树上的？"
+},
+"visual": "",
+"vlang": "",
+"answer": "🥔",
+"wrong": [
+"🍊",
+"🍋",
+"🥥"
+]
+},
+{
+"lv": 3,
+"src": "homework p031",
+"kind": "choice",
+"prompt": {
+"en": "Which one does not grow on a tree?",
+"th": "อะไรไม่ได้ออกผลบนต้นไม้",
+"zh": "哪个不是长在树上的？"
+},
+"visual": "",
+"vlang": "",
+"answer": "🌽",
+"wrong": [
+"🍑",
+"🍊",
+"🍐"
+]
+},
+{
+"lv": 3,
+"src": "homework p047",
+"kind": "choice",
+"prompt": {
+"en": "Which shape has no corners?",
+"th": "รูปไหนไม่มีมุม",
+"zh": "哪个图形没有角？"
+},
+"visual": "",
+"vlang": "",
+"answer": "🟢",
+"wrong": [
+"🔷",
+"⭐",
+"🔺"
+]
+},
+{
+"lv": 3,
+"src": "homework p047",
+"kind": "choice",
+"prompt": {
+"en": "Which shape has no corners?",
+"th": "รูปไหนไม่มีมุม",
+"zh": "哪个图形没有角？"
+},
+"visual": "",
+"vlang": "",
+"answer": "🔵",
+"wrong": [
+"⭐",
+"🟥",
+"🟦"
+]
+},
+{
+"lv": 3,
+"src": "homework p047",
+"kind": "choice",
+"prompt": {
+"en": "Which animal has legs?",
+"th": "สัตว์ไหนมีขา",
+"zh": "哪个动物有腿？"
+},
+"visual": "",
+"vlang": "",
+"answer": "🐸",
+"wrong": [
+"🐍",
+"🪱",
+"🐟"
+]
+},
+{
+"lv": 3,
+"src": "homework p047",
+"kind": "choice",
+"prompt": {
+"en": "Which animal has legs?",
+"th": "สัตว์ไหนมีขา",
+"zh": "哪个动物有腿？"
+},
+"visual": "",
+"vlang": "",
+"answer": "🐔",
+"wrong": [
+"🐍",
+"🐌",
+"🐟"
+]
+},
+{
+"lv": 1,
+"src": "homework p099",
+"kind": "order",
+"prompt": {
+"en": "Put them in order from small to big.",
+"th": "เรียงจากเล็กไปใหญ่",
+"zh": "从小到大排一排。"
+},
+"visual": "",
+"vlang": "",
+"tiles": [
+"⚽",
+"🚗",
+"🏠"
+]
+},
+{
+"lv": 1,
+"src": "homework p099",
+"kind": "order",
+"prompt": {
+"en": "Put them in order from small to big.",
+"th": "เรียงจากเล็กไปใหญ่",
+"zh": "从小到大排一排。"
+},
+"visual": "",
+"vlang": "",
+"tiles": [
+"🌱",
+"🌳",
+"🏔️"
+]
+},
+{
+"lv": 1,
+"src": "homework p099",
+"kind": "order",
+"prompt": {
+"en": "Put them in order from small to big.",
+"th": "เรียงจากเล็กไปใหญ่",
+"zh": "从小到大排一排。"
+},
+"visual": "",
+"vlang": "",
+"tiles": [
+"🍒",
+"🍍",
+"🍉"
+]
+},
+{
+"lv": 1,
+"src": "homework p099",
+"kind": "order",
+"prompt": {
+"en": "Put them in order from short to tall.",
+"th": "เรียงจากเตี้ยไปสูง",
+"zh": "从矮到高排一排。"
+},
+"visual": "",
+"vlang": "",
+"tiles": [
+"🐕",
+"🐎",
+"🦒"
+]
+},
+{
+"lv": 1,
+"src": "homework p109",
+"kind": "order",
+"prompt": {
+"en": "Put them in order from short to tall.",
+"th": "เรียงจากเตี้ยไปสูง",
+"zh": "从矮到高排一排。"
+},
+"visual": "",
+"vlang": "",
+"tiles": [
+"👶",
+"🧒",
+"🧑"
+]
+},
+{
+"lv": 1,
+"src": "homework p109",
+"kind": "order",
+"prompt": {
+"en": "Put them in order from small to big.",
+"th": "เรียงจากเล็กไปใหญ่",
+"zh": "从小到大排一排。"
+},
+"visual": "",
+"vlang": "",
+"tiles": [
+"🦐",
+"🐟",
+"🐋"
+]
+},
+{
+"lv": 1,
+"src": "homework p099",
+"kind": "order",
+"prompt": {
+"en": "Put them in order from short to tall.",
+"th": "เรียงจากเตี้ยไปสูง",
+"zh": "从矮到高排一排。"
+},
+"visual": "",
+"vlang": "",
+"tiles": [
+"🐁",
+"🐕",
+"🦒"
+]
+},
+{
+"lv": 2,
+"src": "homework p099",
+"kind": "order",
+"prompt": {
+"en": "Put them in order from small to big.",
+"th": "เรียงจากเล็กไปใหญ่",
+"zh": "从小到大排一排。"
+},
+"visual": "",
+"vlang": "",
+"tiles": [
+"🌱",
+"🌷",
+"🌳",
+"🏔️"
+]
+},
+{
+"lv": 2,
+"src": "homework p099",
+"kind": "order",
+"prompt": {
+"en": "Put them in order from short to tall.",
+"th": "เรียงจากเตี้ยไปสูง",
+"zh": "从矮到高排一排。"
+},
+"visual": "",
+"vlang": "",
+"tiles": [
+"🐁",
+"🐕",
+"🐎",
+"🦒"
+]
+},
+{
+"lv": 2,
+"src": "homework p109",
+"kind": "order",
+"prompt": {
+"en": "Put them in order from big to small.",
+"th": "เรียงจากใหญ่ไปเล็ก",
+"zh": "从大到小排一排。"
+},
+"visual": "",
+"vlang": "",
+"tiles": [
+"🐋",
+"🐬",
+"🐟",
+"🦐"
+]
+},
+{
+"lv": 2,
+"src": "homework p109",
+"kind": "order",
+"prompt": {
+"en": "Put them in order from small to big.",
+"th": "เรียงจากเล็กไปใหญ่",
+"zh": "从小到大排一排。"
+},
+"visual": "",
+"vlang": "",
+"tiles": [
+"🦐",
+"🐟",
+"🐬",
+"🐋"
+]
+},
+{
+"lv": 2,
+"src": "homework p109",
+"kind": "order",
+"prompt": {
+"en": "Put them in order from big to small.",
+"th": "เรียงจากใหญ่ไปเล็ก",
+"zh": "从大到小排一排。"
+},
+"visual": "",
+"vlang": "",
+"tiles": [
+"🐋",
+"🐘",
+"🐁",
+"🐜"
+]
+},
+{
+"lv": 2,
+"src": "homework p109",
+"kind": "order",
+"prompt": {
+"en": "Put them in order from tall to short.",
+"th": "เรียงจากสูงไปเตี้ย",
+"zh": "从高到矮排一排。"
+},
+"visual": "",
+"vlang": "",
+"tiles": [
+"🦒",
+"🐎",
+"🐕",
+"🐁"
+]
+},
+{
+"lv": 2,
+"src": "homework p109",
+"kind": "order",
+"prompt": {
+"en": "Put them in order from big to small.",
+"th": "เรียงจากใหญ่ไปเล็ก",
+"zh": "从大到小排一排。"
+},
+"visual": "",
+"vlang": "",
+"tiles": [
+"🍉",
+"🍍",
+"🍎",
+"🍒"
+]
+},
+{
+"lv": 2,
+"src": "homework p109",
+"kind": "order",
+"prompt": {
+"en": "Put them in order from small to big.",
+"th": "เรียงจากเล็กไปใหญ่",
+"zh": "从小到大排一排。"
+},
+"visual": "",
+"vlang": "",
+"tiles": [
+"🍒",
+"🍎",
+"🍍",
+"🍉"
+]
+},
+{
+"lv": 3,
+"src": "homework p109",
+"kind": "order",
+"prompt": {
+"en": "Put them in order from small to big.",
+"th": "เรียงจากเล็กไปใหญ่",
+"zh": "从小到大排一排。"
+},
+"visual": "",
+"vlang": "",
+"tiles": [
+"🐜",
+"🐁",
+"🐈",
+"🐄",
+"🐋"
+]
+},
+{
+"lv": 3,
+"src": "homework p099",
+"kind": "order",
+"prompt": {
+"en": "Put them in order from small to big.",
+"th": "เรียงจากเล็กไปใหญ่",
+"zh": "从小到大排一排。"
+},
+"visual": "",
+"vlang": "",
+"tiles": [
+"🐜",
+"🐁",
+"🐈",
+"🐄",
+"🐘"
+]
+},
+{
+"lv": 3,
+"src": "homework p109",
+"kind": "order",
+"prompt": {
+"en": "Put them in order from big to small.",
+"th": "เรียงจากใหญ่ไปเล็ก",
+"zh": "从大到小排一排。"
+},
+"visual": "",
+"vlang": "",
+"tiles": [
+"🐋",
+"🐘",
+"🐄",
+"🐈",
+"🐜"
+]
+},
+{
+"lv": 3,
+"src": "homework p099",
+"kind": "order",
+"prompt": {
+"en": "Put them in order from big to small.",
+"th": "เรียงจากใหญ่ไปเล็ก",
+"zh": "从大到小排一排。"
+},
+"visual": "",
+"vlang": "",
+"tiles": [
+"🏠",
+"🚗",
+"⚽",
+"🍎",
+"🐞"
+]
+},
+{
+"lv": 3,
+"src": "homework p109",
+"kind": "order",
+"prompt": {
+"en": "Put them in order from big to small.",
+"th": "เรียงจากใหญ่ไปเล็ก",
+"zh": "从大到小排一排。"
+},
+"visual": "",
+"vlang": "",
+"tiles": [
+"🐘",
+"🐄",
+"🐈",
+"🐁",
+"🐜"
+]
+},
+{
+"lv": 3,
+"src": "homework p109",
+"kind": "order",
+"prompt": {
+"en": "Put them in order from small to big.",
+"th": "เรียงจากเล็กไปใหญ่",
+"zh": "从小到大排一排。"
+},
+"visual": "",
+"vlang": "",
+"tiles": [
+"🐜",
+"🐁",
+"🐄",
+"🐘",
+"🐋"
+]
+},
+{
+"lv": 3,
+"src": "homework p099",
+"kind": "order",
+"prompt": {
+"en": "Put them in order from small to big.",
+"th": "เรียงจากเล็กไปใหญ่",
+"zh": "从小到大排一排。"
+},
+"visual": "",
+"vlang": "",
+"tiles": [
+"🐞",
+"🍎",
+"⚽",
+"🚗",
+"🏠"
+]
+},
+{
+"lv": 1,
+"src": "homework p105",
+"kind": "choice",
+"prompt": {
+"en": "Which one is the smallest in real life?",
+"th": "ของจริงอะไรเล็กที่สุด",
+"zh": "真实生活中哪个最小？"
+},
+"visual": "",
+"vlang": "",
+"answer": "🐝",
+"wrong": [
+"🐦",
+"🦅"
+]
+},
+{
+"lv": 1,
+"src": "homework p105",
+"kind": "choice",
+"prompt": {
+"en": "Which one is the shortest?",
+"th": "อะไรเตี้ยที่สุด",
+"zh": "哪个最矮？"
+},
+"visual": "",
+"vlang": "",
+"answer": "🐁",
+"wrong": [
+"🐕",
+"🐎"
+]
+},
+{
+"lv": 1,
+"src": "homework p105",
+"kind": "choice",
+"prompt": {
+"en": "Which one is the smallest in real life?",
+"th": "ของจริงอะไรเล็กที่สุด",
+"zh": "真实生活中哪个最小？"
+},
+"visual": "",
+"vlang": "",
+"answer": "🐞",
+"wrong": [
+"🚗",
+"🏠"
+]
+},
+{
+"lv": 1,
+"src": "homework p105",
+"kind": "choice",
+"prompt": {
+"en": "Which one is the biggest in real life?",
+"th": "ของจริงอะไรใหญ่ที่สุด",
+"zh": "真实生活中哪个最大？"
+},
+"visual": "",
+"vlang": "",
+"answer": "🏢",
+"wrong": [
+"⛺",
+"🏠"
+]
+},
+{
+"lv": 1,
+"src": "homework p103",
+"kind": "choice",
+"prompt": {
+"en": "Which one is the biggest in real life?",
+"th": "ของจริงอะไรใหญ่ที่สุด",
+"zh": "真实生活中哪个最大？"
+},
+"visual": "",
+"vlang": "",
+"answer": "⚽",
+"wrong": [
+"🐞",
+"🍎"
+]
+},
+{
+"lv": 1,
+"src": "homework p105",
+"kind": "choice",
+"prompt": {
+"en": "Which one is the smallest in real life?",
+"th": "ของจริงอะไรเล็กที่สุด",
+"zh": "真实生活中哪个最小？"
+},
+"visual": "",
+"vlang": "",
+"answer": "🍎",
+"wrong": [
+"🍍",
+"🍉"
+]
+},
+{
+"lv": 2,
+"src": "homework p105",
+"kind": "choice",
+"prompt": {
+"en": "Which one is the tallest?",
+"th": "อะไรสูงที่สุด",
+"zh": "哪个最高？"
+},
+"visual": "",
+"vlang": "",
+"answer": "🐎",
+"wrong": [
+"🐁",
+"🐕"
+]
+},
+{
+"lv": 2,
+"src": "homework p103",
+"kind": "choice",
+"prompt": {
+"en": "Which one is the smallest in real life?",
+"th": "ของจริงอะไรเล็กที่สุด",
+"zh": "真实生活中哪个最小？"
+},
+"visual": "",
+"vlang": "",
+"answer": "🐜",
+"wrong": [
+"🐘",
+"🐋"
+]
+},
+{
+"lv": 2,
+"src": "homework p105",
+"kind": "choice",
+"prompt": {
+"en": "Which one is the biggest in real life?",
+"th": "ของจริงอะไรใหญ่ที่สุด",
+"zh": "真实生活中哪个最大？"
+},
+"visual": "",
+"vlang": "",
+"answer": "🏠",
+"wrong": [
+"⚽",
+"🚗"
+]
+},
+{
+"lv": 2,
+"src": "homework p105",
+"kind": "choice",
+"prompt": {
+"en": "Which one is the biggest in real life?",
+"th": "ของจริงอะไรใหญ่ที่สุด",
+"zh": "真实生活中哪个最大？"
+},
+"visual": "",
+"vlang": "",
+"answer": "🚗",
+"wrong": [
+"🐞",
+"⚽"
+]
+},
+{
+"lv": 2,
+"src": "homework p105",
+"kind": "choice",
+"prompt": {
+"en": "Which one is the smallest in real life?",
+"th": "ของจริงอะไรเล็กที่สุด",
+"zh": "真实生活中哪个最小？"
+},
+"visual": "",
+"vlang": "",
+"answer": "🚗",
+"wrong": [
+"🚌",
+"🚢"
+]
+},
+{
+"lv": 3,
+"src": "homework p105",
+"kind": "choice",
+"prompt": {
+"en": "Which one is the biggest in real life?",
+"th": "ของจริงอะไรใหญ่ที่สุด",
+"zh": "真实生活中哪个最大？"
+},
+"visual": "",
+"vlang": "",
+"answer": "🍉",
+"wrong": [
+"🍒",
+"🍎",
+"🍍"
+]
+},
+{
+"lv": 3,
+"src": "homework p105",
+"kind": "choice",
+"prompt": {
+"en": "Which one is the smallest in real life?",
+"th": "ของจริงอะไรเล็กที่สุด",
+"zh": "真实生活中哪个最小？"
+},
+"visual": "",
+"vlang": "",
+"answer": "🦐",
+"wrong": [
+"🐟",
+"🐬",
+"🐋"
+]
+},
+{
+"lv": 3,
+"src": "homework p103",
+"kind": "choice",
+"prompt": {
+"en": "Which one is the biggest in real life?",
+"th": "ของจริงอะไรใหญ่ที่สุด",
+"zh": "真实生活中哪个最大？"
+},
+"visual": "",
+"vlang": "",
+"answer": "🏔️",
+"wrong": [
+"🌱",
+"🌷",
+"🌳"
+]
+},
+{
+"lv": 3,
+"src": "homework p101",
+"kind": "choice",
+"prompt": {
+"en": "Which one is the biggest in real life?",
+"th": "ของจริงอะไรใหญ่ที่สุด",
+"zh": "真实生活中哪个最大？"
+},
+"visual": "",
+"vlang": "",
+"answer": "🏠",
+"wrong": [
+"🐞",
+"🍎",
+"🚗"
+]
+},
+{
+"lv": 3,
+"src": "homework p109",
+"kind": "choice",
+"prompt": {
+"en": "Which one is the middle size?",
+"th": "อะไรมีขนาดกลาง",
+"zh": "哪个是中等大小的？"
+},
+"visual": "",
+"vlang": "",
+"answer": "🏠",
+"wrong": [
+"⛺",
+"🏢"
+]
+},
+{
+"lv": 1,
+"src": "homework p019",
+"kind": "choice",
+"prompt": {
+"en": "Who is on the right of the tree?",
+"th": "ใครอยู่ทางขวาของต้นไม้",
+"zh": "谁在树的右边？"
+},
+"visual": "🐱🌳🐷",
+"vlang": "",
+"answer": "🐷",
+"wrong": [
+"🐱",
+"🐮"
+]
+},
+{
+"lv": 1,
+"src": "homework p019",
+"kind": "choice",
+"prompt": {
+"en": "Who is on the right of the box?",
+"th": "ใครอยู่ทางขวาของกล่อง",
+"zh": "谁在箱子的右边？"
+},
+"visual": "🐶📦🐵",
+"vlang": "",
+"answer": "🐵",
+"wrong": [
+"🐶",
+"🐻"
+]
+},
+{
+"lv": 1,
+"src": "homework p019",
+"kind": "choice",
+"prompt": {
+"en": "Who is on the right of the house?",
+"th": "ใครอยู่ทางขวาของบ้าน",
+"zh": "谁在房子的右边？"
+},
+"visual": "🐮🏠🐯",
+"vlang": "",
+"answer": "🐯",
+"wrong": [
+"🐮",
+"🐸"
+]
+},
+{
+"lv": 1,
+"src": "homework p019",
+"kind": "choice",
+"prompt": {
+"en": "Who is on the right of the ball?",
+"th": "ใครอยู่ทางขวาของลูกบอล",
+"zh": "谁在球的右边？"
+},
+"visual": "🐱⚽🐶",
+"vlang": "",
+"answer": "🐶",
+"wrong": [
+"🐱",
+"🐼"
+]
+},
+{
+"lv": 1,
+"src": "homework p019",
+"kind": "choice",
+"prompt": {
+"en": "Who is on the right of the ball?",
+"th": "ใครอยู่ทางขวาของลูกบอล",
+"zh": "谁在球的右边？"
+},
+"visual": "🐮⚽🐯",
+"vlang": "",
+"answer": "🐯",
+"wrong": [
+"🐮",
+"🦊"
+]
+},
+{
+"lv": 1,
+"src": "homework p019",
+"kind": "choice",
+"prompt": {
+"en": "Who is on the right of the tree?",
+"th": "ใครอยู่ทางขวาของต้นไม้",
+"zh": "谁在树的右边？"
+},
+"visual": "🐯🌳🐰",
+"vlang": "",
+"answer": "🐰",
+"wrong": [
+"🐯",
+"🐮"
+]
+},
+{
+"lv": 1,
+"src": "homework p019",
+"kind": "choice",
+"prompt": {
+"en": "Who is on the left of the house?",
+"th": "ใครอยู่ทางซ้ายของบ้าน",
+"zh": "谁在房子的左边？"
+},
+"visual": "🐵🏠🐼",
+"vlang": "",
+"answer": "🐵",
+"wrong": [
+"🐼",
+"🐰"
+]
+},
+{
+"lv": 2,
+"src": "homework p019",
+"kind": "choice",
+"prompt": {
+"en": "Who is at the far left?",
+"th": "ใครอยู่ซ้ายสุด",
+"zh": "最左边的是谁？"
+},
+"visual": "🐷🐶🏠🐔🐼",
+"vlang": "",
+"answer": "🐷",
+"wrong": [
+"🐼",
+"🐔",
+"🐶"
+]
+},
+{
+"lv": 2,
+"src": "homework p019",
+"kind": "choice",
+"prompt": {
+"en": "Who is right next to the ball, on its left?",
+"th": "ใครอยู่ติดกับลูกบอลทางซ้าย",
+"zh": "紧挨着球左边的是谁？"
+},
+"visual": "🐸⚽🦊🐼🐵",
+"vlang": "",
+"answer": "🐸",
+"wrong": [
+"🐵",
+"🦊",
+"🐼"
+]
+},
+{
+"lv": 2,
+"src": "homework p019",
+"kind": "choice",
+"prompt": {
+"en": "Who is at the far right?",
+"th": "ใครอยู่ขวาสุด",
+"zh": "最右边的是谁？"
+},
+"visual": "🐷🐸🦊⚽🐻",
+"vlang": "",
+"answer": "🐻",
+"wrong": [
+"🐸",
+"🐷",
+"🦊"
+]
+},
+{
+"lv": 2,
+"src": "homework p019",
+"kind": "choice",
+"prompt": {
+"en": "Who is right next to the flower, on its left?",
+"th": "ใครอยู่ติดกับดอกไม้ทางซ้าย",
+"zh": "紧挨着花左边的是谁？"
+},
+"visual": "🐻🌸🦊🐔🐼",
+"vlang": "",
+"answer": "🐻",
+"wrong": [
+"🦊",
+"🐼",
+"🐔"
+]
+},
+{
+"lv": 2,
+"src": "homework p019",
+"kind": "choice",
+"prompt": {
+"en": "Who is right next to the ball, on its left?",
+"th": "ใครอยู่ติดกับลูกบอลทางซ้าย",
+"zh": "紧挨着球左边的是谁？"
+},
+"visual": "🐸⚽🐶🐼🐔",
+"vlang": "",
+"answer": "🐸",
+"wrong": [
+"🐔",
+"🐶",
+"🐼"
+]
+},
+{
+"lv": 2,
+"src": "homework p019",
+"kind": "choice",
+"prompt": {
+"en": "Who is right next to the ball, on its right?",
+"th": "ใครอยู่ติดกับลูกบอลทางขวา",
+"zh": "紧挨着球右边的是谁？"
+},
+"visual": "🐰⚽🐼🐯🐔",
+"vlang": "",
+"answer": "🐼",
+"wrong": [
+"🐯",
+"🐔",
+"🐰"
+]
+},
+{
+"lv": 2,
+"src": "homework p019",
+"kind": "choice",
+"prompt": {
+"en": "Who is at the far left?",
+"th": "ใครอยู่ซ้ายสุด",
+"zh": "最左边的是谁？"
+},
+"visual": "🐵⚽🐻🐸🐰",
+"vlang": "",
+"answer": "🐵",
+"wrong": [
+"🐻",
+"🐸",
+"🐰"
+]
+},
+{
+"lv": 2,
+"src": "homework p019",
+"kind": "choice",
+"prompt": {
+"en": "Who is at the far right?",
+"th": "ใครอยู่ขวาสุด",
+"zh": "最右边的是谁？"
+},
+"visual": "🐸🐱📦🐰🐮",
+"vlang": "",
+"answer": "🐮",
+"wrong": [
+"🐰",
+"🐱",
+"🐸"
+]
+},
+{
+"lv": 3,
+"src": "homework p019",
+"kind": "choice",
+"prompt": {
+"en": "Who is in the middle?",
+"th": "ใครอยู่ตรงกลาง",
+"zh": "谁在中间？"
+},
+"visual": "🐷🐵🐻🐔🐱",
+"vlang": "",
+"answer": "🐻",
+"wrong": [
+"🐷",
+"🐔",
+"🐱"
+]
+},
+{
+"lv": 3,
+"src": "homework p019",
+"kind": "choice",
+"prompt": {
+"en": "Who is second from the left?",
+"th": "ใครอยู่ลำดับที่สองจากซ้าย",
+"zh": "左边数第二个是谁？"
+},
+"visual": "🐯🐼🐸🐵🐷",
+"vlang": "",
+"answer": "🐼",
+"wrong": [
+"🐷",
+"🐵",
+"🐸"
+]
+},
+{
+"lv": 3,
+"src": "homework p023",
+"kind": "choice",
+"prompt": {
+"en": "Who is between the box and the house?",
+"th": "ใครอยู่ระหว่างกล่องกับบ้าน",
+"zh": "谁在箱子和房子的中间？"
+},
+"visual": "🐷📦🐱🏠🦊",
+"vlang": "",
+"answer": "🐱",
+"wrong": [
+"🐷",
+"🦊"
+]
+},
+{
+"lv": 3,
+"src": "homework p019",
+"kind": "choice",
+"prompt": {
+"en": "Who is in the middle?",
+"th": "ใครอยู่ตรงกลาง",
+"zh": "谁在中间？"
+},
+"visual": "🐶🐷🐻🐯🐸",
+"vlang": "",
+"answer": "🐻",
+"wrong": [
+"🐯",
+"🐶",
+"🐸"
+]
+},
+{
+"lv": 3,
+"src": "homework p019",
+"kind": "choice",
+"prompt": {
+"en": "Who is second from the left?",
+"th": "ใครอยู่ลำดับที่สองจากซ้าย",
+"zh": "左边数第二个是谁？"
+},
+"visual": "🐔🐼🐵🐻🦊",
+"vlang": "",
+"answer": "🐼",
+"wrong": [
+"🦊",
+"🐻",
+"🐵"
+]
+},
+{
+"lv": 3,
+"src": "homework p023",
+"kind": "choice",
+"prompt": {
+"en": "Who is between the ball and the car?",
+"th": "ใครอยู่ระหว่างลูกบอลกับรถ",
+"zh": "谁在球和汽车的中间？"
+},
+"visual": "🐶⚽🐮🚗🐼",
+"vlang": "",
+"answer": "🐮",
+"wrong": [
+"🐶",
+"🐼"
+]
+},
+{
+"lv": 3,
+"src": "homework p019",
+"kind": "choice",
+"prompt": {
+"en": "Who is in the middle?",
+"th": "ใครอยู่ตรงกลาง",
+"zh": "谁在中间？"
+},
+"visual": "🐮🐶🐸🐵🐼",
+"vlang": "",
+"answer": "🐸",
+"wrong": [
+"🐼",
+"🐵",
+"🐶"
+]
+},
+{
+"lv": 3,
+"src": "homework p019",
+"kind": "choice",
+"prompt": {
+"en": "Who is second from the left?",
+"th": "ใครอยู่ลำดับที่สองจากซ้าย",
+"zh": "左边数第二个是谁？"
+},
+"visual": "🐵🐰🐮🐼🐶",
+"vlang": "",
+"answer": "🐰",
+"wrong": [
+"🐮",
+"🐶",
+"🐼"
+]
+},
+{
+"lv": 1,
+"src": "homework p087",
+"kind": "choice",
+"prompt": {
+"en": "Which arrow points up?",
+"th": "ลูกศรไหนชี้ขึ้น",
+"zh": "哪个箭头朝上？"
+},
+"visual": "",
+"vlang": "",
+"answer": "⬆️",
+"wrong": [
+"⬇️",
+"⬅️",
+"➡️"
+]
+},
+{
+"lv": 2,
+"src": "homework p087",
+"kind": "choice",
+"prompt": {
+"en": "Which arrow points the same way as the hand?",
+"th": "ลูกศรไหนชี้ไปทางเดียวกับมือ",
+"zh": "哪个箭头和手指的方向一样？"
+},
+"visual": "👆",
+"vlang": "",
+"answer": "⬆️",
+"wrong": [
+"⬇️",
+"⬅️",
+"➡️"
+]
+},
+{
+"lv": 3,
+"src": "homework p087",
+"kind": "choice",
+"prompt": {
+"en": "Which arrow points the opposite way to the hand?",
+"th": "ลูกศรไหนชี้ไปทางตรงข้ามกับมือ",
+"zh": "哪个箭头和手指的方向相反？"
+},
+"visual": "👆",
+"vlang": "",
+"answer": "⬇️",
+"wrong": [
+"⬆️",
+"⬅️",
+"➡️"
+]
+},
+{
+"lv": 1,
+"src": "homework p087",
+"kind": "choice",
+"prompt": {
+"en": "Which arrow points down?",
+"th": "ลูกศรไหนชี้ลง",
+"zh": "哪个箭头朝下？"
+},
+"visual": "",
+"vlang": "",
+"answer": "⬇️",
+"wrong": [
+"⬆️",
+"⬅️",
+"➡️"
+]
+},
+{
+"lv": 2,
+"src": "homework p087",
+"kind": "choice",
+"prompt": {
+"en": "Which arrow points the same way as the hand?",
+"th": "ลูกศรไหนชี้ไปทางเดียวกับมือ",
+"zh": "哪个箭头和手指的方向一样？"
+},
+"visual": "👇",
+"vlang": "",
+"answer": "⬇️",
+"wrong": [
+"⬆️",
+"⬅️",
+"➡️"
+]
+},
+{
+"lv": 3,
+"src": "homework p087",
+"kind": "choice",
+"prompt": {
+"en": "Which arrow points the opposite way to the hand?",
+"th": "ลูกศรไหนชี้ไปทางตรงข้ามกับมือ",
+"zh": "哪个箭头和手指的方向相反？"
+},
+"visual": "👇",
+"vlang": "",
+"answer": "⬆️",
+"wrong": [
+"⬇️",
+"⬅️",
+"➡️"
+]
+},
+{
+"lv": 1,
+"src": "homework p087",
+"kind": "choice",
+"prompt": {
+"en": "Which arrow points left?",
+"th": "ลูกศรไหนชี้ไปทางซ้าย",
+"zh": "哪个箭头朝左？"
+},
+"visual": "",
+"vlang": "",
+"answer": "⬅️",
+"wrong": [
+"⬆️",
+"⬇️",
+"➡️"
+]
+},
+{
+"lv": 2,
+"src": "homework p087",
+"kind": "choice",
+"prompt": {
+"en": "Which arrow points the same way as the hand?",
+"th": "ลูกศรไหนชี้ไปทางเดียวกับมือ",
+"zh": "哪个箭头和手指的方向一样？"
+},
+"visual": "👈",
+"vlang": "",
+"answer": "⬅️",
+"wrong": [
+"⬆️",
+"⬇️",
+"➡️"
+]
+},
+{
+"lv": 3,
+"src": "homework p087",
+"kind": "choice",
+"prompt": {
+"en": "Which arrow points the opposite way to the hand?",
+"th": "ลูกศรไหนชี้ไปทางตรงข้ามกับมือ",
+"zh": "哪个箭头和手指的方向相反？"
+},
+"visual": "👈",
+"vlang": "",
+"answer": "➡️",
+"wrong": [
+"⬆️",
+"⬇️",
+"⬅️"
+]
+},
+{
+"lv": 1,
+"src": "homework p087",
+"kind": "choice",
+"prompt": {
+"en": "Which arrow points right?",
+"th": "ลูกศรไหนชี้ไปทางขวา",
+"zh": "哪个箭头朝右？"
+},
+"visual": "",
+"vlang": "",
+"answer": "➡️",
+"wrong": [
+"⬆️",
+"⬇️",
+"⬅️"
+]
+},
+{
+"lv": 2,
+"src": "homework p087",
+"kind": "choice",
+"prompt": {
+"en": "Which arrow points the same way as the hand?",
+"th": "ลูกศรไหนชี้ไปทางเดียวกับมือ",
+"zh": "哪个箭头和手指的方向一样？"
+},
+"visual": "👉",
+"vlang": "",
+"answer": "➡️",
+"wrong": [
+"⬆️",
+"⬇️",
+"⬅️"
+]
+},
+{
+"lv": 3,
+"src": "homework p087",
+"kind": "choice",
+"prompt": {
+"en": "Which arrow points the opposite way to the hand?",
+"th": "ลูกศรไหนชี้ไปทางตรงข้ามกับมือ",
+"zh": "哪个箭头和手指的方向相反？"
+},
+"visual": "👉",
+"vlang": "",
+"answer": "⬅️",
+"wrong": [
+"⬆️",
+"⬇️",
+"➡️"
+]
+},
+{
+"lv": 1,
+"src": "homework p023",
+"kind": "choice",
+"prompt": {
+"en": "What do we see up in the sky?",
+"th": "อะไรอยู่บนท้องฟ้า",
+"zh": "天上有什么？"
+},
+"visual": "",
+"vlang": "",
+"answer": "☁️",
+"wrong": [
+"🐟",
+"🚗",
+"🐢"
+]
+},
+{
+"lv": 1,
+"src": "homework p023",
+"kind": "choice",
+"prompt": {
+"en": "What do we see up in the sky?",
+"th": "อะไรอยู่บนท้องฟ้า",
+"zh": "天上有什么？"
+},
+"visual": "",
+"vlang": "",
+"answer": "🌈",
+"wrong": [
+"🚗",
+"🌷",
+"🐟"
+]
+},
+{
+"lv": 1,
+"src": "homework p023",
+"kind": "choice",
+"prompt": {
+"en": "What do we see up in the sky?",
+"th": "อะไรอยู่บนท้องฟ้า",
+"zh": "天上有什么？"
+},
+"visual": "",
+"vlang": "",
+"answer": "🌙",
+"wrong": [
+"🌷",
+"🚗",
+"🐢"
+]
+},
+{
+"lv": 1,
+"src": "homework p023",
+"kind": "choice",
+"prompt": {
+"en": "What swims under the water?",
+"th": "อะไรว่ายอยู่ใต้น้ำ",
+"zh": "什么在水下游？"
+},
+"visual": "",
+"vlang": "",
+"answer": "🐟",
+"wrong": [
+"🐄",
+"🦒",
+"🚗"
+]
+},
+{
+"lv": 1,
+"src": "homework p023",
+"kind": "choice",
+"prompt": {
+"en": "What swims under the water?",
+"th": "อะไรว่ายอยู่ใต้น้ำ",
+"zh": "什么在水下游？"
+},
+"visual": "",
+"vlang": "",
+"answer": "🐙",
+"wrong": [
+"🐦",
+"🚗",
+"🦒"
+]
+},
+{
+"lv": 1,
+"src": "homework p023",
+"kind": "choice",
+"prompt": {
+"en": "What swims under the water?",
+"th": "อะไรว่ายอยู่ใต้น้ำ",
+"zh": "什么在水下游？"
+},
+"visual": "",
+"vlang": "",
+"answer": "🐬",
+"wrong": [
+"🐦",
+"🚗",
+"🐄"
+]
+},
+{
+"lv": 1,
+"src": "homework p023",
+"kind": "choice",
+"prompt": {
+"en": "What flies high above the trees?",
+"th": "อะไรบินอยู่สูงเหนือต้นไม้",
+"zh": "什么在树的上面高高地飞？"
+},
+"visual": "",
+"vlang": "",
+"answer": "✈️",
+"wrong": [
+"🚗",
+"🐢",
+"🐌"
+]
+},
+{
+"lv": 1,
+"src": "homework p023",
+"kind": "choice",
+"prompt": {
+"en": "What flies high above the trees?",
+"th": "อะไรบินอยู่สูงเหนือต้นไม้",
+"zh": "什么在树的上面高高地飞？"
+},
+"visual": "",
+"vlang": "",
+"answer": "🦅",
+"wrong": [
+"🚗",
+"🐢",
+"🐟"
+]
+},
+{
+"lv": 1,
+"src": "homework p023",
+"kind": "choice",
+"prompt": {
+"en": "What flies high above the trees?",
+"th": "อะไรบินอยู่สูงเหนือต้นไม้",
+"zh": "什么在树的上面高高地飞？"
+},
+"visual": "",
+"vlang": "",
+"answer": "🚁",
+"wrong": [
+"🐢",
+"🐌",
+"🐟"
+]
+},
+{
+"lv": 2,
+"src": "homework p023",
+"kind": "choice",
+"prompt": {
+"en": "What grows under the ground?",
+"th": "อะไรงอกอยู่ใต้ดิน",
+"zh": "什么长在地下？"
+},
+"visual": "",
+"vlang": "",
+"answer": "🥕",
+"wrong": [
+"🍌",
+"🍒",
+"🍎"
+]
+},
+{
+"lv": 2,
+"src": "homework p023",
+"kind": "choice",
+"prompt": {
+"en": "What grows under the ground?",
+"th": "อะไรงอกอยู่ใต้ดิน",
+"zh": "什么长在地下？"
+},
+"visual": "",
+"vlang": "",
+"answer": "🥔",
+"wrong": [
+"🍎",
+"🌻",
+"🍒"
+]
+},
+{
+"lv": 2,
+"src": "homework p023",
+"kind": "choice",
+"prompt": {
+"en": "What lives under the ground?",
+"th": "อะไรอาศัยอยู่ใต้ดิน",
+"zh": "什么住在地下？"
+},
+"visual": "",
+"vlang": "",
+"answer": "🪱",
+"wrong": [
+"🦋",
+"🐒",
+"🐦"
+]
+},
+{
+"lv": 1,
+"src": "new",
+"kind": "choice",
+"prompt": {
+"en": "What comes next?",
+"th": "ต่อไปคืออะไร",
+"zh": "下一个是什么？"
+},
+"visual": "⭐ ⭐⭐ ⭐⭐⭐",
+"vlang": "",
+"answer": "⭐⭐⭐⭐",
+"wrong": [
+"⭐⭐",
+"⭐⭐⭐"
+]
+},
+{
+"lv": 1,
+"src": "new",
+"kind": "choice",
+"prompt": {
+"en": "What comes next?",
+"th": "ต่อไปคืออะไร",
+"zh": "下一个是什么？"
+},
+"visual": "🌸 🌸🌸 🌸🌸🌸",
+"vlang": "",
+"answer": "🌸🌸🌸🌸",
+"wrong": [
+"🌸🌸",
+"🌸🌸🌸"
+]
+},
+{
+"lv": 1,
+"src": "new",
+"kind": "choice",
+"prompt": {
+"en": "What comes next?",
+"th": "ต่อไปคืออะไร",
+"zh": "下一个是什么？"
+},
+"visual": "🍓 🍓🍓 🍓🍓🍓",
+"vlang": "",
+"answer": "🍓🍓🍓🍓",
+"wrong": [
+"🍓🍓",
+"🍓🍓🍓"
+]
+},
+{
+"lv": 1,
+"src": "new",
+"kind": "choice",
+"prompt": {
+"en": "What comes next?",
+"th": "ต่อไปคืออะไร",
+"zh": "下一个是什么？"
+},
+"visual": "🍪 🍪🍪 🍪🍪🍪",
+"vlang": "",
+"answer": "🍪🍪🍪🍪",
+"wrong": [
+"🍪🍪",
+"🍪🍪🍪"
+]
+},
+{
+"lv": 1,
+"src": "new",
+"kind": "choice",
+"prompt": {
+"en": "What comes next?",
+"th": "ต่อไปคืออะไร",
+"zh": "下一个是什么？"
+},
+"visual": "🟥 🟥🟥 🟥🟥🟥",
+"vlang": "",
+"answer": "🟥🟥🟥🟥",
+"wrong": [
+"🟥🟥",
+"🟥🟥🟥"
+]
+},
+{
+"lv": 1,
+"src": "new",
+"kind": "choice",
+"prompt": {
+"en": "What comes next?",
+"th": "ต่อไปคืออะไร",
+"zh": "下一个是什么？"
+},
+"visual": "🐟 🐟🐟 🐟🐟🐟",
+"vlang": "",
+"answer": "🐟🐟🐟🐟",
+"wrong": [
+"🐟🐟",
+"🐟🐟🐟"
+]
+},
+{
+"lv": 1,
+"src": "new",
+"kind": "choice",
+"prompt": {
+"en": "What comes next?",
+"th": "ต่อไปคืออะไร",
+"zh": "下一个是什么？"
+},
+"visual": "🔵 🔵🔵 🔵🔵🔵",
+"vlang": "",
+"answer": "🔵🔵🔵🔵",
+"wrong": [
+"🔵🔵",
+"🔵🔵🔵"
+]
+},
+{
+"lv": 1,
+"src": "new",
+"kind": "choice",
+"prompt": {
+"en": "What comes next?",
+"th": "ต่อไปคืออะไร",
+"zh": "下一个是什么？"
+},
+"visual": "🐞 🐞🐞 🐞🐞🐞",
+"vlang": "",
+"answer": "🐞🐞🐞🐞",
+"wrong": [
+"🐞🐞",
+"🐞🐞🐞"
+]
+},
+{
+"lv": 2,
+"src": "new",
+"kind": "choice",
+"prompt": {
+"en": "What comes next?",
+"th": "ต่อไปคืออะไร",
+"zh": "下一个是什么？"
+},
+"visual": "🐥🐥🐥🐥 🐥🐥🐥 🐥🐥",
+"vlang": "",
+"answer": "🐥",
+"wrong": [
+"🐥🐥",
+"🐥🐥🐥"
+]
+},
+{
+"lv": 2,
+"src": "new",
+"kind": "choice",
+"prompt": {
+"en": "What comes next?",
+"th": "ต่อไปคืออะไร",
+"zh": "下一个是什么？"
+},
+"visual": "🟥🟥🟥🟥 🟥🟥🟥 🟥🟥",
+"vlang": "",
+"answer": "🟥",
+"wrong": [
+"🟥🟥",
+"🟥🟥🟥"
+]
+},
+{
+"lv": 2,
+"src": "new",
+"kind": "choice",
+"prompt": {
+"en": "What comes next?",
+"th": "ต่อไปคืออะไร",
+"zh": "下一个是什么？"
+},
+"visual": "🎈🎈🎈🎈 🎈🎈🎈 🎈🎈",
+"vlang": "",
+"answer": "🎈",
+"wrong": [
+"🎈🎈",
+"🎈🎈🎈"
+]
+},
+{
+"lv": 2,
+"src": "new",
+"kind": "choice",
+"prompt": {
+"en": "What comes next?",
+"th": "ต่อไปคืออะไร",
+"zh": "下一个是什么？"
+},
+"visual": "🍓🍓🍓🍓 🍓🍓🍓 🍓🍓",
+"vlang": "",
+"answer": "🍓",
+"wrong": [
+"🍓🍓",
+"🍓🍓🍓"
+]
+},
+{
+"lv": 2,
+"src": "new",
+"kind": "choice",
+"prompt": {
+"en": "What comes next?",
+"th": "ต่อไปคืออะไร",
+"zh": "下一个是什么？"
+},
+"visual": "🐞🐞🐞🐞 🐞🐞🐞 🐞🐞",
+"vlang": "",
+"answer": "🐞",
+"wrong": [
+"🐞🐞",
+"🐞🐞🐞"
+]
+},
+{
+"lv": 2,
+"src": "new",
+"kind": "choice",
+"prompt": {
+"en": "What comes next?",
+"th": "ต่อไปคืออะไร",
+"zh": "下一个是什么？"
+},
+"visual": "🐟🐟🐟🐟 🐟🐟🐟 🐟🐟",
+"vlang": "",
+"answer": "🐟",
+"wrong": [
+"🐟🐟",
+"🐟🐟🐟"
+]
+},
+{
+"lv": 2,
+"src": "new",
+"kind": "choice",
+"prompt": {
+"en": "What comes next?",
+"th": "ต่อไปคืออะไร",
+"zh": "下一个是什么？"
+},
+"visual": "🌸🌸🌸🌸 🌸🌸🌸 🌸🌸",
+"vlang": "",
+"answer": "🌸",
+"wrong": [
+"🌸🌸",
+"🌸🌸🌸"
+]
+},
+{
+"lv": 2,
+"src": "new",
+"kind": "choice",
+"prompt": {
+"en": "What comes next?",
+"th": "ต่อไปคืออะไร",
+"zh": "下一个是什么？"
+},
+"visual": "🍎🍎🍎🍎 🍎🍎🍎 🍎🍎",
+"vlang": "",
+"answer": "🍎",
+"wrong": [
+"🍎🍎",
+"🍎🍎🍎"
+]
+},
+{
+"lv": 3,
+"src": "homework p087",
+"kind": "choice",
+"prompt": {
+"en": "The arrow keeps turning. What comes next?",
+"th": "ลูกศรหมุนไปเรื่อย ๆ ต่อไปคืออะไร",
+"zh": "箭头一直在转，下一个是什么？"
+},
+"visual": "⬆️➡️⬇️⬅️",
+"vlang": "",
+"answer": "⬆️",
+"wrong": [
+"➡️",
+"⬇️",
+"⬅️"
+]
+},
+{
+"lv": 3,
+"src": "homework p087",
+"kind": "choice",
+"prompt": {
+"en": "The arrow keeps turning. What comes next?",
+"th": "ลูกศรหมุนไปเรื่อย ๆ ต่อไปคืออะไร",
+"zh": "箭头一直在转，下一个是什么？"
+},
+"visual": "⬆️⬅️⬇️➡️",
+"vlang": "",
+"answer": "⬆️",
+"wrong": [
+"➡️",
+"⬇️",
+"⬅️"
+]
+},
+{
+"lv": 3,
+"src": "homework p087",
+"kind": "choice",
+"prompt": {
+"en": "The arrow keeps turning. What comes next?",
+"th": "ลูกศรหมุนไปเรื่อย ๆ ต่อไปคืออะไร",
+"zh": "箭头一直在转，下一个是什么？"
+},
+"visual": "➡️⬇️⬅️⬆️",
+"vlang": "",
+"answer": "➡️",
+"wrong": [
+"⬆️",
+"⬇️",
+"⬅️"
+]
+},
+{
+"lv": 3,
+"src": "homework p087",
+"kind": "choice",
+"prompt": {
+"en": "The arrow keeps turning. What comes next?",
+"th": "ลูกศรหมุนไปเรื่อย ๆ ต่อไปคืออะไร",
+"zh": "箭头一直在转，下一个是什么？"
+},
+"visual": "➡️⬆️⬅️⬇️",
+"vlang": "",
+"answer": "➡️",
+"wrong": [
+"⬆️",
+"⬇️",
+"⬅️"
+]
+},
+{
+"lv": 3,
+"src": "homework p087",
+"kind": "choice",
+"prompt": {
+"en": "The arrow keeps turning. What comes next?",
+"th": "ลูกศรหมุนไปเรื่อย ๆ ต่อไปคืออะไร",
+"zh": "箭头一直在转，下一个是什么？"
+},
+"visual": "⬇️⬅️⬆️➡️",
+"vlang": "",
+"answer": "⬇️",
+"wrong": [
+"⬆️",
+"➡️",
+"⬅️"
+]
+},
+{
+"lv": 3,
+"src": "homework p087",
+"kind": "choice",
+"prompt": {
+"en": "The arrow keeps turning. What comes next?",
+"th": "ลูกศรหมุนไปเรื่อย ๆ ต่อไปคืออะไร",
+"zh": "箭头一直在转，下一个是什么？"
+},
+"visual": "⬇️➡️⬆️⬅️",
+"vlang": "",
+"answer": "⬇️",
+"wrong": [
+"⬆️",
+"➡️",
+"⬅️"
+]
+},
+{
+"lv": 3,
+"src": "homework p087",
+"kind": "choice",
+"prompt": {
+"en": "The arrow keeps turning. What comes next?",
+"th": "ลูกศรหมุนไปเรื่อย ๆ ต่อไปคืออะไร",
+"zh": "箭头一直在转，下一个是什么？"
+},
+"visual": "⬅️⬆️➡️⬇️",
+"vlang": "",
+"answer": "⬅️",
+"wrong": [
+"⬆️",
+"➡️",
+"⬇️"
+]
+},
+{
+"lv": 3,
+"src": "homework p087",
+"kind": "choice",
+"prompt": {
+"en": "The arrow keeps turning. What comes next?",
+"th": "ลูกศรหมุนไปเรื่อย ๆ ต่อไปคืออะไร",
+"zh": "箭头一直在转，下一个是什么？"
+},
+"visual": "⬅️⬇️➡️⬆️",
+"vlang": "",
+"answer": "⬅️",
+"wrong": [
+"⬆️",
+"➡️",
+"⬇️"
+]
+},
+{
+"lv": 2,
+"src": "new",
+"kind": "choice",
+"prompt": {
+"en": "What comes next?",
+"th": "ต่อไปคืออะไร",
+"zh": "下一个是什么？"
+},
+"visual": "🥚🐣🐥",
+"vlang": "",
+"answer": "🐔",
+"wrong": [
+"🥚",
+"🐟",
+"🐄"
+]
+},
+{
+"lv": 3,
+"src": "new",
+"kind": "choice",
+"prompt": {
+"en": "What comes next?",
+"th": "ต่อไปคืออะไร",
+"zh": "下一个是什么？"
+},
+"visual": "🌰🌱",
+"vlang": "",
+"answer": "🌳",
+"wrong": [
+"🌰",
+"🍄",
+"🪨"
+]
+},
+{
+"lv": 3,
+"src": "new",
+"kind": "choice",
+"prompt": {
+"en": "What comes next?",
+"th": "ต่อไปคืออะไร",
+"zh": "下一个是什么？"
+},
+"visual": "👶🧒🧑",
+"vlang": "",
+"answer": "🧓",
+"wrong": [
+"👶",
+"🐶",
+"🧒"
+]
+},
+{
+"lv": 3,
+"src": "new",
+"kind": "choice",
+"prompt": {
+"en": "What comes next?",
+"th": "ต่อไปคืออะไร",
+"zh": "下一个是什么？"
+},
+"visual": "🌅☀️🌇",
+"vlang": "",
+"answer": "🌙",
+"wrong": [
+"☀️",
+"🌈",
+"⛄"
+]
+},
+{
+"lv": 1,
+"src": "homework p079",
+"kind": "choice",
+"prompt": {
+"en": "Which shape is it like?",
+"th": "สิ่งนี้มีรูปร่างเหมือนรูปไหน",
+"zh": "它像哪个图形？"
+},
+"visual": "⚽",
+"vlang": "",
+"answer": "🔵",
+"wrong": [
+"🔺",
+"🟦"
+]
+},
+{
+"lv": 2,
+"src": "homework p079",
+"kind": "choice",
+"prompt": {
+"en": "Which shape is it like?",
+"th": "สิ่งนี้มีรูปร่างเหมือนรูปไหน",
+"zh": "它像哪个图形？"
+},
+"visual": "🏀",
+"vlang": "",
+"answer": "🔵",
+"wrong": [
+"🔺",
+"🟦",
+"⭐"
+]
+},
+{
+"lv": 1,
+"src": "homework p073",
+"kind": "choice",
+"prompt": {
+"en": "Which shape is it like?",
+"th": "สิ่งนี้มีรูปร่างเหมือนรูปไหน",
+"zh": "它像哪个图形？"
+},
+"visual": "🍪",
+"vlang": "",
+"answer": "🔵",
+"wrong": [
+"🔺",
+"🟦"
+]
+},
+{
+"lv": 2,
+"src": "homework p073",
+"kind": "choice",
+"prompt": {
+"en": "Which shape is it like?",
+"th": "สิ่งนี้มีรูปร่างเหมือนรูปไหน",
+"zh": "它像哪个图形？"
+},
+"visual": "🍩",
+"vlang": "",
+"answer": "🔵",
+"wrong": [
+"🔺",
+"🟦",
+"⭐"
+]
+},
+{
+"lv": 2,
+"src": "homework p073",
+"kind": "choice",
+"prompt": {
+"en": "Which shape is it like?",
+"th": "สิ่งนี้มีรูปร่างเหมือนรูปไหน",
+"zh": "它像哪个图形？"
+},
+"visual": "🕐",
+"vlang": "",
+"answer": "🔵",
+"wrong": [
+"🔺",
+"🟦",
+"⭐"
+]
+},
+{
+"lv": 2,
+"src": "homework p079",
+"kind": "choice",
+"prompt": {
+"en": "Which shape is it like?",
+"th": "สิ่งนี้มีรูปร่างเหมือนรูปไหน",
+"zh": "它像哪个图形？"
+},
+"visual": "🎯",
+"vlang": "",
+"answer": "🔵",
+"wrong": [
+"🔺",
+"🟦",
+"⭐"
+]
+},
+{
+"lv": 2,
+"src": "homework p079",
+"kind": "choice",
+"prompt": {
+"en": "Which shape is it like?",
+"th": "สิ่งนี้มีรูปร่างเหมือนรูปไหน",
+"zh": "它像哪个图形？"
+},
+"visual": "🌕",
+"vlang": "",
+"answer": "🔵",
+"wrong": [
+"🔺",
+"🟦",
+"⭐"
+]
+},
+{
+"lv": 1,
+"src": "homework p073",
+"kind": "choice",
+"prompt": {
+"en": "Which shape is it like?",
+"th": "สิ่งนี้มีรูปร่างเหมือนรูปไหน",
+"zh": "它像哪个图形？"
+},
+"visual": "🍕",
+"vlang": "",
+"answer": "🔺",
+"wrong": [
+"🔵",
+"🟦"
+]
+},
+{
+"lv": 2,
+"src": "homework p079",
+"kind": "choice",
+"prompt": {
+"en": "Which shape is it like?",
+"th": "สิ่งนี้มีรูปร่างเหมือนรูปไหน",
+"zh": "它像哪个图形？"
+},
+"visual": "⛺",
+"vlang": "",
+"answer": "🔺",
+"wrong": [
+"🔵",
+"🟦",
+"⭐"
+]
+},
+{
+"lv": 2,
+"src": "homework p079",
+"kind": "choice",
+"prompt": {
+"en": "Which shape is it like?",
+"th": "สิ่งนี้มีรูปร่างเหมือนรูปไหน",
+"zh": "它像哪个图形？"
+},
+"visual": "📐",
+"vlang": "",
+"answer": "🔺",
+"wrong": [
+"🔵",
+"🟦",
+"⭐"
+]
+},
+{
+"lv": 2,
+"src": "homework p079",
+"kind": "choice",
+"prompt": {
+"en": "Which shape is it like?",
+"th": "สิ่งนี้มีรูปร่างเหมือนรูปไหน",
+"zh": "它像哪个图形？"
+},
+"visual": "⚠️",
+"vlang": "",
+"answer": "🔺",
+"wrong": [
+"🔵",
+"🟦",
+"⭐"
+]
+},
+{
+"lv": 1,
+"src": "homework p079",
+"kind": "choice",
+"prompt": {
+"en": "Which shape is it like?",
+"th": "สิ่งนี้มีรูปร่างเหมือนรูปไหน",
+"zh": "它像哪个图形？"
+},
+"visual": "🪟",
+"vlang": "",
+"answer": "🟦",
+"wrong": [
+"🔵",
+"🔺"
+]
+},
+{
+"lv": 2,
+"src": "homework p047",
+"kind": "choice",
+"prompt": {
+"en": "How many corners does this shape have?",
+"th": "รูปนี้มีกี่มุม",
+"zh": "这个图形有几个角？"
+},
+"visual": "🔺",
+"vlang": "",
+"answer": "3",
+"wrong": [
+"0",
+"4",
+"5"
+]
+},
+{
+"lv": 2,
+"src": "homework p047",
+"kind": "choice",
+"prompt": {
+"en": "How many corners does this shape have?",
+"th": "รูปนี้มีกี่มุม",
+"zh": "这个图形有几个角？"
+},
+"visual": "🟦",
+"vlang": "",
+"answer": "4",
+"wrong": [
+"0",
+"3",
+"5"
+]
+},
+{
+"lv": 2,
+"src": "homework p047",
+"kind": "choice",
+"prompt": {
+"en": "How many corners does this shape have?",
+"th": "รูปนี้มีกี่มุม",
+"zh": "这个图形有几个角？"
+},
+"visual": "🔵",
+"vlang": "",
+"answer": "0",
+"wrong": [
+"3",
+"4",
+"5"
+]
+}
+]
+}

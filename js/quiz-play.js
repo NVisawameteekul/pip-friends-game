@@ -2,6 +2,7 @@
 import { t, getLang } from './i18n.js';
 import { $, $$, esc, icon, pick } from './ui.js';
 import { sfx, say, stopVoice } from './audio.js';
+import { writeHTML, mountWrite } from './write.js';
 
 export const starsFor = (first, total) => (first / total >= 0.9 ? 3 : first / total >= 0.6 ? 2 : 1);
 
@@ -10,7 +11,7 @@ export const starsFor = (first, total) => (first / total >= 0.9 ? 3 : first / to
  * @param opts  { questions, title, onDone({first,total,stars}), onQuit }
  */
 export function runRound(host, { questions, title, onDone, onQuit }) {
-  let i = 0, first = 0, clean = true, locked = false, placed = [], misses = 0, alive = true;
+  let i = 0, first = 0, clean = true, locked = false, placed = [], misses = 0, alive = true, pad = null;
   const total = questions.length;
 
   async function readAloud(q, afterAnswer = false) {
@@ -22,18 +23,26 @@ export function runRound(host, { questions, title, onDone, onQuit }) {
   function draw() {
     const q = questions[i];
     clean = true; locked = false; placed = []; misses = 0;
-    const body = q.kind === 'choice'
+    pad?.stop(); pad = null;
+    const body = q.kind === 'write' ? writeHTML(q) : q.kind === 'choice'
       ? `<div class="opts" style="--cols:${q.cols || 2}">${q.options.map((o, k) => `<button class="opt" data-opt="${k}">${o.html}</button>`).join('')}</div>`
       : `<div class="answer-row" id="answer" aria-label="answer"></div><div class="tray" id="tray">${q.tiles.map((x, k) => `<button class="tile" data-tile="${k}">${x.html}</button>`).join('')}</div><div class="row"><button class="sec-btn" data-quiz="clear">${t('clear')}</button></div>`;
     host.innerHTML = `<section class="play">
       <div class="play-top"><button class="sec-btn" data-quiz="quit">${icon('back')}<span>${t('quit')}</span></button><div class="bar" role="progressbar" aria-valuemin="0" aria-valuemax="${total}" aria-valuenow="${i}"><i style="width:${(i / total) * 100}%"></i></div><b>${i + 1} / ${total}</b></div>
       <div class="card qcard">
         ${title ? `<div class="kicker">${esc(title)}</div>` : ''}
-        <div class="prompt"><span>${esc(q.prompt)}</span><button class="say" data-quiz="say" aria-label="${t('listen')}">${icon('sound')}</button></div>
+        <div class="prompt${q.prompt.length > 70 ? ' long' : ''}"><span>${esc(q.prompt)}</span><button class="say" data-quiz="say" aria-label="${t('listen')}">${icon('sound')}</button></div>
         ${q.visual ? `<div class="visual">${q.visual}</div>` : ''}
         ${body}
         <div class="feedback" id="feedback" aria-live="polite"></div>
       </div></section>`;
+    if (q.kind === 'write') pad = mountWrite(host, q, ok => {
+      if (!alive || locked) return;
+      if (ok) { advance(); return; }
+      clean = false; misses++; sfx('wrong'); feedback(false);
+      if (misses === 2 && q.mode !== 'trace') pad.reveal();   // show the answer to trace after two tries
+      if (misses >= 3) { pad.reveal(); setTimeout(() => { if (alive && questions[i] === q) advance(); }, 900); }   // nobody gets stuck
+    });
     readAloud(q);
   }
 
@@ -99,5 +108,5 @@ export function runRound(host, { questions, title, onDone, onQuit }) {
   // order questions need their empty answer row drawn each time
   const mo = new MutationObserver(() => { if (alive && questions[i]?.kind === 'order' && $('#answer', host) && !$('#answer', host).children.length) renderOrder(); });
   mo.observe(host, { childList: true });
-  return () => { alive = false; stopVoice(); host.removeEventListener('click', onClick); mo.disconnect(); };
+  return () => { alive = false; stopVoice(); pad?.stop(); host.removeEventListener('click', onClick); mo.disconnect(); };
 }

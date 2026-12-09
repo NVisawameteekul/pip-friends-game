@@ -131,7 +131,9 @@ input[type=text],input[type=password],input:not([type]){font:inherit;padding:13p
 .visual.word{font-family:var(--serif);font-weight:700;font-size:clamp(46px,10vw,84px)}
 .visual small{display:block;font:600 18px/1.3 var(--sans);color:var(--muted)}
 .visual .slot{display:inline-grid;place-items:center;min-width:1.5em;height:1.5em;border:3px dashed #b9a777;border-radius:12px;color:#b9a777;vertical-align:middle;font-family:var(--serif)}
-.sum{font:700 clamp(38px,8vw,64px)/1.2 var(--serif)}
+.sum{font:700 clamp(30px,8vw,64px)/1.2 var(--serif);white-space:nowrap;display:inline-block;max-width:100%}
+.visual .dots{display:flex;margin:0 auto 6px}
+.visual .dots+.plus{display:block;line-height:1;margin:2px 0}
 .opts{display:grid;grid-template-columns:repeat(var(--cols,2),minmax(0,1fr));gap:12px;width:100%}
 .opt{min-height:clamp(74px,14vw,110px);border-radius:16px;border:2px solid var(--line);background:#fffdf5;font:700 clamp(24px,5vw,40px)/1.15 var(--serif);padding:10px;display:grid;place-items:center;gap:2px;box-shadow:0 3px 0 #d9d3bd;transition:transform .08s,background .15s;overflow-wrap:anywhere}
 .opt .emo{font-size:clamp(38px,8vw,60px)}
@@ -228,7 +230,7 @@ ruby{ruby-align:center}rt{font:500 .5em/1 var(--sans);color:#7c7359;user-select:
 .kart-pad button{width:88px;height:64px;border-radius:16px;background:var(--card);border:2px solid var(--line);font-size:28px;box-shadow:0 3px 0 #d9d3bd;user-select:none;-webkit-user-select:none}
 .drivers{display:grid;grid-template-columns:repeat(auto-fit,minmax(110px,1fr));gap:10px}
 .driver{padding:10px;text-align:center;display:grid;gap:6px;justify-items:center}
-.driver img{width:84px;height:84px;object-fit:cover;object-position:top;border-radius:50%}
+.driver img{width:92px;height:92px;object-fit:cover;border-radius:50%;border:3px solid #fff;box-shadow:0 2px 6px rgba(0,0,0,.18)}
 .driver[aria-pressed=true]{outline:3px solid var(--gold-deep)}
 
 /* dialog + toast */
@@ -252,3 +254,29 @@ dialog::backdrop{background:#10201ccc}
 .confetti i{position:absolute;top:-20px;width:10px;height:16px;border-radius:3px;animation:fall 1.6s ease-in forwards}
 @keyframes fall{to{transform:translateY(105vh) rotate(540deg)}}
 @media (prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}}
+/* writing pad: square on phones, large on tablets and laptops */
+.write-wrap{display:flex;flex-direction:column;align-items:center;gap:10px;margin-top:6px;width:100%}
+.write-pad{position:relative;width:100%;max-width:min(520px,max(260px,calc(100svh - 330px)));aspect-ratio:1;background:#fffdf6;border:3px solid #e6dcc6;border-radius:18px;touch-action:none;overflow:hidden}
+.write-pad.wide{max-width:min(760px,max(320px,calc((100svh - 330px) * 2)));aspect-ratio:2/1}
+.write-pad canvas{position:absolute;inset:0;width:100%;height:100%}
+.write-ink{touch-action:none;cursor:crosshair}
+.write-btns .btn,.write-btns .sec-btn{min-width:96px;min-height:56px;font-size:24px}
+/* worksheet-style maths */
+.dots{display:inline-flex;flex-wrap:wrap;justify-content:center;gap:5px;max-width:100%;vertical-align:middle}
+.dot{width:clamp(18px,5.4vw,30px);aspect-ratio:1;border-radius:50%;display:inline-block;position:relative;border:2px solid #c8791a;background:#f6a54b}
+.dot.b{border-color:#2f6fb0;background:#8cc4f2}
+.dot.x::after{content:'✕';position:absolute;inset:0;display:grid;place-items:center;color:#c0392b;font:900 clamp(13px,4vw,20px)/1 system-ui}
+.plus{margin:0 8px;font-size:1.1em;vertical-align:middle}
+.colsum{display:inline-grid;justify-items:end;font:700 clamp(34px,10vw,54px)/1.15 ui-monospace,Menlo,Consolas,monospace;letter-spacing:.12em;min-width:3.2ch}
+.colsum b{margin-right:.5em;font-weight:700}
+.colsum .line{width:100%;height:4px;background:currentColor;border-radius:2px;margin:4px 0 6px}
+.sum.cmp{display:inline-flex;align-items:center;justify-content:center;gap:10px;flex-wrap:nowrap;max-width:100%}
+.cmpbox{border:2px dashed #cdbf9f;border-radius:12px;padding:8px;display:inline-flex;max-width:38vw}
+.cmpbox .dots{max-width:120px}
+
+/* long prompts (word problems) and option rows of several pictures */
+.prompt.long{font-size:clamp(17px,2.4vw,22px)}
+.opt .emo-row{font-family:var(--emoji);font-size:clamp(20px,4.8vw,32px);line-height:1.2;letter-spacing:-.04em;overflow-wrap:anywhere}
+.tile .emo-row{font-family:var(--emoji);font-size:clamp(18px,4.6vw,28px);white-space:nowrap;letter-spacing:-.04em}
+.visual.word.long{font-size:clamp(28px,6.5vw,52px)}
+.opt .w.long{font-size:clamp(18px,4.4vw,30px)}

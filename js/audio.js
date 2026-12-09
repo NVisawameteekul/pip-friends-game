@@ -148,6 +148,8 @@ export function stopVoice() {
   if ('speechSynthesis' in window) speechSynthesis.cancel();
   duck(false);
 }
+// Storybook narration plays a little faster than it was recorded (pitch is kept).
+const RATE = { en: 1.2, th: 1.15, zh: 1.1 };
 /** Play a chapter recording from `time` seconds. Resolves false when voice is off or the file cannot play. */
 export async function playTrack(src, time) {
   if (!on('voice')) return false;
@@ -158,6 +160,8 @@ export async function playTrack(src, time) {
     if (track.readyState < 1) await new Promise((res, rej) => { track.addEventListener('loadedmetadata', res, { once: true }); track.addEventListener('error', rej, { once: true }); });
     if (tok !== voiceToken) return false;
     track.currentTime = time;
+    track.preservesPitch = true;
+    track.playbackRate = RATE[(src.match(/story\/(\w+)\//) || [])[1]] || 1;
     duck(true);
     await track.play();
     return tok === voiceToken;

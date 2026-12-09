@@ -1,0 +1,11587 @@
+{
+"items": [
+{
+"lv": 1,
+"src": "homework p001",
+"kind": "choice",
+"prompt": {
+"en": "Otto has 8 eggs and buys 2 more. How many eggs now?",
+"th": "ออตโต้มีไข่ไก่ 8 ฟอง ซื้อมาอีก 2 ฟอง รวมมีไข่ไก่กี่ฟอง",
+"zh": "奥托有8个鸡蛋，又买了2个。现在一共有几个鸡蛋？"
+},
+"visual": "🥚🥚🥚🥚🥚🥚🥚🥚 🥚🥚",
+"vlang": "",
+"answer": "10",
+"wrong": [
+"6",
+"9",
+"11"
+]
+},
+{
+"lv": 1,
+"src": "homework p003",
+"kind": "choice",
+"prompt": {
+"en": "Coral has 8 books and loses 3. How many books are left?",
+"th": "คอรัลมีหนังสือ 8 เล่ม ทำหายไป 3 เล่ม เหลือหนังสือกี่เล่ม",
+"zh": "珊珊有8本书，丢了3本。还剩几本书？"
+},
+"visual": "📕📕📕📕📕📕📕📕",
+"vlang": "",
+"answer": "5",
+"wrong": [
+"6",
+"3",
+"8"
+]
+},
+{
+"lv": 1,
+"src": "homework p035",
+"kind": "choice",
+"prompt": {
+"en": "Coral has 5 chicks and gets 3 more. How many chicks now?",
+"th": "คอรัลมีลูกเจี๊ยบ 5 ตัว ได้มาอีก 3 ตัว รวมมีลูกเจี๊ยบกี่ตัว",
+"zh": "珊珊有5只小鸡，又得到了3只。现在一共有几只小鸡？"
+},
+"visual": "🐥🐥🐥🐥🐥 🐥🐥🐥",
+"vlang": "",
+"answer": "8",
+"wrong": [
+"2",
+"9",
+"5"
+]
+},
+{
+"lv": 1,
+"src": "homework p037",
+"kind": "choice",
+"prompt": {
+"en": "Nori has 4 pieces of cake and gets 3 more. How many pieces of cake now?",
+"th": "โนริมีเค้ก 4 ชิ้น ได้มาอีก 3 ชิ้น รวมมีเค้กกี่ชิ้น",
+"zh": "诺莉有4块蛋糕，又得到了3块。现在一共有几块蛋糕？"
+},
+"visual": "🍰🍰🍰🍰 🍰🍰🍰",
+"vlang": "",
+"answer": "7",
+"wrong": [
+"1",
+"10",
+"8"
+]
+},
+{
+"lv": 1,
+"src": "homework p037",
+"kind": "choice",
+"prompt": {
+"en": "Pip has 6 shirts. Coral gives Pip 4 more. How many shirts now?",
+"th": "พิปมีเสื้อ 6 ตัว คอรัลให้มาอีก 4 ตัว รวมมีเสื้อกี่ตัว",
+"zh": "皮普有6件衬衫，珊珊又给了4件。现在一共有几件衬衫？"
+},
+"visual": "👕👕👕👕👕👕 👕👕👕👕",
+"vlang": "",
+"answer": "10",
+"wrong": [
+"2",
+"8",
+"12"
+]
+},
+{
+"lv": 2,
+"src": "homework p037",
+"kind": "choice",
+"prompt": {
+"en": "Moku has 5 strawberries. Coral gives Moku 7 more. How many strawberries now?",
+"th": "โมคุมีสตรอว์เบอร์รี 5 ผล คอรัลให้มาอีก 7 ผล รวมมีสตรอว์เบอร์รีกี่ผล",
+"zh": "莫库有5颗草莓，珊珊又给了7颗。现在一共有几颗草莓？"
+},
+"visual": "🍓",
+"vlang": "",
+"answer": "12",
+"wrong": [
+"13",
+"2",
+"11"
+]
+},
+{
+"lv": 2,
+"src": "homework p055",
+"kind": "choice",
+"prompt": {
+"en": "Otto has 8 cookies. Nori gives Otto 3 more. How many cookies now?",
+"th": "ออตโต้มีคุกกี้ 8 ชิ้น โนริให้มาอีก 3 ชิ้น รวมมีคุกกี้กี่ชิ้น",
+"zh": "奥托有8块饼干，诺莉又给了3块。现在一共有几块饼干？"
+},
+"visual": "🍪",
+"vlang": "",
+"answer": "11",
+"wrong": [
+"5",
+"13",
+"12"
+]
+},
+{
+"lv": 2,
+"src": "homework p057",
+"kind": "choice",
+"prompt": {
+"en": "Coral has 9 crayons. Otto gives Coral 4 more. How many crayons now?",
+"th": "คอรัลมีสีเทียน 9 แท่ง ออตโต้ให้มาอีก 4 แท่ง รวมมีสีเทียนกี่แท่ง",
+"zh": "珊珊有9支蜡笔，奥托又给了4支。现在一共有几支蜡笔？"
+},
+"visual": "🖍️",
+"vlang": "",
+"answer": "13",
+"wrong": [
+"5",
+"16",
+"15"
+]
+},
+{
+"lv": 1,
+"src": "homework p057",
+"kind": "choice",
+"prompt": {
+"en": "Moku has 6 crayons and gets 2 more. How many crayons now?",
+"th": "โมคุมีสีเทียน 6 แท่ง ได้มาอีก 2 แท่ง รวมมีสีเทียนกี่แท่ง",
+"zh": "莫库有6支蜡笔，又得到了2支。现在一共有几支蜡笔？"
+},
+"visual": "🖍️🖍️🖍️🖍️🖍️🖍️ 🖍️🖍️",
+"vlang": "",
+"answer": "8",
+"wrong": [
+"4",
+"9",
+"5"
+]
+},
+{
+"lv": 2,
+"src": "homework p059",
+"kind": "choice",
+"prompt": {
+"en": "Moku has 8 eggs and buys 3 more. How many eggs now?",
+"th": "โมคุมีไข่ไก่ 8 ฟอง ซื้อมาอีก 3 ฟอง รวมมีไข่ไก่กี่ฟอง",
+"zh": "莫库有8个鸡蛋，又买了3个。现在一共有几个鸡蛋？"
+},
+"visual": "🥚",
+"vlang": "",
+"answer": "11",
+"wrong": [
+"5",
+"10",
+"9"
+]
+},
+{
+"lv": 1,
+"src": "homework p003",
+"kind": "choice",
+"prompt": {
+"en": "Coral has 6 fish and gets 4 more. How many fish now?",
+"th": "คอรัลมีปลา 6 ตัว ได้มาอีก 4 ตัว รวมมีปลากี่ตัว",
+"zh": "珊珊有6条鱼，又得到了4条。现在一共有几条鱼？"
+},
+"visual": "🐟🐟🐟🐟🐟🐟 🐟🐟🐟🐟",
+"vlang": "",
+"answer": "10",
+"wrong": [
+"2",
+"13",
+"7"
+]
+},
+{
+"lv": 1,
+"src": "homework p059",
+"kind": "choice",
+"prompt": {
+"en": "Coral has 6 shells and gives 1 to Otto. How many shells are left?",
+"th": "คอรัลมีเปลือกหอย 6 อัน ให้ออตโต้ไป 1 อัน เหลือเปลือกหอยกี่อัน",
+"zh": "珊珊有6个贝壳，给了奥托1个。还剩几个贝壳？"
+},
+"visual": "🐚🐚🐚🐚🐚🐚",
+"vlang": "",
+"answer": "5",
+"wrong": [
+"7",
+"2",
+"8"
+]
+},
+{
+"lv": 1,
+"src": "homework p037",
+"kind": "choice",
+"prompt": {
+"en": "Pip has 10 coconuts and eats 9. How many coconuts are left?",
+"th": "พิปมีมะพร้าว 10 ลูก กินไป 9 ลูก เหลือมะพร้าวกี่ลูก",
+"zh": "皮普有10个椰子，吃了9个。还剩几个椰子？"
+},
+"visual": "🥥🥥🥥🥥🥥🥥🥥🥥🥥🥥",
+"vlang": "",
+"answer": "1",
+"wrong": [
+"19",
+"4",
+"0"
+]
+},
+{
+"lv": 1,
+"src": "homework p035",
+"kind": "choice",
+"prompt": {
+"en": "Moku has 9 apples and eats 5. How many apples are left?",
+"th": "โมคุมีแอปเปิล 9 ผล กินไป 5 ผล เหลือแอปเปิลกี่ผล",
+"zh": "莫库有9个苹果，吃了5个。还剩几个苹果？"
+},
+"visual": "🍎🍎🍎🍎🍎🍎🍎🍎🍎",
+"vlang": "",
+"answer": "4",
+"wrong": [
+"14",
+"6",
+"2"
+]
+},
+{
+"lv": 1,
+"src": "homework p059",
+"kind": "choice",
+"prompt": {
+"en": "Moku has 4 eggs. Nori gives Moku 6 more. How many eggs now?",
+"th": "โมคุมีไข่ไก่ 4 ฟอง โนริให้มาอีก 6 ฟอง รวมมีไข่ไก่กี่ฟอง",
+"zh": "莫库有4个鸡蛋，诺莉又给了6个。现在一共有几个鸡蛋？"
+},
+"visual": "🥚🥚🥚🥚 🥚🥚🥚🥚🥚🥚",
+"vlang": "",
+"answer": "10",
+"wrong": [
+"2",
+"7",
+"0"
+]
+},
+{
+"lv": 1,
+"src": "homework p059",
+"kind": "choice",
+"prompt": {
+"en": "Nori has 3 bananas and loses 1. How many bananas are left?",
+"th": "โนริมีกล้วย 3 ลูก ทำหายไป 1 ลูก เหลือกล้วยกี่ลูก",
+"zh": "诺莉有3根香蕉，丢了1根。还剩几根香蕉？"
+},
+"visual": "🍌🍌🍌",
+"vlang": "",
+"answer": "2",
+"wrong": [
+"4",
+"3",
+"1"
+]
+},
+{
+"lv": 1,
+"src": "homework p001",
+"kind": "choice",
+"prompt": {
+"en": "Moku has 6 apples. Nori gives Moku 3 more. How many apples now?",
+"th": "โมคุมีแอปเปิล 6 ผล โนริให้มาอีก 3 ผล รวมมีแอปเปิลกี่ผล",
+"zh": "莫库有6个苹果，诺莉又给了3个。现在一共有几个苹果？"
+},
+"visual": "🍎🍎🍎🍎🍎🍎 🍎🍎🍎",
+"vlang": "",
+"answer": "9",
+"wrong": [
+"3",
+"6",
+"7"
+]
+},
+{
+"lv": 1,
+"src": "homework p001",
+"kind": "choice",
+"prompt": {
+"en": "Nori has 4 oranges. Otto has 4 oranges. How many oranges in all?",
+"th": "โนริมีส้ม 4 ผล ออตโต้มีส้ม 4 ผล รวมกันมีส้มกี่ผล",
+"zh": "诺莉有4个橘子，奥托有4个橘子。他们一共有几个橘子？"
+},
+"visual": "🍊🍊🍊🍊 🍊🍊🍊🍊",
+"vlang": "",
+"answer": "8",
+"wrong": [
+"9",
+"7",
+"10"
+]
+},
+{
+"lv": 1,
+"src": "homework p037",
+"kind": "choice",
+"prompt": {
+"en": "Pip has 3 shirts. Otto gives Pip 5 more. How many shirts now?",
+"th": "พิปมีเสื้อ 3 ตัว ออตโต้ให้มาอีก 5 ตัว รวมมีเสื้อกี่ตัว",
+"zh": "皮普有3件衬衫，奥托又给了5件。现在一共有几件衬衫？"
+},
+"visual": "👕👕👕 👕👕👕👕👕",
+"vlang": "",
+"answer": "8",
+"wrong": [
+"2",
+"5",
+"6"
+]
+},
+{
+"lv": 1,
+"src": "homework p035",
+"kind": "choice",
+"prompt": {
+"en": "Nori has 8 bananas and buys 1 more. How many bananas now?",
+"th": "โนริมีกล้วย 8 ลูก ซื้อมาอีก 1 ลูก รวมมีกล้วยกี่ลูก",
+"zh": "诺莉有8根香蕉，又买了1根。现在一共有几根香蕉？"
+},
+"visual": "🍌🍌🍌🍌🍌🍌🍌🍌 🍌",
+"vlang": "",
+"answer": "9",
+"wrong": [
+"7",
+"10",
+"6"
+]
+},
+{
+"lv": 1,
+"src": "homework p001",
+"kind": "choice",
+"prompt": {
+"en": "Moku has 3 apples. Otto gives Moku 4 more. How many apples now?",
+"th": "โมคุมีแอปเปิล 3 ผล ออตโต้ให้มาอีก 4 ผล รวมมีแอปเปิลกี่ผล",
+"zh": "莫库有3个苹果，奥托又给了4个。现在一共有几个苹果？"
+},
+"visual": "🍎🍎🍎 🍎🍎🍎🍎",
+"vlang": "",
+"answer": "7",
+"wrong": [
+"1",
+"6",
+"5"
+]
+},
+{
+"lv": 1,
+"src": "homework p055",
+"kind": "choice",
+"prompt": {
+"en": "Otto has 4 crabs. Moku gives Otto 3 more. How many crabs now?",
+"th": "ออตโต้มีปู 4 ตัว โมคุให้มาอีก 3 ตัว รวมมีปูกี่ตัว",
+"zh": "奥托有4只螃蟹，莫库又给了3只。现在一共有几只螃蟹？"
+},
+"visual": "🦀🦀🦀🦀 🦀🦀🦀",
+"vlang": "",
+"answer": "7",
+"wrong": [
+"1",
+"10",
+"5"
+]
+},
+{
+"lv": 1,
+"src": "homework p055",
+"kind": "choice",
+"prompt": {
+"en": "Coral has 5 balloons. Nori has 2 balloons. How many balloons in all?",
+"th": "คอรัลมีลูกโป่ง 5 ลูก โนริมีลูกโป่ง 2 ลูก รวมกันมีลูกโป่งกี่ลูก",
+"zh": "珊珊有5个气球，诺莉有2个气球。他们一共有几个气球？"
+},
+"visual": "🎈🎈🎈🎈🎈 🎈🎈",
+"vlang": "",
+"answer": "7",
+"wrong": [
+"3",
+"5",
+"10"
+]
+},
+{
+"lv": 1,
+"src": "homework p035",
+"kind": "choice",
+"prompt": {
+"en": "Pip has 2 books. Nori has 4 books. How many books in all?",
+"th": "พิปมีหนังสือ 2 เล่ม โนริมีหนังสือ 4 เล่ม รวมกันมีหนังสือกี่เล่ม",
+"zh": "皮普有2本书，诺莉有4本书。他们一共有几本书？"
+},
+"visual": "📕📕 📕📕📕📕",
+"vlang": "",
+"answer": "6",
+"wrong": [
+"2",
+"3",
+"5"
+]
+},
+{
+"lv": 1,
+"src": "homework p035",
+"kind": "choice",
+"prompt": {
+"en": "Nori has 5 strawberries and gives 3 to Coral. How many strawberries are left?",
+"th": "โนริมีสตรอว์เบอร์รี 5 ผล ให้คอรัลไป 3 ผล เหลือสตรอว์เบอร์รีกี่ผล",
+"zh": "诺莉有5颗草莓，给了珊珊3颗。还剩几颗草莓？"
+},
+"visual": "🍓🍓🍓🍓🍓",
+"vlang": "",
+"answer": "2",
+"wrong": [
+"8",
+"0",
+"5"
+]
+},
+{
+"lv": 1,
+"src": "homework p037",
+"kind": "choice",
+"prompt": {
+"en": "Coral has 7 books. Nori gives Coral 3 more. How many books now?",
+"th": "คอรัลมีหนังสือ 7 เล่ม โนริให้มาอีก 3 เล่ม รวมมีหนังสือกี่เล่ม",
+"zh": "珊珊有7本书，诺莉又给了3本。现在一共有几本书？"
+},
+"visual": "📕📕📕📕📕📕📕 📕📕📕",
+"vlang": "",
+"answer": "10",
+"wrong": [
+"4",
+"0",
+"9"
+]
+},
+{
+"lv": 1,
+"src": "homework p055",
+"kind": "choice",
+"prompt": {
+"en": "Pip has 7 oranges. Otto gives Pip 1 more. How many oranges now?",
+"th": "พิปมีส้ม 7 ผล ออตโต้ให้มาอีก 1 ผล รวมมีส้มกี่ผล",
+"zh": "皮普有7个橘子，奥托又给了1个。现在一共有几个橘子？"
+},
+"visual": "🍊🍊🍊🍊🍊🍊🍊 🍊",
+"vlang": "",
+"answer": "8",
+"wrong": [
+"6",
+"7",
+"9"
+]
+},
+{
+"lv": 1,
+"src": "homework p055",
+"kind": "choice",
+"prompt": {
+"en": "Coral has 6 flowers. Otto has 4 flowers. How many more does Coral have?",
+"th": "คอรัลมีดอกไม้ 6 ดอก ออตโต้มีดอกไม้ 4 ดอก คอรัลมีมากกว่าออตโต้กี่ดอก",
+"zh": "珊珊有6朵花，奥托有4朵花。珊珊比奥托多几朵？"
+},
+"visual": "🌸🌸🌸🌸🌸🌸 🌸🌸🌸🌸",
+"vlang": "",
+"answer": "2",
+"wrong": [
+"10",
+"1",
+"5"
+]
+},
+{
+"lv": 1,
+"src": "homework p057",
+"kind": "choice",
+"prompt": {
+"en": "Moku has 7 pieces of cake and gives 6 to Otto. How many pieces of cake are left?",
+"th": "โมคุมีเค้ก 7 ชิ้น ให้ออตโต้ไป 6 ชิ้น เหลือเค้กกี่ชิ้น",
+"zh": "莫库有7块蛋糕，给了奥托6块。还剩几块蛋糕？"
+},
+"visual": "🍰🍰🍰🍰🍰🍰🍰",
+"vlang": "",
+"answer": "1",
+"wrong": [
+"13",
+"4",
+"2"
+]
+},
+{
+"lv": 2,
+"src": "homework p059",
+"kind": "choice",
+"prompt": {
+"en": "Pip has 5 star stickers and gets 12 more. How many star stickers now?",
+"th": "พิปมีสติกเกอร์ดาว 5 ดวง ได้มาอีก 12 ดวง รวมมีสติกเกอร์ดาวกี่ดวง",
+"zh": "皮普有5张星星贴纸，又得到了12张。现在一共有几张星星贴纸？"
+},
+"visual": "⭐",
+"vlang": "",
+"answer": "17",
+"wrong": [
+"7",
+"14",
+"15"
+]
+},
+{
+"lv": 2,
+"src": "homework p057",
+"kind": "choice",
+"prompt": {
+"en": "Otto has 15 books and gives 6 to Moku. How many books are left?",
+"th": "ออตโต้มีหนังสือ 15 เล่ม ให้โมคุไป 6 เล่ม เหลือหนังสือกี่เล่ม",
+"zh": "奥托有15本书，给了莫库6本。还剩几本书？"
+},
+"visual": "📕",
+"vlang": "",
+"answer": "9",
+"wrong": [
+"21",
+"8",
+"10"
+]
+},
+{
+"lv": 2,
+"src": "homework p057",
+"kind": "choice",
+"prompt": {
+"en": "Pip has 11 shirts and gets 8 more. How many shirts now?",
+"th": "พิปมีเสื้อ 11 ตัว ได้มาอีก 8 ตัว รวมมีเสื้อกี่ตัว",
+"zh": "皮普有11件衬衫，又得到了8件。现在一共有几件衬衫？"
+},
+"visual": "👕",
+"vlang": "",
+"answer": "19",
+"wrong": [
+"3",
+"17",
+"20"
+]
+},
+{
+"lv": 2,
+"src": "homework p035",
+"kind": "choice",
+"prompt": {
+"en": "Otto has 8 chicks and gets 2 more. How many chicks now?",
+"th": "ออตโต้มีลูกเจี๊ยบ 8 ตัว ได้มาอีก 2 ตัว รวมมีลูกเจี๊ยบกี่ตัว",
+"zh": "奥托有8只小鸡，又得到了2只。现在一共有几只小鸡？"
+},
+"visual": "🐥",
+"vlang": "",
+"answer": "10",
+"wrong": [
+"6",
+"0",
+"7"
+]
+},
+{
+"lv": 2,
+"src": "homework p035",
+"kind": "choice",
+"prompt": {
+"en": "Nori has 11 shells and gives 6 to Otto. How many shells are left?",
+"th": "โนริมีเปลือกหอย 11 อัน ให้ออตโต้ไป 6 อัน เหลือเปลือกหอยกี่อัน",
+"zh": "诺莉有11个贝壳，给了奥托6个。还剩几个贝壳？"
+},
+"visual": "🐚",
+"vlang": "",
+"answer": "5",
+"wrong": [
+"17",
+"2",
+"4"
+]
+},
+{
+"lv": 2,
+"src": "homework p003",
+"kind": "choice",
+"prompt": {
+"en": "Moku has 14 strawberries and loses 2. How many strawberries are left?",
+"th": "โมคุมีสตรอว์เบอร์รี 14 ผล ทำหายไป 2 ผล เหลือสตรอว์เบอร์รีกี่ผล",
+"zh": "莫库有14颗草莓，丢了2颗。还剩几颗草莓？"
+},
+"visual": "🍓",
+"vlang": "",
+"answer": "12",
+"wrong": [
+"16",
+"2",
+"11"
+]
+},
+{
+"lv": 2,
+"src": "homework p003",
+"kind": "choice",
+"prompt": {
+"en": "Moku has 5 chicks. Pip has 6 chicks. How many chicks in all?",
+"th": "โมคุมีลูกเจี๊ยบ 5 ตัว พิปมีลูกเจี๊ยบ 6 ตัว รวมกันมีลูกเจี๊ยบกี่ตัว",
+"zh": "莫库有5只小鸡，皮普有6只小鸡。他们一共有几只小鸡？"
+},
+"visual": "🐥",
+"vlang": "",
+"answer": "11",
+"wrong": [
+"1",
+"10",
+"9"
+]
+},
+{
+"lv": 2,
+"src": "homework p055",
+"kind": "choice",
+"prompt": {
+"en": "Otto has 16 bananas and gives 4 to Coral. How many bananas are left?",
+"th": "ออตโต้มีกล้วย 16 ลูก ให้คอรัลไป 4 ลูก เหลือกล้วยกี่ลูก",
+"zh": "奥托有16根香蕉，给了珊珊4根。还剩几根香蕉？"
+},
+"visual": "🍌",
+"vlang": "",
+"answer": "12",
+"wrong": [
+"20",
+"11",
+"9"
+]
+},
+{
+"lv": 2,
+"src": "homework p037",
+"kind": "choice",
+"prompt": {
+"en": "Coral has 13 strawberries and eats 9. How many strawberries are left?",
+"th": "คอรัลมีสตรอว์เบอร์รี 13 ผล กินไป 9 ผล เหลือสตรอว์เบอร์รีกี่ผล",
+"zh": "珊珊有13颗草莓，吃了9颗。还剩几颗草莓？"
+},
+"visual": "🍓",
+"vlang": "",
+"answer": "4",
+"wrong": [
+"22",
+"2",
+"5"
+]
+},
+{
+"lv": 2,
+"src": "homework p059",
+"kind": "choice",
+"prompt": {
+"en": "Otto has 7 books. Coral gives Otto 13 more. How many books now?",
+"th": "ออตโต้มีหนังสือ 7 เล่ม คอรัลให้มาอีก 13 เล่ม รวมมีหนังสือกี่เล่ม",
+"zh": "奥托有7本书，珊珊又给了13本。现在一共有几本书？"
+},
+"visual": "📕",
+"vlang": "",
+"answer": "20",
+"wrong": [
+"6",
+"19",
+"18"
+]
+},
+{
+"lv": 2,
+"src": "homework p035",
+"kind": "choice",
+"prompt": {
+"en": "Pip has 14 bananas and gives 5 to Moku. How many bananas are left?",
+"th": "พิปมีกล้วย 14 ลูก ให้โมคุไป 5 ลูก เหลือกล้วยกี่ลูก",
+"zh": "皮普有14根香蕉，给了莫库5根。还剩几根香蕉？"
+},
+"visual": "🍌",
+"vlang": "",
+"answer": "9",
+"wrong": [
+"19",
+"11",
+"10"
+]
+},
+{
+"lv": 2,
+"src": "homework p035",
+"kind": "choice",
+"prompt": {
+"en": "Moku has 15 shirts and loses 7. How many shirts are left?",
+"th": "โมคุมีเสื้อ 15 ตัว ทำหายไป 7 ตัว เหลือเสื้อกี่ตัว",
+"zh": "莫库有15件衬衫，丢了7件。还剩几件衬衫？"
+},
+"visual": "👕",
+"vlang": "",
+"answer": "8",
+"wrong": [
+"22",
+"9",
+"5"
+]
+},
+{
+"lv": 2,
+"src": "homework p035",
+"kind": "choice",
+"prompt": {
+"en": "Coral has 8 fish. Moku gives Coral 10 more. How many fish now?",
+"th": "คอรัลมีปลา 8 ตัว โมคุให้มาอีก 10 ตัว รวมมีปลากี่ตัว",
+"zh": "珊珊有8条鱼，莫库又给了10条。现在一共有几条鱼？"
+},
+"visual": "🐟",
+"vlang": "",
+"answer": "18",
+"wrong": [
+"2",
+"20",
+"8"
+]
+},
+{
+"lv": 2,
+"src": "homework p055",
+"kind": "choice",
+"prompt": {
+"en": "Coral has 20 crabs and loses 2. How many crabs are left?",
+"th": "คอรัลมีปู 20 ตัว ทำหายไป 2 ตัว เหลือปูกี่ตัว",
+"zh": "珊珊有20只螃蟹，丢了2只。还剩几只螃蟹？"
+},
+"visual": "🦀",
+"vlang": "",
+"answer": "18",
+"wrong": [
+"22",
+"16",
+"19"
+]
+},
+{
+"lv": 2,
+"src": "homework p035",
+"kind": "choice",
+"prompt": {
+"en": "Coral has 10 shells. Moku gives Coral 10 more. How many shells now?",
+"th": "คอรัลมีเปลือกหอย 10 อัน โมคุให้มาอีก 10 อัน รวมมีเปลือกหอยกี่อัน",
+"zh": "珊珊有10个贝壳，莫库又给了10个。现在一共有几个贝壳？"
+},
+"visual": "🐚",
+"vlang": "",
+"answer": "20",
+"wrong": [
+"19",
+"10",
+"18"
+]
+},
+{
+"lv": 2,
+"src": "homework p035",
+"kind": "choice",
+"prompt": {
+"en": "Moku has 15 oranges. Otto has 3 oranges. How many more does Moku have?",
+"th": "โมคุมีส้ม 15 ผล ออตโต้มีส้ม 3 ผล โมคุมีมากกว่าออตโต้กี่ผล",
+"zh": "莫库有15个橘子，奥托有3个橘子。莫库比奥托多几个？"
+},
+"visual": "🍊",
+"vlang": "",
+"answer": "12",
+"wrong": [
+"18",
+"10",
+"11"
+]
+},
+{
+"lv": 2,
+"src": "homework p059",
+"kind": "choice",
+"prompt": {
+"en": "Coral has 17 eggs and eats 9. How many eggs are left?",
+"th": "คอรัลมีไข่ไก่ 17 ฟอง กินไป 9 ฟอง เหลือไข่ไก่กี่ฟอง",
+"zh": "珊珊有17个鸡蛋，吃了9个。还剩几个鸡蛋？"
+},
+"visual": "🥚",
+"vlang": "",
+"answer": "8",
+"wrong": [
+"26",
+"10",
+"11"
+]
+},
+{
+"lv": 2,
+"src": "homework p055",
+"kind": "choice",
+"prompt": {
+"en": "Moku has 12 star stickers and gives 8 to Coral. How many star stickers are left?",
+"th": "โมคุมีสติกเกอร์ดาว 12 ดวง ให้คอรัลไป 8 ดวง เหลือสติกเกอร์ดาวกี่ดวง",
+"zh": "莫库有12张星星贴纸，给了珊珊8张。还剩几张星星贴纸？"
+},
+"visual": "⭐",
+"vlang": "",
+"answer": "4",
+"wrong": [
+"20",
+"1",
+"3"
+]
+},
+{
+"lv": 3,
+"src": "homework p001",
+"kind": "choice",
+"prompt": {
+"en": "Pip has 28 eggs and eats 2. How many eggs are left?",
+"th": "พิปมีไข่ไก่ 28 ฟอง กินไป 2 ฟอง เหลือไข่ไก่กี่ฟอง",
+"zh": "皮普有28个鸡蛋，吃了2个。还剩几个鸡蛋？"
+},
+"visual": "🥚",
+"vlang": "",
+"answer": "26",
+"wrong": [
+"30",
+"29",
+"27"
+]
+},
+{
+"lv": 3,
+"src": "homework p035",
+"kind": "choice",
+"prompt": {
+"en": "Moku has 47 eggs. Coral has 20 eggs. How many more does Moku have?",
+"th": "โมคุมีไข่ไก่ 47 ฟอง คอรัลมีไข่ไก่ 20 ฟอง โมคุมีมากกว่าคอรัลกี่ฟอง",
+"zh": "莫库有47个鸡蛋，珊珊有20个鸡蛋。莫库比珊珊多几个？"
+},
+"visual": "🥚",
+"vlang": "",
+"answer": "27",
+"wrong": [
+"67",
+"30",
+"17"
+]
+},
+{
+"lv": 3,
+"src": "homework p001",
+"kind": "choice",
+"prompt": {
+"en": "Nori has 35 crayons. Moku gives Nori 1 more. How many crayons now?",
+"th": "โนริมีสีเทียน 35 แท่ง โมคุให้มาอีก 1 แท่ง รวมมีสีเทียนกี่แท่ง",
+"zh": "诺莉有35支蜡笔，莫库又给了1支。现在一共有几支蜡笔？"
+},
+"visual": "🖍️",
+"vlang": "",
+"answer": "36",
+"wrong": [
+"34",
+"46",
+"26"
+]
+},
+{
+"lv": 3,
+"src": "homework p037",
+"kind": "choice",
+"prompt": {
+"en": "Moku has 22 star stickers. Nori has 2 star stickers. How many more does Moku have?",
+"th": "โมคุมีสติกเกอร์ดาว 22 ดวง โนริมีสติกเกอร์ดาว 2 ดวง โมคุมีมากกว่าโนริกี่ดวง",
+"zh": "莫库有22张星星贴纸，诺莉有2张星星贴纸。莫库比诺莉多几张？"
+},
+"visual": "⭐",
+"vlang": "",
+"answer": "20",
+"wrong": [
+"24",
+"30",
+"23"
+]
+},
+{
+"lv": 3,
+"src": "homework p057",
+"kind": "choice",
+"prompt": {
+"en": "Nori has 34 bananas and gives 2 to Moku. How many bananas are left?",
+"th": "โนริมีกล้วย 34 ลูก ให้โมคุไป 2 ลูก เหลือกล้วยกี่ลูก",
+"zh": "诺莉有34根香蕉，给了莫库2根。还剩几根香蕉？"
+},
+"visual": "🍌",
+"vlang": "",
+"answer": "32",
+"wrong": [
+"36",
+"22",
+"42"
+]
+},
+{
+"lv": 3,
+"src": "homework p059",
+"kind": "choice",
+"prompt": {
+"en": "Otto has 36 pieces of cake. Coral has 10 pieces of cake. How many pieces of cake in all?",
+"th": "ออตโต้มีเค้ก 36 ชิ้น คอรัลมีเค้ก 10 ชิ้น รวมกันมีเค้กกี่ชิ้น",
+"zh": "奥托有36块蛋糕，珊珊有10块蛋糕。他们一共有几块蛋糕？"
+},
+"visual": "🍰",
+"vlang": "",
+"answer": "46",
+"wrong": [
+"26",
+"36",
+"44"
+]
+},
+{
+"lv": 3,
+"src": "homework p003",
+"kind": "choice",
+"prompt": {
+"en": "Otto has 44 crayons. Pip has 2 crayons. How many crayons in all?",
+"th": "ออตโต้มีสีเทียน 44 แท่ง พิปมีสีเทียน 2 แท่ง รวมกันมีสีเทียนกี่แท่ง",
+"zh": "奥托有44支蜡笔，皮普有2支蜡笔。他们一共有几支蜡笔？"
+},
+"visual": "🖍️",
+"vlang": "",
+"answer": "46",
+"wrong": [
+"42",
+"45",
+"44"
+]
+},
+{
+"lv": 3,
+"src": "homework p059",
+"kind": "choice",
+"prompt": {
+"en": "Coral has 33 fish. Moku gives Coral 6 more. How many fish now?",
+"th": "คอรัลมีปลา 33 ตัว โมคุให้มาอีก 6 ตัว รวมมีปลากี่ตัว",
+"zh": "珊珊有33条鱼，莫库又给了6条。现在一共有几条鱼？"
+},
+"visual": "🐟",
+"vlang": "",
+"answer": "39",
+"wrong": [
+"27",
+"40",
+"42"
+]
+},
+{
+"lv": 3,
+"src": "homework p035",
+"kind": "choice",
+"prompt": {
+"en": "Nori has 32 shirts. Moku gives Nori 5 more. How many shirts now?",
+"th": "โนริมีเสื้อ 32 ตัว โมคุให้มาอีก 5 ตัว รวมมีเสื้อกี่ตัว",
+"zh": "诺莉有32件衬衫，莫库又给了5件。现在一共有几件衬衫？"
+},
+"visual": "👕",
+"vlang": "",
+"answer": "37",
+"wrong": [
+"27",
+"38",
+"40"
+]
+},
+{
+"lv": 3,
+"src": "homework p059",
+"kind": "choice",
+"prompt": {
+"en": "Otto has 36 fish. Coral gives Otto 1 more. How many fish now?",
+"th": "ออตโต้มีปลา 36 ตัว คอรัลให้มาอีก 1 ตัว รวมมีปลากี่ตัว",
+"zh": "奥托有36条鱼，珊珊又给了1条。现在一共有几条鱼？"
+},
+"visual": "🐟",
+"vlang": "",
+"answer": "37",
+"wrong": [
+"35",
+"38",
+"34"
+]
+},
+{
+"lv": 3,
+"src": "homework p037",
+"kind": "choice",
+"prompt": {
+"en": "Moku has 22 apples and gets 10 more. How many apples now?",
+"th": "โมคุมีแอปเปิล 22 ผล ได้มาอีก 10 ผล รวมมีแอปเปิลกี่ผล",
+"zh": "莫库有22个苹果，又得到了10个。现在一共有几个苹果？"
+},
+"visual": "🍎",
+"vlang": "",
+"answer": "32",
+"wrong": [
+"12",
+"30",
+"34"
+]
+},
+{
+"lv": 3,
+"src": "homework p035",
+"kind": "choice",
+"prompt": {
+"en": "Pip has 48 strawberries and gives 1 to Nori. How many strawberries are left?",
+"th": "พิปมีสตรอว์เบอร์รี 48 ผล ให้โนริไป 1 ผล เหลือสตรอว์เบอร์รีกี่ผล",
+"zh": "皮普有48颗草莓，给了诺莉1颗。还剩几颗草莓？"
+},
+"visual": "🍓",
+"vlang": "",
+"answer": "47",
+"wrong": [
+"49",
+"44",
+"48"
+]
+},
+{
+"lv": 3,
+"src": "homework p035",
+"kind": "choice",
+"prompt": {
+"en": "Coral has 29 balloons. 3 fly away. How many balloons are left?",
+"th": "คอรัลมีลูกโป่ง 29 ลูก ลอยหายไป 3 ลูก เหลือลูกโป่งกี่ลูก",
+"zh": "珊珊有29个气球，飞走了3个。还剩几个气球？"
+},
+"visual": "🎈",
+"vlang": "",
+"answer": "26",
+"wrong": [
+"32",
+"25",
+"23"
+]
+},
+{
+"lv": 3,
+"src": "homework p037",
+"kind": "choice",
+"prompt": {
+"en": "Otto has 37 strawberries. Moku gives Otto 10 more. How many strawberries now?",
+"th": "ออตโต้มีสตรอว์เบอร์รี 37 ผล โมคุให้มาอีก 10 ผล รวมมีสตรอว์เบอร์รีกี่ผล",
+"zh": "奥托有37颗草莓，莫库又给了10颗。现在一共有几颗草莓？"
+},
+"visual": "🍓",
+"vlang": "",
+"answer": "47",
+"wrong": [
+"27",
+"49",
+"45"
+]
+},
+{
+"lv": 3,
+"src": "homework p057",
+"kind": "choice",
+"prompt": {
+"en": "Otto has 28 oranges and gives 7 to Pip. How many oranges are left?",
+"th": "ออตโต้มีส้ม 28 ผล ให้พิปไป 7 ผล เหลือส้มกี่ผล",
+"zh": "奥托有28个橘子，给了皮普7个。还剩几个橘子？"
+},
+"visual": "🍊",
+"vlang": "",
+"answer": "21",
+"wrong": [
+"35",
+"31",
+"23"
+]
+},
+{
+"lv": 3,
+"src": "homework p003",
+"kind": "choice",
+"prompt": {
+"en": "Coral has 21 pieces of cake. Moku has 1 piece of cake. How many more does Coral have?",
+"th": "คอรัลมีเค้ก 21 ชิ้น โมคุมีเค้ก 1 ชิ้น คอรัลมีมากกว่าโมคุกี่ชิ้น",
+"zh": "珊珊有21块蛋糕，莫库有1块蛋糕。珊珊比莫库多几块？"
+},
+"visual": "🍰",
+"vlang": "",
+"answer": "20",
+"wrong": [
+"22",
+"30",
+"18"
+]
+},
+{
+"lv": 1,
+"src": "homework p003",
+"kind": "choice",
+"prompt": {
+"en": "Otto has 6 apples. Pip has 4 apples. How many apples in all? Which number sentence fits?",
+"th": "ออตโต้มีแอปเปิล 6 ผล พิปมีแอปเปิล 4 ผล รวมกันมีแอปเปิลกี่ผล ประโยคสัญลักษณ์ข้อไหนถูก",
+"zh": "奥托有6个苹果，皮普有4个苹果。他们一共有几个苹果？哪个算式对？"
+},
+"visual": "🍎",
+"vlang": "",
+"answer": "6 + 4 = 10",
+"wrong": [
+"6 − 4 = 2",
+"5 + 4 = 9",
+"6 + 6 = 12"
+]
+},
+{
+"lv": 1,
+"src": "homework p059",
+"kind": "choice",
+"prompt": {
+"en": "Pip has 1 fish. Coral has 6 fish. How many fish in all? Which number sentence fits?",
+"th": "พิปมีปลา 1 ตัว คอรัลมีปลา 6 ตัว รวมกันมีปลากี่ตัว ประโยคสัญลักษณ์ข้อไหนถูก",
+"zh": "皮普有1条鱼，珊珊有6条鱼。他们一共有几条鱼？哪个算式对？"
+},
+"visual": "🐟",
+"vlang": "",
+"answer": "1 + 6 = 7",
+"wrong": [
+"1 + 7 = 8",
+"1 + 5 = 6",
+"1 + 8 = 9"
+]
+},
+{
+"lv": 1,
+"src": "homework p059",
+"kind": "choice",
+"prompt": {
+"en": "Pip has 9 apples. Coral has 4 apples. How many more does Pip have? Which number sentence fits?",
+"th": "พิปมีแอปเปิล 9 ผล คอรัลมีแอปเปิล 4 ผล พิปมีมากกว่าคอรัลกี่ผล ประโยคสัญลักษณ์ข้อไหนถูก",
+"zh": "皮普有9个苹果，珊珊有4个苹果。皮普比珊珊多几个？哪个算式对？"
+},
+"visual": "🍎",
+"vlang": "",
+"answer": "9 − 4 = 5",
+"wrong": [
+"9 + 4 = 13",
+"8 − 4 = 4",
+"9 − 5 = 4"
+]
+},
+{
+"lv": 1,
+"src": "homework p003",
+"kind": "choice",
+"prompt": {
+"en": "Otto has 1 chick. Nori gives Otto 5 more. How many chicks now? Which number sentence fits?",
+"th": "ออตโต้มีลูกเจี๊ยบ 1 ตัว โนริให้มาอีก 5 ตัว รวมมีลูกเจี๊ยบกี่ตัว ประโยคสัญลักษณ์ข้อไหนถูก",
+"zh": "奥托有1只小鸡，诺莉又给了5只。现在一共有几只小鸡？哪个算式对？"
+},
+"visual": "🐥",
+"vlang": "",
+"answer": "1 + 5 = 6",
+"wrong": [
+"1 + 6 = 7",
+"1 + 4 = 5",
+"1 + 7 = 8"
+]
+},
+{
+"lv": 1,
+"src": "homework p059",
+"kind": "choice",
+"prompt": {
+"en": "Coral has 3 chicks and gives 1 to Moku. How many chicks are left? Which number sentence fits?",
+"th": "คอรัลมีลูกเจี๊ยบ 3 ตัว ให้โมคุไป 1 ตัว เหลือลูกเจี๊ยบกี่ตัว ประโยคสัญลักษณ์ข้อไหนถูก",
+"zh": "珊珊有3只小鸡，给了莫库1只。还剩几只小鸡？哪个算式对？"
+},
+"visual": "🐥",
+"vlang": "",
+"answer": "3 − 1 = 2",
+"wrong": [
+"3 + 1 = 4",
+"2 − 1 = 1",
+"3 − 2 = 1"
+]
+},
+{
+"lv": 1,
+"src": "homework p059",
+"kind": "choice",
+"prompt": {
+"en": "Coral has 8 shells. Pip has 1 shell. How many more does Coral have? Which number sentence fits?",
+"th": "คอรัลมีเปลือกหอย 8 อัน พิปมีเปลือกหอย 1 อัน คอรัลมีมากกว่าพิปกี่อัน ประโยคสัญลักษณ์ข้อไหนถูก",
+"zh": "珊珊有8个贝壳，皮普有1个贝壳。珊珊比皮普多几个？哪个算式对？"
+},
+"visual": "🐚",
+"vlang": "",
+"answer": "8 − 1 = 7",
+"wrong": [
+"8 + 1 = 9",
+"7 − 1 = 6",
+"8 − 3 = 5"
+]
+},
+{
+"lv": 1,
+"src": "homework p057",
+"kind": "choice",
+"prompt": {
+"en": "Moku has 3 coconuts. Nori has 1 coconut. How many more does Moku have? Which number sentence fits?",
+"th": "โมคุมีมะพร้าว 3 ลูก โนริมีมะพร้าว 1 ลูก โมคุมีมากกว่าโนริกี่ลูก ประโยคสัญลักษณ์ข้อไหนถูก",
+"zh": "莫库有3个椰子，诺莉有1个椰子。莫库比诺莉多几个？哪个算式对？"
+},
+"visual": "🥥",
+"vlang": "",
+"answer": "3 − 1 = 2",
+"wrong": [
+"3 + 1 = 4",
+"3 − 2 = 1",
+"4 − 1 = 3"
+]
+},
+{
+"lv": 1,
+"src": "homework p059",
+"kind": "choice",
+"prompt": {
+"en": "Moku has 4 pieces of cake and gives 2 to Coral. How many pieces of cake are left? Which number sentence fits?",
+"th": "โมคุมีเค้ก 4 ชิ้น ให้คอรัลไป 2 ชิ้น เหลือเค้กกี่ชิ้น ประโยคสัญลักษณ์ข้อไหนถูก",
+"zh": "莫库有4块蛋糕，给了珊珊2块。还剩几块蛋糕？哪个算式对？"
+},
+"visual": "🍰",
+"vlang": "",
+"answer": "4 − 2 = 2",
+"wrong": [
+"4 + 2 = 6",
+"3 − 2 = 1",
+"5 − 2 = 3"
+]
+},
+{
+"lv": 2,
+"src": "homework p057",
+"kind": "choice",
+"prompt": {
+"en": "Coral has 13 apples and gets 2 more. How many apples now? Which number sentence fits?",
+"th": "คอรัลมีแอปเปิล 13 ผล ได้มาอีก 2 ผล รวมมีแอปเปิลกี่ผล ประโยคสัญลักษณ์ข้อไหนถูก",
+"zh": "珊珊有13个苹果，又得到了2个。现在一共有几个苹果？哪个算式对？"
+},
+"visual": "🍎",
+"vlang": "",
+"answer": "13 + 2 = 15",
+"wrong": [
+"13 − 2 = 11",
+"12 + 2 = 14",
+"13 + 1 = 14"
+]
+},
+{
+"lv": 2,
+"src": "homework p057",
+"kind": "choice",
+"prompt": {
+"en": "Pip has 20 books and gives 4 to Coral. How many books are left? Which number sentence fits?",
+"th": "พิปมีหนังสือ 20 เล่ม ให้คอรัลไป 4 เล่ม เหลือหนังสือกี่เล่ม ประโยคสัญลักษณ์ข้อไหนถูก",
+"zh": "皮普有20本书，给了珊珊4本。还剩几本书？哪个算式对？"
+},
+"visual": "📕",
+"vlang": "",
+"answer": "20 − 4 = 16",
+"wrong": [
+"20 + 4 = 24",
+"21 − 4 = 17",
+"19 − 4 = 15"
+]
+},
+{
+"lv": 2,
+"src": "homework p003",
+"kind": "choice",
+"prompt": {
+"en": "Otto has 18 flowers and gives 6 to Pip. How many flowers are left? Which number sentence fits?",
+"th": "ออตโต้มีดอกไม้ 18 ดอก ให้พิปไป 6 ดอก เหลือดอกไม้กี่ดอก ประโยคสัญลักษณ์ข้อไหนถูก",
+"zh": "奥托有18朵花，给了皮普6朵。还剩几朵花？哪个算式对？"
+},
+"visual": "🌸",
+"vlang": "",
+"answer": "18 − 6 = 12",
+"wrong": [
+"18 + 6 = 24",
+"19 − 6 = 13",
+"18 − 7 = 11"
+]
+},
+{
+"lv": 2,
+"src": "homework p057",
+"kind": "choice",
+"prompt": {
+"en": "Coral has 13 bananas and loses 2. How many bananas are left? Which number sentence fits?",
+"th": "คอรัลมีกล้วย 13 ลูก ทำหายไป 2 ลูก เหลือกล้วยกี่ลูก ประโยคสัญลักษณ์ข้อไหนถูก",
+"zh": "珊珊有13根香蕉，丢了2根。还剩几根香蕉？哪个算式对？"
+},
+"visual": "🍌",
+"vlang": "",
+"answer": "13 − 2 = 11",
+"wrong": [
+"13 + 2 = 15",
+"13 − 3 = 10",
+"13 − 4 = 9"
+]
+},
+{
+"lv": 2,
+"src": "homework p003",
+"kind": "choice",
+"prompt": {
+"en": "Coral has 7 shells. Otto has 2 shells. How many shells in all? Which number sentence fits?",
+"th": "คอรัลมีเปลือกหอย 7 อัน ออตโต้มีเปลือกหอย 2 อัน รวมกันมีเปลือกหอยกี่อัน ประโยคสัญลักษณ์ข้อไหนถูก",
+"zh": "珊珊有7个贝壳，奥托有2个贝壳。他们一共有几个贝壳？哪个算式对？"
+},
+"visual": "🐚",
+"vlang": "",
+"answer": "7 + 2 = 9",
+"wrong": [
+"7 − 2 = 5",
+"6 + 2 = 8",
+"8 + 2 = 10"
+]
+},
+{
+"lv": 2,
+"src": "homework p003",
+"kind": "choice",
+"prompt": {
+"en": "Nori has 10 fish. Moku gives Nori 6 more. How many fish now? Which number sentence fits?",
+"th": "โนริมีปลา 10 ตัว โมคุให้มาอีก 6 ตัว รวมมีปลากี่ตัว ประโยคสัญลักษณ์ข้อไหนถูก",
+"zh": "诺莉有10条鱼，莫库又给了6条。现在一共有几条鱼？哪个算式对？"
+},
+"visual": "🐟",
+"vlang": "",
+"answer": "10 + 6 = 16",
+"wrong": [
+"10 − 6 = 4",
+"10 + 8 = 18",
+"10 + 5 = 15"
+]
+},
+{
+"lv": 2,
+"src": "homework p003",
+"kind": "choice",
+"prompt": {
+"en": "Coral has 14 shirts and gives 4 to Pip. How many shirts are left? Which number sentence fits?",
+"th": "คอรัลมีเสื้อ 14 ตัว ให้พิปไป 4 ตัว เหลือเสื้อกี่ตัว ประโยคสัญลักษณ์ข้อไหนถูก",
+"zh": "珊珊有14件衬衫，给了皮普4件。还剩几件衬衫？哪个算式对？"
+},
+"visual": "👕",
+"vlang": "",
+"answer": "14 − 4 = 10",
+"wrong": [
+"14 + 4 = 18",
+"14 − 6 = 8",
+"13 − 4 = 9"
+]
+},
+{
+"lv": 2,
+"src": "homework p003",
+"kind": "choice",
+"prompt": {
+"en": "Nori has 19 chicks and gives 5 to Moku. How many chicks are left? Which number sentence fits?",
+"th": "โนริมีลูกเจี๊ยบ 19 ตัว ให้โมคุไป 5 ตัว เหลือลูกเจี๊ยบกี่ตัว ประโยคสัญลักษณ์ข้อไหนถูก",
+"zh": "诺莉有19只小鸡，给了莫库5只。还剩几只小鸡？哪个算式对？"
+},
+"visual": "🐥",
+"vlang": "",
+"answer": "19 − 5 = 14",
+"wrong": [
+"19 + 5 = 24",
+"19 − 7 = 12",
+"19 − 4 = 15"
+]
+},
+{
+"lv": 2,
+"src": "homework p059",
+"kind": "choice",
+"prompt": {
+"en": "Pip has 20 eggs. Coral has 9 eggs. How many more does Pip have? Which number sentence fits?",
+"th": "พิปมีไข่ไก่ 20 ฟอง คอรัลมีไข่ไก่ 9 ฟอง พิปมีมากกว่าคอรัลกี่ฟอง ประโยคสัญลักษณ์ข้อไหนถูก",
+"zh": "皮普有20个鸡蛋，珊珊有9个鸡蛋。皮普比珊珊多几个？哪个算式对？"
+},
+"visual": "🥚",
+"vlang": "",
+"answer": "20 − 9 = 11",
+"wrong": [
+"20 + 9 = 29",
+"20 − 10 = 10",
+"20 − 11 = 9"
+]
+},
+{
+"lv": 2,
+"src": "homework p059",
+"kind": "choice",
+"prompt": {
+"en": "Nori has 13 crayons. Coral has 5 crayons. How many crayons in all? Which number sentence fits?",
+"th": "โนริมีสีเทียน 13 แท่ง คอรัลมีสีเทียน 5 แท่ง รวมกันมีสีเทียนกี่แท่ง ประโยคสัญลักษณ์ข้อไหนถูก",
+"zh": "诺莉有13支蜡笔，珊珊有5支蜡笔。他们一共有几支蜡笔？哪个算式对？"
+},
+"visual": "🖍️",
+"vlang": "",
+"answer": "13 + 5 = 18",
+"wrong": [
+"13 − 5 = 8",
+"12 + 5 = 17",
+"13 + 7 = 20"
+]
+},
+{
+"lv": 3,
+"src": "homework p003",
+"kind": "choice",
+"prompt": {
+"en": "Moku has 44 shirts. Nori has 4 shirts. How many more does Moku have? Which number sentence fits?",
+"th": "โมคุมีเสื้อ 44 ตัว โนริมีเสื้อ 4 ตัว โมคุมีมากกว่าโนริกี่ตัว ประโยคสัญลักษณ์ข้อไหนถูก",
+"zh": "莫库有44件衬衫，诺莉有4件衬衫。莫库比诺莉多几件？哪个算式对？"
+},
+"visual": "👕",
+"vlang": "",
+"answer": "44 − 4 = 40",
+"wrong": [
+"44 + 4 = 48",
+"45 − 4 = 41",
+"43 − 4 = 39"
+]
+},
+{
+"lv": 3,
+"src": "homework p057",
+"kind": "choice",
+"prompt": {
+"en": "Moku has 36 balloons. Pip has 1 balloon. How many more does Moku have? Which number sentence fits?",
+"th": "โมคุมีลูกโป่ง 36 ลูก พิปมีลูกโป่ง 1 ลูก โมคุมีมากกว่าพิปกี่ลูก ประโยคสัญลักษณ์ข้อไหนถูก",
+"zh": "莫库有36个气球，皮普有1个气球。莫库比皮普多几个？哪个算式对？"
+},
+"visual": "🎈",
+"vlang": "",
+"answer": "36 − 1 = 35",
+"wrong": [
+"36 + 1 = 37",
+"36 − 3 = 33",
+"36 − 2 = 34"
+]
+},
+{
+"lv": 3,
+"src": "homework p003",
+"kind": "choice",
+"prompt": {
+"en": "Nori has 26 star stickers. Otto has 6 star stickers. How many more does Nori have? Which number sentence fits?",
+"th": "โนริมีสติกเกอร์ดาว 26 ดวง ออตโต้มีสติกเกอร์ดาว 6 ดวง โนริมีมากกว่าออตโต้กี่ดวง ประโยคสัญลักษณ์ข้อไหนถูก",
+"zh": "诺莉有26张星星贴纸，奥托有6张星星贴纸。诺莉比奥托多几张？哪个算式对？"
+},
+"visual": "⭐",
+"vlang": "",
+"answer": "26 − 6 = 20",
+"wrong": [
+"26 + 6 = 32",
+"26 − 8 = 18",
+"27 − 6 = 21"
+]
+},
+{
+"lv": 3,
+"src": "homework p057",
+"kind": "choice",
+"prompt": {
+"en": "Coral has 24 cookies. Moku has 4 cookies. How many more does Coral have? Which number sentence fits?",
+"th": "คอรัลมีคุกกี้ 24 ชิ้น โมคุมีคุกกี้ 4 ชิ้น คอรัลมีมากกว่าโมคุกี่ชิ้น ประโยคสัญลักษณ์ข้อไหนถูก",
+"zh": "珊珊有24块饼干，莫库有4块饼干。珊珊比莫库多几块？哪个算式对？"
+},
+"visual": "🍪",
+"vlang": "",
+"answer": "24 − 4 = 20",
+"wrong": [
+"24 + 4 = 28",
+"23 − 4 = 19",
+"24 − 5 = 19"
+]
+},
+{
+"lv": 3,
+"src": "homework p057",
+"kind": "choice",
+"prompt": {
+"en": "Nori has 49 balloons. Otto has 30 balloons. How many more does Nori have? Which number sentence fits?",
+"th": "โนริมีลูกโป่ง 49 ลูก ออตโต้มีลูกโป่ง 30 ลูก โนริมีมากกว่าออตโต้กี่ลูก ประโยคสัญลักษณ์ข้อไหนถูก",
+"zh": "诺莉有49个气球，奥托有30个气球。诺莉比奥托多几个？哪个算式对？"
+},
+"visual": "🎈",
+"vlang": "",
+"answer": "49 − 30 = 19",
+"wrong": [
+"49 + 30 = 79",
+"48 − 30 = 18",
+"49 − 32 = 17"
+]
+},
+{
+"lv": 3,
+"src": "homework p059",
+"kind": "choice",
+"prompt": {
+"en": "Moku has 45 chicks and loses 4. How many chicks are left? Which number sentence fits?",
+"th": "โมคุมีลูกเจี๊ยบ 45 ตัว ทำหายไป 4 ตัว เหลือลูกเจี๊ยบกี่ตัว ประโยคสัญลักษณ์ข้อไหนถูก",
+"zh": "莫库有45只小鸡，丢了4只。还剩几只小鸡？哪个算式对？"
+},
+"visual": "🐥",
+"vlang": "",
+"answer": "45 − 4 = 41",
+"wrong": [
+"45 + 4 = 49",
+"45 − 6 = 39",
+"44 − 4 = 40"
+]
+},
+{
+"lv": 3,
+"src": "homework p057",
+"kind": "choice",
+"prompt": {
+"en": "Nori has 22 star stickers. Otto has 1 star sticker. How many more does Nori have? Which number sentence fits?",
+"th": "โนริมีสติกเกอร์ดาว 22 ดวง ออตโต้มีสติกเกอร์ดาว 1 ดวง โนริมีมากกว่าออตโต้กี่ดวง ประโยคสัญลักษณ์ข้อไหนถูก",
+"zh": "诺莉有22张星星贴纸，奥托有1张星星贴纸。诺莉比奥托多几张？哪个算式对？"
+},
+"visual": "⭐",
+"vlang": "",
+"answer": "22 − 1 = 21",
+"wrong": [
+"22 + 1 = 23",
+"22 − 3 = 19",
+"21 − 1 = 20"
+]
+},
+{
+"lv": 3,
+"src": "homework p059",
+"kind": "choice",
+"prompt": {
+"en": "Pip has 22 chicks and gives 1 to Otto. How many chicks are left? Which number sentence fits?",
+"th": "พิปมีลูกเจี๊ยบ 22 ตัว ให้ออตโต้ไป 1 ตัว เหลือลูกเจี๊ยบกี่ตัว ประโยคสัญลักษณ์ข้อไหนถูก",
+"zh": "皮普有22只小鸡，给了奥托1只。还剩几只小鸡？哪个算式对？"
+},
+"visual": "🐥",
+"vlang": "",
+"answer": "22 − 1 = 21",
+"wrong": [
+"22 + 1 = 23",
+"21 − 1 = 20",
+"22 − 2 = 20"
+]
+},
+{
+"lv": 3,
+"src": "homework p003",
+"kind": "choice",
+"prompt": {
+"en": "Coral has 21 crayons. Pip has 1 crayon. How many more does Coral have? Which number sentence fits?",
+"th": "คอรัลมีสีเทียน 21 แท่ง พิปมีสีเทียน 1 แท่ง คอรัลมีมากกว่าพิปกี่แท่ง ประโยคสัญลักษณ์ข้อไหนถูก",
+"zh": "珊珊有21支蜡笔，皮普有1支蜡笔。珊珊比皮普多几支？哪个算式对？"
+},
+"visual": "🖍️",
+"vlang": "",
+"answer": "21 − 1 = 20",
+"wrong": [
+"21 + 1 = 22",
+"21 − 3 = 18",
+"20 − 1 = 19"
+]
+},
+{
+"lv": 3,
+"src": "homework p003",
+"kind": "choice",
+"prompt": {
+"en": "Moku has 36 coconuts. Nori has 2 coconuts. How many coconuts in all? Which number sentence fits?",
+"th": "โมคุมีมะพร้าว 36 ลูก โนริมีมะพร้าว 2 ลูก รวมกันมีมะพร้าวกี่ลูก ประโยคสัญลักษณ์ข้อไหนถูก",
+"zh": "莫库有36个椰子，诺莉有2个椰子。他们一共有几个椰子？哪个算式对？"
+},
+"visual": "🥥",
+"vlang": "",
+"answer": "36 + 2 = 38",
+"wrong": [
+"36 − 2 = 34",
+"35 + 2 = 37",
+"36 + 3 = 39"
+]
+},
+{
+"lv": 1,
+"src": "homework p055",
+"kind": "write",
+"prompt": {
+"en": "Pip has 2 eggs. Otto has 3 eggs. How many eggs in all? Write the answer.",
+"th": "พิปมีไข่ไก่ 2 ฟอง ออตโต้มีไข่ไก่ 3 ฟอง รวมกันมีไข่ไก่กี่ฟอง เขียนคำตอบ",
+"zh": "皮普有2个鸡蛋，奥托有3个鸡蛋。他们一共有几个鸡蛋？写出答案。"
+},
+"visual": "🥚🥚 🥚🥚🥚",
+"vlang": "",
+"target": "5",
+"mode": "answer",
+"script": "latin"
+},
+{
+"lv": 1,
+"src": "homework p059",
+"kind": "write",
+"prompt": {
+"en": "Pip has 5 cookies and eats 2. How many cookies are left? Write the answer.",
+"th": "พิปมีคุกกี้ 5 ชิ้น กินไป 2 ชิ้น เหลือคุกกี้กี่ชิ้น เขียนคำตอบ",
+"zh": "皮普有5块饼干，吃了2块。还剩几块饼干？写出答案。"
+},
+"visual": "🍪🍪🍪🍪🍪",
+"vlang": "",
+"target": "3",
+"mode": "answer",
+"script": "latin"
+},
+{
+"lv": 1,
+"src": "homework p055",
+"kind": "write",
+"prompt": {
+"en": "Otto has 3 star stickers. Nori has 2 star stickers. How many more does Otto have? Write the answer.",
+"th": "ออตโต้มีสติกเกอร์ดาว 3 ดวง โนริมีสติกเกอร์ดาว 2 ดวง ออตโต้มีมากกว่าโนริกี่ดวง เขียนคำตอบ",
+"zh": "奥托有3张星星贴纸，诺莉有2张星星贴纸。奥托比诺莉多几张？写出答案。"
+},
+"visual": "⭐⭐⭐ ⭐⭐",
+"vlang": "",
+"target": "1",
+"mode": "answer",
+"script": "latin"
+},
+{
+"lv": 1,
+"src": "homework p057",
+"kind": "write",
+"prompt": {
+"en": "Otto has 2 eggs and buys 1 more. How many eggs now? Write the answer.",
+"th": "ออตโต้มีไข่ไก่ 2 ฟอง ซื้อมาอีก 1 ฟอง รวมมีไข่ไก่กี่ฟอง เขียนคำตอบ",
+"zh": "奥托有2个鸡蛋，又买了1个。现在一共有几个鸡蛋？写出答案。"
+},
+"visual": "🥚🥚 🥚",
+"vlang": "",
+"target": "3",
+"mode": "answer",
+"script": "latin"
+},
+{
+"lv": 1,
+"src": "homework p037",
+"kind": "write",
+"prompt": {
+"en": "Coral has 3 books. Nori has 2 books. How many more does Coral have? Write the answer.",
+"th": "คอรัลมีหนังสือ 3 เล่ม โนริมีหนังสือ 2 เล่ม คอรัลมีมากกว่าโนริกี่เล่ม เขียนคำตอบ",
+"zh": "珊珊有3本书，诺莉有2本书。珊珊比诺莉多几本？写出答案。"
+},
+"visual": "📕📕📕 📕📕",
+"vlang": "",
+"target": "1",
+"mode": "answer",
+"script": "latin"
+},
+{
+"lv": 1,
+"src": "homework p055",
+"kind": "write",
+"prompt": {
+"en": "Pip has 5 shirts. Coral has 4 shirts. How many more does Pip have? Write the answer.",
+"th": "พิปมีเสื้อ 5 ตัว คอรัลมีเสื้อ 4 ตัว พิปมีมากกว่าคอรัลกี่ตัว เขียนคำตอบ",
+"zh": "皮普有5件衬衫，珊珊有4件衬衫。皮普比珊珊多几件？写出答案。"
+},
+"visual": "👕👕👕👕👕 👕👕👕👕",
+"vlang": "",
+"target": "1",
+"mode": "answer",
+"script": "latin"
+},
+{
+"lv": 1,
+"src": "homework p057",
+"kind": "write",
+"prompt": {
+"en": "Coral has 3 books and gets 1 more. How many books now? Write the answer.",
+"th": "คอรัลมีหนังสือ 3 เล่ม ได้มาอีก 1 เล่ม รวมมีหนังสือกี่เล่ม เขียนคำตอบ",
+"zh": "珊珊有3本书，又得到了1本。现在一共有几本书？写出答案。"
+},
+"visual": "📕📕📕 📕",
+"vlang": "",
+"target": "4",
+"mode": "answer",
+"script": "latin"
+},
+{
+"lv": 1,
+"src": "homework p001",
+"kind": "write",
+"prompt": {
+"en": "Otto has 6 star stickers. Coral has 1 star sticker. How many more does Otto have? Write the answer.",
+"th": "ออตโต้มีสติกเกอร์ดาว 6 ดวง คอรัลมีสติกเกอร์ดาว 1 ดวง ออตโต้มีมากกว่าคอรัลกี่ดวง เขียนคำตอบ",
+"zh": "奥托有6张星星贴纸，珊珊有1张星星贴纸。奥托比珊珊多几张？写出答案。"
+},
+"visual": "⭐⭐⭐⭐⭐⭐ ⭐",
+"vlang": "",
+"target": "5",
+"mode": "answer",
+"script": "latin"
+},
+{
+"lv": 1,
+"src": "homework p037",
+"kind": "write",
+"prompt": {
+"en": "Pip has 4 apples. Nori gives Pip 4 more. How many apples now? Write the answer.",
+"th": "พิปมีแอปเปิล 4 ผล โนริให้มาอีก 4 ผล รวมมีแอปเปิลกี่ผล เขียนคำตอบ",
+"zh": "皮普有4个苹果，诺莉又给了4个。现在一共有几个苹果？写出答案。"
+},
+"visual": "🍎🍎🍎🍎 🍎🍎🍎🍎",
+"vlang": "",
+"target": "8",
+"mode": "answer",
+"script": "latin"
+},
+{
+"lv": 1,
+"src": "homework p003",
+"kind": "write",
+"prompt": {
+"en": "Nori has 3 oranges. Moku has 1 orange. How many more does Nori have? Write the answer.",
+"th": "โนริมีส้ม 3 ผล โมคุมีส้ม 1 ผล โนริมีมากกว่าโมคุกี่ผล เขียนคำตอบ",
+"zh": "诺莉有3个橘子，莫库有1个橘子。诺莉比莫库多几个？写出答案。"
+},
+"visual": "🍊🍊🍊 🍊",
+"vlang": "",
+"target": "2",
+"mode": "answer",
+"script": "latin"
+},
+{
+"lv": 1,
+"src": "homework p009",
+"kind": "choice",
+"prompt": {
+"en": "Which Thai number is this?",
+"th": "ตัวเลขนี้เขียนเป็นเลขไทยอย่างไร",
+"zh": "这个数字写成泰文数字是哪个？"
+},
+"visual": "2",
+"vlang": "",
+"answer": "๒",
+"wrong": [
+"๓",
+"๕",
+"๑"
+],
+"olang": "th"
+},
+{
+"lv": 1,
+"src": "homework p009",
+"kind": "choice",
+"prompt": {
+"en": "Which Thai number is this?",
+"th": "ตัวเลขนี้เขียนเป็นเลขไทยอย่างไร",
+"zh": "这个数字写成泰文数字是哪个？"
+},
+"visual": "5",
+"vlang": "",
+"answer": "๕",
+"wrong": [
+"๖",
+"๗",
+"๓"
+],
+"olang": "th"
+},
+{
+"lv": 1,
+"src": "homework p009",
+"kind": "choice",
+"prompt": {
+"en": "Which Thai number is this?",
+"th": "ตัวเลขนี้เขียนเป็นเลขไทยอย่างไร",
+"zh": "这个数字写成泰文数字是哪个？"
+},
+"visual": "10",
+"vlang": "",
+"answer": "๑๐",
+"wrong": [
+"๙",
+"๘",
+"๗"
+],
+"olang": "th"
+},
+{
+"lv": 1,
+"src": "homework p009",
+"kind": "choice",
+"prompt": {
+"en": "Which Thai number is this?",
+"th": "ตัวเลขนี้เขียนเป็นเลขไทยอย่างไร",
+"zh": "这个数字写成泰文数字是哪个？"
+},
+"visual": "4",
+"vlang": "",
+"answer": "๔",
+"wrong": [
+"๕",
+"๓",
+"๑"
+],
+"olang": "th"
+},
+{
+"lv": 1,
+"src": "homework p009",
+"kind": "choice",
+"prompt": {
+"en": "Which Thai number is this?",
+"th": "ตัวเลขนี้เขียนเป็นเลขไทยอย่างไร",
+"zh": "这个数字写成泰文数字是哪个？"
+},
+"visual": "1",
+"vlang": "",
+"answer": "๑",
+"wrong": [
+"๒",
+"๔",
+"๓"
+],
+"olang": "th"
+},
+{
+"lv": 1,
+"src": "homework p049",
+"kind": "choice",
+"prompt": {
+"en": "Which Thai number is this?",
+"th": "ตัวเลขนี้เขียนเป็นเลขไทยอย่างไร",
+"zh": "这个数字写成泰文数字是哪个？"
+},
+"visual": "2",
+"vlang": "",
+"answer": "๒",
+"wrong": [
+"๓",
+"๔",
+"๕"
+],
+"olang": "th"
+},
+{
+"lv": 2,
+"src": "homework p009",
+"kind": "choice",
+"prompt": {
+"en": "Which Thai number is this?",
+"th": "ตัวเลขนี้เขียนเป็นเลขไทยอย่างไร",
+"zh": "这个数字写成泰文数字是哪个？"
+},
+"visual": "11",
+"vlang": "",
+"answer": "๑๑",
+"wrong": [
+"๑๒",
+"๘",
+"๑๓"
+],
+"olang": "th"
+},
+{
+"lv": 2,
+"src": "homework p009",
+"kind": "choice",
+"prompt": {
+"en": "Which Thai number is this?",
+"th": "ตัวเลขนี้เขียนเป็นเลขไทยอย่างไร",
+"zh": "这个数字写成泰文数字是哪个？"
+},
+"visual": "15",
+"vlang": "",
+"answer": "๑๕",
+"wrong": [
+"๑๖",
+"๑๗",
+"๒๕"
+],
+"olang": "th"
+},
+{
+"lv": 2,
+"src": "homework p049",
+"kind": "choice",
+"prompt": {
+"en": "Which Thai number is this?",
+"th": "ตัวเลขนี้เขียนเป็นเลขไทยอย่างไร",
+"zh": "这个数字写成泰文数字是哪个？"
+},
+"visual": "16",
+"vlang": "",
+"answer": "๑๖",
+"wrong": [
+"๑๗",
+"๒๖",
+"๑๓"
+],
+"olang": "th"
+},
+{
+"lv": 2,
+"src": "homework p049",
+"kind": "choice",
+"prompt": {
+"en": "Which Thai number is this?",
+"th": "ตัวเลขนี้เขียนเป็นเลขไทยอย่างไร",
+"zh": "这个数字写成泰文数字是哪个？"
+},
+"visual": "19",
+"vlang": "",
+"answer": "๑๙",
+"wrong": [
+"๒๐",
+"๒๑",
+"๒๒"
+],
+"olang": "th"
+},
+{
+"lv": 2,
+"src": "homework p009",
+"kind": "choice",
+"prompt": {
+"en": "Which Thai number is this?",
+"th": "ตัวเลขนี้เขียนเป็นเลขไทยอย่างไร",
+"zh": "这个数字写成泰文数字是哪个？"
+},
+"visual": "20",
+"vlang": "",
+"answer": "๒๐",
+"wrong": [
+"๒๑",
+"๑๗",
+"๑๘"
+],
+"olang": "th"
+},
+{
+"lv": 2,
+"src": "homework p009",
+"kind": "choice",
+"prompt": {
+"en": "Which Thai number is this?",
+"th": "ตัวเลขนี้เขียนเป็นเลขไทยอย่างไร",
+"zh": "这个数字写成泰文数字是哪个？"
+},
+"visual": "13",
+"vlang": "",
+"answer": "๑๓",
+"wrong": [
+"๑๔",
+"๑๐",
+"๑๕"
+],
+"olang": "th"
+},
+{
+"lv": 2,
+"src": "homework p049",
+"kind": "choice",
+"prompt": {
+"en": "Which Thai number is this?",
+"th": "ตัวเลขนี้เขียนเป็นเลขไทยอย่างไร",
+"zh": "这个数字写成泰文数字是哪个？"
+},
+"visual": "18",
+"vlang": "",
+"answer": "๑๘",
+"wrong": [
+"๑๙",
+"๘",
+"๒๐"
+],
+"olang": "th"
+},
+{
+"lv": 3,
+"src": "homework p049",
+"kind": "choice",
+"prompt": {
+"en": "Which Thai number is this?",
+"th": "ตัวเลขนี้เขียนเป็นเลขไทยอย่างไร",
+"zh": "这个数字写成泰文数字是哪个？"
+},
+"visual": "33",
+"vlang": "",
+"answer": "๓๓",
+"wrong": [
+"๓๔",
+"๓๒",
+"๓๐"
+],
+"olang": "th"
+},
+{
+"lv": 3,
+"src": "homework p009",
+"kind": "choice",
+"prompt": {
+"en": "Which Thai number is this?",
+"th": "ตัวเลขนี้เขียนเป็นเลขไทยอย่างไร",
+"zh": "这个数字写成泰文数字是哪个？"
+},
+"visual": "39",
+"vlang": "",
+"answer": "๓๙",
+"wrong": [
+"๔๐",
+"๓๘",
+"๒๙"
+],
+"olang": "th"
+},
+{
+"lv": 3,
+"src": "homework p049",
+"kind": "choice",
+"prompt": {
+"en": "Which Thai number is this?",
+"th": "ตัวเลขนี้เขียนเป็นเลขไทยอย่างไร",
+"zh": "这个数字写成泰文数字是哪个？"
+},
+"visual": "33",
+"vlang": "",
+"answer": "๓๓",
+"wrong": [
+"๓๔",
+"๓๐",
+"๔๓"
+],
+"olang": "th"
+},
+{
+"lv": 3,
+"src": "homework p009",
+"kind": "choice",
+"prompt": {
+"en": "Which Thai number is this?",
+"th": "ตัวเลขนี้เขียนเป็นเลขไทยอย่างไร",
+"zh": "这个数字写成泰文数字是哪个？"
+},
+"visual": "49",
+"vlang": "",
+"answer": "๔๙",
+"wrong": [
+"๕๐",
+"๔๖",
+"๔๗"
+],
+"olang": "th"
+},
+{
+"lv": 3,
+"src": "homework p009",
+"kind": "choice",
+"prompt": {
+"en": "Which Thai number is this?",
+"th": "ตัวเลขนี้เขียนเป็นเลขไทยอย่างไร",
+"zh": "这个数字写成泰文数字是哪个？"
+},
+"visual": "31",
+"vlang": "",
+"answer": "๓๑",
+"wrong": [
+"๑๓",
+"๓๐",
+"๒๘"
+],
+"olang": "th"
+},
+{
+"lv": 3,
+"src": "homework p049",
+"kind": "choice",
+"prompt": {
+"en": "Which Thai number is this?",
+"th": "ตัวเลขนี้เขียนเป็นเลขไทยอย่างไร",
+"zh": "这个数字写成泰文数字是哪个？"
+},
+"visual": "27",
+"vlang": "",
+"answer": "๒๗",
+"wrong": [
+"๒๘",
+"๒๙",
+"๒๔"
+],
+"olang": "th"
+},
+{
+"lv": 3,
+"src": "homework p009",
+"kind": "choice",
+"prompt": {
+"en": "Which Thai number is this?",
+"th": "ตัวเลขนี้เขียนเป็นเลขไทยอย่างไร",
+"zh": "这个数字写成泰文数字是哪个？"
+},
+"visual": "23",
+"vlang": "",
+"answer": "๒๓",
+"wrong": [
+"๓๒",
+"๓๓",
+"๒๖"
+],
+"olang": "th"
+},
+{
+"lv": 1,
+"src": "homework p029",
+"kind": "choice",
+"prompt": {
+"en": "Which number is this Thai number?",
+"th": "เลขไทยนี้คือเลขอะไร",
+"zh": "这个泰文数字是几？"
+},
+"visual": "๙",
+"vlang": "th",
+"answer": "9",
+"wrong": [
+"10",
+"8",
+"7"
+]
+},
+{
+"lv": 1,
+"src": "homework p029",
+"kind": "choice",
+"prompt": {
+"en": "Which number is this Thai number?",
+"th": "เลขไทยนี้คือเลขอะไร",
+"zh": "这个泰文数字是几？"
+},
+"visual": "๗",
+"vlang": "th",
+"answer": "7",
+"wrong": [
+"8",
+"6",
+"4"
+]
+},
+{
+"lv": 1,
+"src": "homework p029",
+"kind": "choice",
+"prompt": {
+"en": "Which number is this Thai number?",
+"th": "เลขไทยนี้คือเลขอะไร",
+"zh": "这个泰文数字是几？"
+},
+"visual": "๑๐",
+"vlang": "th",
+"answer": "10",
+"wrong": [
+"9",
+"8",
+"7"
+]
+},
+{
+"lv": 1,
+"src": "homework p029",
+"kind": "choice",
+"prompt": {
+"en": "Which number is this Thai number?",
+"th": "เลขไทยนี้คือเลขอะไร",
+"zh": "这个泰文数字是几？"
+},
+"visual": "๔",
+"vlang": "th",
+"answer": "4",
+"wrong": [
+"5",
+"3",
+"2"
+]
+},
+{
+"lv": 1,
+"src": "homework p029",
+"kind": "choice",
+"prompt": {
+"en": "Which number is this Thai number?",
+"th": "เลขไทยนี้คือเลขอะไร",
+"zh": "这个泰文数字是几？"
+},
+"visual": "๓",
+"vlang": "th",
+"answer": "3",
+"wrong": [
+"4",
+"5",
+"6"
+]
+},
+{
+"lv": 1,
+"src": "homework p029",
+"kind": "choice",
+"prompt": {
+"en": "Which number is this Thai number?",
+"th": "เลขไทยนี้คือเลขอะไร",
+"zh": "这个泰文数字是几？"
+},
+"visual": "๒",
+"vlang": "th",
+"answer": "2",
+"wrong": [
+"3",
+"1",
+"5"
+]
+},
+{
+"lv": 2,
+"src": "homework p029",
+"kind": "choice",
+"prompt": {
+"en": "Which number is this Thai number?",
+"th": "เลขไทยนี้คือเลขอะไร",
+"zh": "这个泰文数字是几？"
+},
+"visual": "๑๗",
+"vlang": "th",
+"answer": "17",
+"wrong": [
+"18",
+"7",
+"27"
+]
+},
+{
+"lv": 2,
+"src": "homework p029",
+"kind": "choice",
+"prompt": {
+"en": "Which number is this Thai number?",
+"th": "เลขไทยนี้คือเลขอะไร",
+"zh": "这个泰文数字是几？"
+},
+"visual": "๑๑",
+"vlang": "th",
+"answer": "11",
+"wrong": [
+"12",
+"10",
+"9"
+]
+},
+{
+"lv": 2,
+"src": "homework p029",
+"kind": "choice",
+"prompt": {
+"en": "Which number is this Thai number?",
+"th": "เลขไทยนี้คือเลขอะไร",
+"zh": "这个泰文数字是几？"
+},
+"visual": "๑๙",
+"vlang": "th",
+"answer": "19",
+"wrong": [
+"20",
+"21",
+"17"
+]
+},
+{
+"lv": 2,
+"src": "homework p029",
+"kind": "choice",
+"prompt": {
+"en": "Which number is this Thai number?",
+"th": "เลขไทยนี้คือเลขอะไร",
+"zh": "这个泰文数字是几？"
+},
+"visual": "๑๑",
+"vlang": "th",
+"answer": "11",
+"wrong": [
+"12",
+"8",
+"21"
+]
+},
+{
+"lv": 2,
+"src": "homework p029",
+"kind": "choice",
+"prompt": {
+"en": "Which number is this Thai number?",
+"th": "เลขไทยนี้คือเลขอะไร",
+"zh": "这个泰文数字是几？"
+},
+"visual": "๑๘",
+"vlang": "th",
+"answer": "18",
+"wrong": [
+"19",
+"28",
+"17"
+]
+},
+{
+"lv": 2,
+"src": "homework p029",
+"kind": "choice",
+"prompt": {
+"en": "Which number is this Thai number?",
+"th": "เลขไทยนี้คือเลขอะไร",
+"zh": "这个泰文数字是几？"
+},
+"visual": "๑๒",
+"vlang": "th",
+"answer": "12",
+"wrong": [
+"21",
+"10",
+"11"
+]
+},
+{
+"lv": 2,
+"src": "homework p029",
+"kind": "choice",
+"prompt": {
+"en": "Which number is this Thai number?",
+"th": "เลขไทยนี้คือเลขอะไร",
+"zh": "这个泰文数字是几？"
+},
+"visual": "๑๔",
+"vlang": "th",
+"answer": "14",
+"wrong": [
+"15",
+"12",
+"11"
+]
+},
+{
+"lv": 3,
+"src": "homework p029",
+"kind": "choice",
+"prompt": {
+"en": "Which number is this Thai number?",
+"th": "เลขไทยนี้คือเลขอะไร",
+"zh": "这个泰文数字是几？"
+},
+"visual": "๒๔",
+"vlang": "th",
+"answer": "24",
+"wrong": [
+"42",
+"21",
+"23"
+]
+},
+{
+"lv": 3,
+"src": "homework p029",
+"kind": "choice",
+"prompt": {
+"en": "Which number is this Thai number?",
+"th": "เลขไทยนี้คือเลขอะไร",
+"zh": "这个泰文数字是几？"
+},
+"visual": "๓๖",
+"vlang": "th",
+"answer": "36",
+"wrong": [
+"37",
+"35",
+"34"
+]
+},
+{
+"lv": 3,
+"src": "homework p029",
+"kind": "choice",
+"prompt": {
+"en": "Which number is this Thai number?",
+"th": "เลขไทยนี้คือเลขอะไร",
+"zh": "这个泰文数字是几？"
+},
+"visual": "๒๒",
+"vlang": "th",
+"answer": "22",
+"wrong": [
+"23",
+"19",
+"25"
+]
+},
+{
+"lv": 3,
+"src": "homework p029",
+"kind": "choice",
+"prompt": {
+"en": "Which number is this Thai number?",
+"th": "เลขไทยนี้คือเลขอะไร",
+"zh": "这个泰文数字是几？"
+},
+"visual": "๔๐",
+"vlang": "th",
+"answer": "40",
+"wrong": [
+"41",
+"50",
+"43"
+]
+},
+{
+"lv": 3,
+"src": "homework p029",
+"kind": "choice",
+"prompt": {
+"en": "Which number is this Thai number?",
+"th": "เลขไทยนี้คือเลขอะไร",
+"zh": "这个泰文数字是几？"
+},
+"visual": "๔๕",
+"vlang": "th",
+"answer": "45",
+"wrong": [
+"54",
+"44",
+"42"
+]
+},
+{
+"lv": 3,
+"src": "homework p029",
+"kind": "choice",
+"prompt": {
+"en": "Which number is this Thai number?",
+"th": "เลขไทยนี้คือเลขอะไร",
+"zh": "这个泰文数字是几？"
+},
+"visual": "๔๑",
+"vlang": "th",
+"answer": "41",
+"wrong": [
+"14",
+"31",
+"44"
+]
+},
+{
+"lv": 3,
+"src": "homework p029",
+"kind": "choice",
+"prompt": {
+"en": "Which number is this Thai number?",
+"th": "เลขไทยนี้คือเลขอะไร",
+"zh": "这个泰文数字是几？"
+},
+"visual": "๓๖",
+"vlang": "th",
+"answer": "36",
+"wrong": [
+"37",
+"33",
+"39"
+]
+},
+{
+"lv": 1,
+"src": "homework p051",
+"kind": "choice",
+"prompt": {
+"en": "Which Thai word says this number?",
+"th": "ตัวเลขนี้อ่านว่าอะไร",
+"zh": "这个数字用泰语怎么读？"
+},
+"visual": "5",
+"vlang": "",
+"answer": "ห้า",
+"wrong": [
+"หก",
+"เจ็ด",
+"สาม"
+],
+"olang": "th"
+},
+{
+"lv": 1,
+"src": "homework p051",
+"kind": "choice",
+"prompt": {
+"en": "Which Thai word says this number?",
+"th": "ตัวเลขนี้อ่านว่าอะไร",
+"zh": "这个数字用泰语怎么读？"
+},
+"visual": "1",
+"vlang": "",
+"answer": "หนึ่ง",
+"wrong": [
+"สอง",
+"สี่",
+"สาม"
+],
+"olang": "th"
+},
+{
+"lv": 1,
+"src": "homework p051",
+"kind": "choice",
+"prompt": {
+"en": "Which Thai word says this number?",
+"th": "ตัวเลขนี้อ่านว่าอะไร",
+"zh": "这个数字用泰语怎么读？"
+},
+"visual": "6",
+"vlang": "",
+"answer": "หก",
+"wrong": [
+"เจ็ด",
+"สาม",
+"แปด"
+],
+"olang": "th"
+},
+{
+"lv": 1,
+"src": "homework p007",
+"kind": "choice",
+"prompt": {
+"en": "Which Thai word says this number?",
+"th": "ตัวเลขนี้อ่านว่าอะไร",
+"zh": "这个数字用泰语怎么读？"
+},
+"visual": "8",
+"vlang": "",
+"answer": "แปด",
+"wrong": [
+"เก้า",
+"หก",
+"ห้า"
+],
+"olang": "th"
+},
+{
+"lv": 1,
+"src": "homework p051",
+"kind": "choice",
+"prompt": {
+"en": "Which Thai word says this number?",
+"th": "ตัวเลขนี้อ่านว่าอะไร",
+"zh": "这个数字用泰语怎么读？"
+},
+"visual": "7",
+"vlang": "",
+"answer": "เจ็ด",
+"wrong": [
+"แปด",
+"หก",
+"เก้า"
+],
+"olang": "th"
+},
+{
+"lv": 1,
+"src": "homework p051",
+"kind": "choice",
+"prompt": {
+"en": "Which Thai word says this number?",
+"th": "ตัวเลขนี้อ่านว่าอะไร",
+"zh": "这个数字用泰语怎么读？"
+},
+"visual": "7",
+"vlang": "",
+"answer": "เจ็ด",
+"wrong": [
+"แปด",
+"หก",
+"สี่"
+],
+"olang": "th"
+},
+{
+"lv": 1,
+"src": "homework p007",
+"kind": "choice",
+"prompt": {
+"en": "Which Thai word says this number?",
+"th": "ตัวเลขนี้อ่านว่าอะไร",
+"zh": "这个数字用泰语怎么读？"
+},
+"visual": "10",
+"vlang": "",
+"answer": "สิบ",
+"wrong": [
+"เก้า",
+"เจ็ด",
+"แปด"
+],
+"olang": "th"
+},
+{
+"lv": 2,
+"src": "homework p051",
+"kind": "choice",
+"prompt": {
+"en": "Which Thai word says this number?",
+"th": "ตัวเลขนี้อ่านว่าอะไร",
+"zh": "这个数字用泰语怎么读？"
+},
+"visual": "12",
+"vlang": "",
+"answer": "สิบสอง",
+"wrong": [
+"ยี่สิบเอ็ด",
+"สิบ",
+"ยี่สิบสอง"
+],
+"olang": "th"
+},
+{
+"lv": 2,
+"src": "homework p051",
+"kind": "choice",
+"prompt": {
+"en": "Which Thai word says this number?",
+"th": "ตัวเลขนี้อ่านว่าอะไร",
+"zh": "这个数字用泰语怎么读？"
+},
+"visual": "16",
+"vlang": "",
+"answer": "สิบหก",
+"wrong": [
+"สิบเจ็ด",
+"ยี่สิบหก",
+"สิบห้า"
+],
+"olang": "th"
+},
+{
+"lv": 2,
+"src": "homework p007",
+"kind": "choice",
+"prompt": {
+"en": "Which Thai word says this number?",
+"th": "ตัวเลขนี้อ่านว่าอะไร",
+"zh": "这个数字用泰语怎么读？"
+},
+"visual": "16",
+"vlang": "",
+"answer": "สิบหก",
+"wrong": [
+"สิบเจ็ด",
+"ยี่สิบหก",
+"สิบสี่"
+],
+"olang": "th"
+},
+{
+"lv": 2,
+"src": "homework p007",
+"kind": "choice",
+"prompt": {
+"en": "Which Thai word says this number?",
+"th": "ตัวเลขนี้อ่านว่าอะไร",
+"zh": "这个数字用泰语怎么读？"
+},
+"visual": "14",
+"vlang": "",
+"answer": "สิบสี่",
+"wrong": [
+"สิบห้า",
+"สิบสอง",
+"สิบสาม"
+],
+"olang": "th"
+},
+{
+"lv": 2,
+"src": "homework p007",
+"kind": "choice",
+"prompt": {
+"en": "Which Thai word says this number?",
+"th": "ตัวเลขนี้อ่านว่าอะไร",
+"zh": "这个数字用泰语怎么读？"
+},
+"visual": "18",
+"vlang": "",
+"answer": "สิบแปด",
+"wrong": [
+"สิบเก้า",
+"สิบหก",
+"สิบห้า"
+],
+"olang": "th"
+},
+{
+"lv": 2,
+"src": "homework p051",
+"kind": "choice",
+"prompt": {
+"en": "Which Thai word says this number?",
+"th": "ตัวเลขนี้อ่านว่าอะไร",
+"zh": "这个数字用泰语怎么读？"
+},
+"visual": "12",
+"vlang": "",
+"answer": "สิบสอง",
+"wrong": [
+"ยี่สิบเอ็ด",
+"สิบห้า",
+"เก้า"
+],
+"olang": "th"
+},
+{
+"lv": 2,
+"src": "homework p051",
+"kind": "choice",
+"prompt": {
+"en": "Which Thai word says this number?",
+"th": "ตัวเลขนี้อ่านว่าอะไร",
+"zh": "这个数字用泰语怎么读？"
+},
+"visual": "17",
+"vlang": "",
+"answer": "สิบเจ็ด",
+"wrong": [
+"สิบแปด",
+"ยี่สิบ",
+"ยี่สิบเจ็ด"
+],
+"olang": "th"
+},
+{
+"lv": 3,
+"src": "homework p051",
+"kind": "choice",
+"prompt": {
+"en": "Which Thai word says this number?",
+"th": "ตัวเลขนี้อ่านว่าอะไร",
+"zh": "这个数字用泰语怎么读？"
+},
+"visual": "45",
+"vlang": "",
+"answer": "สี่สิบห้า",
+"wrong": [
+"ห้าสิบสี่",
+"สี่สิบหก",
+"สี่สิบแปด"
+],
+"olang": "th"
+},
+{
+"lv": 3,
+"src": "homework p007",
+"kind": "choice",
+"prompt": {
+"en": "Which Thai word says this number?",
+"th": "ตัวเลขนี้อ่านว่าอะไร",
+"zh": "这个数字用泰语怎么读？"
+},
+"visual": "44",
+"vlang": "",
+"answer": "สี่สิบสี่",
+"wrong": [
+"สี่สิบห้า",
+"สี่สิบเอ็ด",
+"ห้าสิบสี่"
+],
+"olang": "th"
+},
+{
+"lv": 3,
+"src": "homework p007",
+"kind": "choice",
+"prompt": {
+"en": "Which Thai word says this number?",
+"th": "ตัวเลขนี้อ่านว่าอะไร",
+"zh": "这个数字用泰语怎么读？"
+},
+"visual": "28",
+"vlang": "",
+"answer": "ยี่สิบแปด",
+"wrong": [
+"ยี่สิบเก้า",
+"สิบแปด",
+"ยี่สิบห้า"
+],
+"olang": "th"
+},
+{
+"lv": 3,
+"src": "homework p007",
+"kind": "choice",
+"prompt": {
+"en": "Which Thai word says this number?",
+"th": "ตัวเลขนี้อ่านว่าอะไร",
+"zh": "这个数字用泰语怎么读？"
+},
+"visual": "49",
+"vlang": "",
+"answer": "สี่สิบเก้า",
+"wrong": [
+"ห้าสิบ",
+"สามสิบเก้า",
+"สี่สิบหก"
+],
+"olang": "th"
+},
+{
+"lv": 3,
+"src": "homework p007",
+"kind": "choice",
+"prompt": {
+"en": "Which Thai word says this number?",
+"th": "ตัวเลขนี้อ่านว่าอะไร",
+"zh": "这个数字用泰语怎么读？"
+},
+"visual": "36",
+"vlang": "",
+"answer": "สามสิบหก",
+"wrong": [
+"สามสิบเจ็ด",
+"สามสิบสาม",
+"สามสิบห้า"
+],
+"olang": "th"
+},
+{
+"lv": 3,
+"src": "homework p051",
+"kind": "choice",
+"prompt": {
+"en": "Which Thai word says this number?",
+"th": "ตัวเลขนี้อ่านว่าอะไร",
+"zh": "这个数字用泰语怎么读？"
+},
+"visual": "37",
+"vlang": "",
+"answer": "สามสิบเจ็ด",
+"wrong": [
+"สามสิบแปด",
+"สามสิบสี่",
+"สี่สิบเจ็ด"
+],
+"olang": "th"
+},
+{
+"lv": 3,
+"src": "homework p007",
+"kind": "choice",
+"prompt": {
+"en": "Which Thai word says this number?",
+"th": "ตัวเลขนี้อ่านว่าอะไร",
+"zh": "这个数字用泰语怎么读？"
+},
+"visual": "24",
+"vlang": "",
+"answer": "ยี่สิบสี่",
+"wrong": [
+"สี่สิบสอง",
+"ยี่สิบเอ็ด",
+"สามสิบสี่"
+],
+"olang": "th"
+},
+{
+"lv": 3,
+"src": "homework p051",
+"kind": "choice",
+"prompt": {
+"en": "Which Thai word says this number?",
+"th": "ตัวเลขนี้อ่านว่าอะไร",
+"zh": "这个数字用泰语怎么读？"
+},
+"visual": "50",
+"vlang": "",
+"answer": "ห้าสิบ",
+"wrong": [
+"ห้าสิบเอ็ด",
+"สี่สิบเก้า",
+"ห้าสิบสาม"
+],
+"olang": "th"
+},
+{
+"lv": 1,
+"src": "homework p007",
+"kind": "choice",
+"prompt": {
+"en": "Which number is this Thai word?",
+"th": "คำนี้คือตัวเลขอะไร",
+"zh": "这个泰语词是数字几？"
+},
+"visual": "ห้า",
+"vlang": "th",
+"answer": "5",
+"wrong": [
+"6",
+"8",
+"2"
+]
+},
+{
+"lv": 1,
+"src": "homework p115",
+"kind": "choice",
+"prompt": {
+"en": "Which number is this Thai word?",
+"th": "คำนี้คือตัวเลขอะไร",
+"zh": "这个泰语词是数字几？"
+},
+"visual": "แปด",
+"vlang": "th",
+"answer": "8",
+"wrong": [
+"9",
+"5",
+"10"
+]
+},
+{
+"lv": 1,
+"src": "homework p095",
+"kind": "choice",
+"prompt": {
+"en": "Which number is this Thai word?",
+"th": "คำนี้คือตัวเลขอะไร",
+"zh": "这个泰语词是数字几？"
+},
+"visual": "สาม",
+"vlang": "th",
+"answer": "3",
+"wrong": [
+"4",
+"6",
+"1"
+]
+},
+{
+"lv": 1,
+"src": "homework p007",
+"kind": "choice",
+"prompt": {
+"en": "Which number is this Thai word?",
+"th": "คำนี้คือตัวเลขอะไร",
+"zh": "这个泰语词是数字几？"
+},
+"visual": "แปด",
+"vlang": "th",
+"answer": "8",
+"wrong": [
+"9",
+"6",
+"10"
+]
+},
+{
+"lv": 1,
+"src": "homework p095",
+"kind": "choice",
+"prompt": {
+"en": "Which number is this Thai word?",
+"th": "คำนี้คือตัวเลขอะไร",
+"zh": "这个泰语词是数字几？"
+},
+"visual": "เจ็ด",
+"vlang": "th",
+"answer": "7",
+"wrong": [
+"8",
+"10",
+"5"
+]
+},
+{
+"lv": 1,
+"src": "homework p007",
+"kind": "choice",
+"prompt": {
+"en": "Which number is this Thai word?",
+"th": "คำนี้คือตัวเลขอะไร",
+"zh": "这个泰语词是数字几？"
+},
+"visual": "สิบ",
+"vlang": "th",
+"answer": "10",
+"wrong": [
+"9",
+"7",
+"8"
+]
+},
+{
+"lv": 1,
+"src": "homework p115",
+"kind": "choice",
+"prompt": {
+"en": "Which number is this Thai word?",
+"th": "คำนี้คือตัวเลขอะไร",
+"zh": "这个泰语词是数字几？"
+},
+"visual": "สอง",
+"vlang": "th",
+"answer": "2",
+"wrong": [
+"3",
+"1",
+"5"
+]
+},
+{
+"lv": 2,
+"src": "homework p007",
+"kind": "choice",
+"prompt": {
+"en": "Which number is this Thai word?",
+"th": "คำนี้คือตัวเลขอะไร",
+"zh": "这个泰语词是数字几？"
+},
+"visual": "สิบแปด",
+"vlang": "th",
+"answer": "18",
+"wrong": [
+"19",
+"16",
+"21"
+]
+},
+{
+"lv": 2,
+"src": "homework p007",
+"kind": "choice",
+"prompt": {
+"en": "Which number is this Thai word?",
+"th": "คำนี้คือตัวเลขอะไร",
+"zh": "这个泰语词是数字几？"
+},
+"visual": "สิบสาม",
+"vlang": "th",
+"answer": "13",
+"wrong": [
+"14",
+"10",
+"15"
+]
+},
+{
+"lv": 2,
+"src": "homework p095",
+"kind": "choice",
+"prompt": {
+"en": "Which number is this Thai word?",
+"th": "คำนี้คือตัวเลขอะไร",
+"zh": "这个泰语词是数字几？"
+},
+"visual": "สิบห้า",
+"vlang": "th",
+"answer": "15",
+"wrong": [
+"16",
+"25",
+"13"
+]
+},
+{
+"lv": 2,
+"src": "homework p007",
+"kind": "choice",
+"prompt": {
+"en": "Which number is this Thai word?",
+"th": "คำนี้คือตัวเลขอะไร",
+"zh": "这个泰语词是数字几？"
+},
+"visual": "สิบเอ็ด",
+"vlang": "th",
+"answer": "11",
+"wrong": [
+"12",
+"14",
+"8"
+]
+},
+{
+"lv": 2,
+"src": "homework p007",
+"kind": "choice",
+"prompt": {
+"en": "Which number is this Thai word?",
+"th": "คำนี้คือตัวเลขอะไร",
+"zh": "这个泰语词是数字几？"
+},
+"visual": "สิบเอ็ด",
+"vlang": "th",
+"answer": "11",
+"wrong": [
+"12",
+"21",
+"13"
+]
+},
+{
+"lv": 2,
+"src": "homework p007",
+"kind": "choice",
+"prompt": {
+"en": "Which number is this Thai word?",
+"th": "คำนี้คือตัวเลขอะไร",
+"zh": "这个泰语词是数字几？"
+},
+"visual": "สิบเจ็ด",
+"vlang": "th",
+"answer": "17",
+"wrong": [
+"18",
+"14",
+"27"
+]
+},
+{
+"lv": 2,
+"src": "homework p095",
+"kind": "choice",
+"prompt": {
+"en": "Which number is this Thai word?",
+"th": "คำนี้คือตัวเลขอะไร",
+"zh": "这个泰语词是数字几？"
+},
+"visual": "สิบสาม",
+"vlang": "th",
+"answer": "13",
+"wrong": [
+"14",
+"10",
+"11"
+]
+},
+{
+"lv": 3,
+"src": "homework p115",
+"kind": "choice",
+"prompt": {
+"en": "Which number is this Thai word?",
+"th": "คำนี้คือตัวเลขอะไร",
+"zh": "这个泰语词是数字几？"
+},
+"visual": "สามสิบสาม",
+"vlang": "th",
+"answer": "33",
+"wrong": [
+"34",
+"35",
+"36"
+]
+},
+{
+"lv": 3,
+"src": "homework p095",
+"kind": "choice",
+"prompt": {
+"en": "Which number is this Thai word?",
+"th": "คำนี้คือตัวเลขอะไร",
+"zh": "这个泰语词是数字几？"
+},
+"visual": "ห้าสิบ",
+"vlang": "th",
+"answer": "50",
+"wrong": [
+"51",
+"40",
+"48"
+]
+},
+{
+"lv": 3,
+"src": "homework p115",
+"kind": "choice",
+"prompt": {
+"en": "Which number is this Thai word?",
+"th": "คำนี้คือตัวเลขอะไร",
+"zh": "这个泰语词是数字几？"
+},
+"visual": "สามสิบห้า",
+"vlang": "th",
+"answer": "35",
+"wrong": [
+"53",
+"25",
+"33"
+]
+},
+{
+"lv": 3,
+"src": "homework p007",
+"kind": "choice",
+"prompt": {
+"en": "Which number is this Thai word?",
+"th": "คำนี้คือตัวเลขอะไร",
+"zh": "这个泰语词是数字几？"
+},
+"visual": "ห้าสิบ",
+"vlang": "th",
+"answer": "50",
+"wrong": [
+"51",
+"60",
+"52"
+]
+},
+{
+"lv": 3,
+"src": "homework p007",
+"kind": "choice",
+"prompt": {
+"en": "Which number is this Thai word?",
+"th": "คำนี้คือตัวเลขอะไร",
+"zh": "这个泰语词是数字几？"
+},
+"visual": "ยี่สิบหก",
+"vlang": "th",
+"answer": "26",
+"wrong": [
+"27",
+"28",
+"25"
+]
+},
+{
+"lv": 3,
+"src": "homework p115",
+"kind": "choice",
+"prompt": {
+"en": "Which number is this Thai word?",
+"th": "คำนี้คือตัวเลขอะไร",
+"zh": "这个泰语词是数字几？"
+},
+"visual": "สี่สิบหก",
+"vlang": "th",
+"answer": "46",
+"wrong": [
+"47",
+"48",
+"44"
+]
+},
+{
+"lv": 3,
+"src": "homework p095",
+"kind": "choice",
+"prompt": {
+"en": "Which number is this Thai word?",
+"th": "คำนี้คือตัวเลขอะไร",
+"zh": "这个泰语词是数字几？"
+},
+"visual": "สี่สิบสาม",
+"vlang": "th",
+"answer": "43",
+"wrong": [
+"34",
+"41",
+"46"
+]
+},
+{
+"lv": 3,
+"src": "homework p095",
+"kind": "choice",
+"prompt": {
+"en": "Which number is this Thai word?",
+"th": "คำนี้คือตัวเลขอะไร",
+"zh": "这个泰语词是数字几？"
+},
+"visual": "ยี่สิบหก",
+"vlang": "th",
+"answer": "26",
+"wrong": [
+"27",
+"25",
+"29"
+]
+},
+{
+"lv": 2,
+"src": "homework p115",
+"kind": "choice",
+"prompt": {
+"en": "Which Thai number matches this word?",
+"th": "คำนี้เขียนเป็นเลขไทยอย่างไร",
+"zh": "这个泰语词是哪个泰文数字？"
+},
+"visual": "สิบห้า",
+"vlang": "th",
+"answer": "๑๕",
+"wrong": [
+"๑๖",
+"๑๘",
+"๑๓"
+],
+"olang": "th"
+},
+{
+"lv": 2,
+"src": "homework p115",
+"kind": "choice",
+"prompt": {
+"en": "Which Thai number matches this word?",
+"th": "คำนี้เขียนเป็นเลขไทยอย่างไร",
+"zh": "这个泰语词是哪个泰文数字？"
+},
+"visual": "สิบสาม",
+"vlang": "th",
+"answer": "๑๓",
+"wrong": [
+"๑๔",
+"๑๐",
+"๑๖"
+],
+"olang": "th"
+},
+{
+"lv": 2,
+"src": "homework p115",
+"kind": "choice",
+"prompt": {
+"en": "Which Thai number matches this word?",
+"th": "คำนี้เขียนเป็นเลขไทยอย่างไร",
+"zh": "这个泰语词是哪个泰文数字？"
+},
+"visual": "สิบแปด",
+"vlang": "th",
+"answer": "๑๘",
+"wrong": [
+"๑๙",
+"๑๗",
+"๒๐"
+],
+"olang": "th"
+},
+{
+"lv": 2,
+"src": "homework p115",
+"kind": "choice",
+"prompt": {
+"en": "Which Thai number matches this word?",
+"th": "คำนี้เขียนเป็นเลขไทยอย่างไร",
+"zh": "这个泰语词是哪个泰文数字？"
+},
+"visual": "สิบหก",
+"vlang": "th",
+"answer": "๑๖",
+"wrong": [
+"๑๗",
+"๑๙",
+"๖"
+],
+"olang": "th"
+},
+{
+"lv": 3,
+"src": "homework p115",
+"kind": "choice",
+"prompt": {
+"en": "Which Thai number matches this word?",
+"th": "คำนี้เขียนเป็นเลขไทยอย่างไร",
+"zh": "这个泰语词是哪个泰文数字？"
+},
+"visual": "สามสิบสี่",
+"vlang": "th",
+"answer": "๓๔",
+"wrong": [
+"๔๓",
+"๒๔",
+"๓๒"
+],
+"olang": "th"
+},
+{
+"lv": 3,
+"src": "homework p115",
+"kind": "choice",
+"prompt": {
+"en": "Which Thai number matches this word?",
+"th": "คำนี้เขียนเป็นเลขไทยอย่างไร",
+"zh": "这个泰语词是哪个泰文数字？"
+},
+"visual": "สี่สิบเอ็ด",
+"vlang": "th",
+"answer": "๔๑",
+"wrong": [
+"๑๔",
+"๓๑",
+"๔๐"
+],
+"olang": "th"
+},
+{
+"lv": 3,
+"src": "homework p115",
+"kind": "choice",
+"prompt": {
+"en": "Which Thai number matches this word?",
+"th": "คำนี้เขียนเป็นเลขไทยอย่างไร",
+"zh": "这个泰语词是哪个泰文数字？"
+},
+"visual": "สี่สิบแปด",
+"vlang": "th",
+"answer": "๔๘",
+"wrong": [
+"๔๙",
+"๕๐",
+"๓๘"
+],
+"olang": "th"
+},
+{
+"lv": 3,
+"src": "homework p115",
+"kind": "choice",
+"prompt": {
+"en": "Which Thai number matches this word?",
+"th": "คำนี้เขียนเป็นเลขไทยอย่างไร",
+"zh": "这个泰语词是哪个泰文数字？"
+},
+"visual": "ยี่สิบเจ็ด",
+"vlang": "th",
+"answer": "๒๗",
+"wrong": [
+"๒๘",
+"๒๕",
+"๓๐"
+],
+"olang": "th"
+},
+{
+"lv": 3,
+"src": "homework p115",
+"kind": "choice",
+"prompt": {
+"en": "Which Thai number matches this word?",
+"th": "คำนี้เขียนเป็นเลขไทยอย่างไร",
+"zh": "这个泰语词是哪个泰文数字？"
+},
+"visual": "ยี่สิบเก้า",
+"vlang": "th",
+"answer": "๒๙",
+"wrong": [
+"๓๐",
+"๒๘",
+"๓๒"
+],
+"olang": "th"
+},
+{
+"lv": 2,
+"src": "homework p045",
+"kind": "choice",
+"prompt": {
+"en": "Which one is the biggest number?",
+"th": "จำนวนไหนมากที่สุด",
+"zh": "哪个数最大？"
+},
+"visual": "",
+"vlang": "",
+"answer": "๑๓",
+"wrong": [
+"แปด",
+"10"
+],
+"olang": "th"
+},
+{
+"lv": 2,
+"src": "homework p027",
+"kind": "choice",
+"prompt": {
+"en": "Which one is the biggest number?",
+"th": "จำนวนไหนมากที่สุด",
+"zh": "哪个数最大？"
+},
+"visual": "",
+"vlang": "",
+"answer": "13",
+"wrong": [
+"๑๐",
+"เก้า"
+],
+"olang": "th"
+},
+{
+"lv": 2,
+"src": "homework p101",
+"kind": "choice",
+"prompt": {
+"en": "Which one is the biggest number?",
+"th": "จำนวนไหนมากที่สุด",
+"zh": "哪个数最大？"
+},
+"visual": "",
+"vlang": "",
+"answer": "๑๓",
+"wrong": [
+"เก้า",
+"6"
+],
+"olang": "th"
+},
+{
+"lv": 2,
+"src": "homework p103",
+"kind": "choice",
+"prompt": {
+"en": "Which one is the biggest number?",
+"th": "จำนวนไหนมากที่สุด",
+"zh": "哪个数最大？"
+},
+"visual": "",
+"vlang": "",
+"answer": "สิบสอง",
+"wrong": [
+"๗",
+"11"
+],
+"olang": "th"
+},
+{
+"lv": 2,
+"src": "homework p045",
+"kind": "choice",
+"prompt": {
+"en": "Which one is the biggest number?",
+"th": "จำนวนไหนมากที่สุด",
+"zh": "哪个数最大？"
+},
+"visual": "",
+"vlang": "",
+"answer": "16",
+"wrong": [
+"สิบสี่",
+"๑๓"
+],
+"olang": "th"
+},
+{
+"lv": 2,
+"src": "homework p027",
+"kind": "choice",
+"prompt": {
+"en": "Which one is the biggest number?",
+"th": "จำนวนไหนมากที่สุด",
+"zh": "哪个数最大？"
+},
+"visual": "",
+"vlang": "",
+"answer": "12",
+"wrong": [
+"๙",
+"เจ็ด"
+],
+"olang": "th"
+},
+{
+"lv": 2,
+"src": "homework p101",
+"kind": "choice",
+"prompt": {
+"en": "Which one is the smallest number?",
+"th": "จำนวนไหนน้อยที่สุด",
+"zh": "哪个数最小？"
+},
+"visual": "",
+"vlang": "",
+"answer": "16",
+"wrong": [
+"สิบเก้า",
+"๑๗"
+],
+"olang": "th"
+},
+{
+"lv": 2,
+"src": "homework p027",
+"kind": "choice",
+"prompt": {
+"en": "Which one is the smallest number?",
+"th": "จำนวนไหนน้อยที่สุด",
+"zh": "哪个数最小？"
+},
+"visual": "",
+"vlang": "",
+"answer": "เก้า",
+"wrong": [
+"12",
+"๑๗"
+],
+"olang": "th"
+},
+{
+"lv": 2,
+"src": "homework p045",
+"kind": "choice",
+"prompt": {
+"en": "Which one is the smallest number?",
+"th": "จำนวนไหนน้อยที่สุด",
+"zh": "哪个数最小？"
+},
+"visual": "",
+"vlang": "",
+"answer": "9",
+"wrong": [
+"๑๑",
+"สิบห้า"
+],
+"olang": "th"
+},
+{
+"lv": 2,
+"src": "homework p027",
+"kind": "choice",
+"prompt": {
+"en": "Which one is the biggest number?",
+"th": "จำนวนไหนมากที่สุด",
+"zh": "哪个数最大？"
+},
+"visual": "",
+"vlang": "",
+"answer": "14",
+"wrong": [
+"๘",
+"สิบ"
+],
+"olang": "th"
+},
+{
+"lv": 2,
+"src": "homework p045",
+"kind": "choice",
+"prompt": {
+"en": "Which one is the smallest number?",
+"th": "จำนวนไหนน้อยที่สุด",
+"zh": "哪个数最小？"
+},
+"visual": "",
+"vlang": "",
+"answer": "8",
+"wrong": [
+"๑๑",
+"สิบหก"
+],
+"olang": "th"
+},
+{
+"lv": 2,
+"src": "homework p103",
+"kind": "choice",
+"prompt": {
+"en": "Which one is the biggest number?",
+"th": "จำนวนไหนมากที่สุด",
+"zh": "哪个数最大？"
+},
+"visual": "",
+"vlang": "",
+"answer": "13",
+"wrong": [
+"๘",
+"สิบสอง"
+],
+"olang": "th"
+},
+{
+"lv": 2,
+"src": "homework p027",
+"kind": "choice",
+"prompt": {
+"en": "Which one is the biggest number?",
+"th": "จำนวนไหนมากที่สุด",
+"zh": "哪个数最大？"
+},
+"visual": "",
+"vlang": "",
+"answer": "17",
+"wrong": [
+"สิบหก",
+"๑๕"
+],
+"olang": "th"
+},
+{
+"lv": 3,
+"src": "homework p103",
+"kind": "choice",
+"prompt": {
+"en": "Which one is the biggest number?",
+"th": "จำนวนไหนมากที่สุด",
+"zh": "哪个数最大？"
+},
+"visual": "",
+"vlang": "",
+"answer": "๓๒",
+"wrong": [
+"24",
+"สามสิบ",
+"19"
+],
+"olang": "th"
+},
+{
+"lv": 3,
+"src": "homework p103",
+"kind": "choice",
+"prompt": {
+"en": "Which one is the smallest number?",
+"th": "จำนวนไหนน้อยที่สุด",
+"zh": "哪个数最小？"
+},
+"visual": "",
+"vlang": "",
+"answer": "ยี่สิบห้า",
+"wrong": [
+"41",
+"๓๓",
+"30"
+],
+"olang": "th"
+},
+{
+"lv": 3,
+"src": "homework p101",
+"kind": "choice",
+"prompt": {
+"en": "Which one is the smallest number?",
+"th": "จำนวนไหนน้อยที่สุด",
+"zh": "哪个数最小？"
+},
+"visual": "",
+"vlang": "",
+"answer": "สามสิบแปด",
+"wrong": [
+"49",
+"๔๓"
+],
+"olang": "th"
+},
+{
+"lv": 3,
+"src": "homework p045",
+"kind": "choice",
+"prompt": {
+"en": "Which one is the smallest number?",
+"th": "จำนวนไหนน้อยที่สุด",
+"zh": "哪个数最小？"
+},
+"visual": "",
+"vlang": "",
+"answer": "๑๔",
+"wrong": [
+"ยี่สิบเก้า",
+"18",
+"26"
+],
+"olang": "th"
+},
+{
+"lv": 3,
+"src": "homework p101",
+"kind": "choice",
+"prompt": {
+"en": "Which one is the biggest number?",
+"th": "จำนวนไหนมากที่สุด",
+"zh": "哪个数最大？"
+},
+"visual": "",
+"vlang": "",
+"answer": "ห้าสิบ",
+"wrong": [
+"45",
+"๔๘"
+],
+"olang": "th"
+},
+{
+"lv": 3,
+"src": "homework p103",
+"kind": "choice",
+"prompt": {
+"en": "Which one is the biggest number?",
+"th": "จำนวนไหนมากที่สุด",
+"zh": "哪个数最大？"
+},
+"visual": "",
+"vlang": "",
+"answer": "สี่สิบห้า",
+"wrong": [
+"๒๘",
+"32"
+],
+"olang": "th"
+},
+{
+"lv": 3,
+"src": "homework p103",
+"kind": "choice",
+"prompt": {
+"en": "Which one is the biggest number?",
+"th": "จำนวนไหนมากที่สุด",
+"zh": "哪个数最大？"
+},
+"visual": "",
+"vlang": "",
+"answer": "๒๔",
+"wrong": [
+"22",
+"สิบเก้า"
+],
+"olang": "th"
+},
+{
+"lv": 3,
+"src": "homework p101",
+"kind": "choice",
+"prompt": {
+"en": "Which one is the biggest number?",
+"th": "จำนวนไหนมากที่สุด",
+"zh": "哪个数最大？"
+},
+"visual": "",
+"vlang": "",
+"answer": "สี่สิบสี่",
+"wrong": [
+"35",
+"๒๙"
+],
+"olang": "th"
+},
+{
+"lv": 3,
+"src": "homework p103",
+"kind": "choice",
+"prompt": {
+"en": "Which one is the biggest number?",
+"th": "จำนวนไหนมากที่สุด",
+"zh": "哪个数最大？"
+},
+"visual": "",
+"vlang": "",
+"answer": "สามสิบเจ็ด",
+"wrong": [
+"๓๖",
+"30"
+],
+"olang": "th"
+},
+{
+"lv": 3,
+"src": "homework p101",
+"kind": "choice",
+"prompt": {
+"en": "Which one is the smallest number?",
+"th": "จำนวนไหนน้อยที่สุด",
+"zh": "哪个数最小？"
+},
+"visual": "",
+"vlang": "",
+"answer": "20",
+"wrong": [
+"22",
+"๓๗",
+"สามสิบสาม"
+],
+"olang": "th"
+},
+{
+"lv": 3,
+"src": "homework p101",
+"kind": "choice",
+"prompt": {
+"en": "Which one is the smallest number?",
+"th": "จำนวนไหนน้อยที่สุด",
+"zh": "哪个数最小？"
+},
+"visual": "",
+"vlang": "",
+"answer": "ยี่สิบสาม",
+"wrong": [
+"๓๖",
+"39"
+],
+"olang": "th"
+},
+{
+"lv": 3,
+"src": "homework p101",
+"kind": "choice",
+"prompt": {
+"en": "Which one is the smallest number?",
+"th": "จำนวนไหนน้อยที่สุด",
+"zh": "哪个数最小？"
+},
+"visual": "",
+"vlang": "",
+"answer": "๒๔",
+"wrong": [
+"สี่สิบสี่",
+"36"
+],
+"olang": "th"
+},
+{
+"lv": 3,
+"src": "homework p103",
+"kind": "choice",
+"prompt": {
+"en": "Which one is the biggest number?",
+"th": "จำนวนไหนมากที่สุด",
+"zh": "哪个数最大？"
+},
+"visual": "",
+"vlang": "",
+"answer": "49",
+"wrong": [
+"๓๙",
+"สามสิบหก",
+"32"
+],
+"olang": "th"
+},
+{
+"lv": 3,
+"src": "homework p103",
+"kind": "choice",
+"prompt": {
+"en": "Which one is the biggest number?",
+"th": "จำนวนไหนมากที่สุด",
+"zh": "哪个数最大？"
+},
+"visual": "",
+"vlang": "",
+"answer": "สี่สิบสี่",
+"wrong": [
+"37",
+"๒๙",
+"35"
+],
+"olang": "th"
+},
+{
+"lv": 3,
+"src": "homework p045",
+"kind": "choice",
+"prompt": {
+"en": "Which one is the biggest number?",
+"th": "จำนวนไหนมากที่สุด",
+"zh": "哪个数最大？"
+},
+"visual": "",
+"vlang": "",
+"answer": "47",
+"wrong": [
+"สามสิบสอง",
+"๔๔"
+],
+"olang": "th"
+},
+{
+"lv": 1,
+"src": "homework p075",
+"kind": "choice",
+"prompt": {
+"en": "Count them. Which Thai number is it?",
+"th": "นับแล้วตอบเป็นเลขไทย",
+"zh": "数一数，是哪个泰文数字？"
+},
+"visual": "🍩🍩🍩🍩🍩🍩🍩🍩🍩",
+"vlang": "",
+"answer": "๙",
+"wrong": [
+"๑๐",
+"๖",
+"๑๑"
+],
+"olang": "th"
+},
+{
+"lv": 1,
+"src": "homework p075",
+"kind": "choice",
+"prompt": {
+"en": "Count them. Which Thai number is it?",
+"th": "นับแล้วตอบเป็นเลขไทย",
+"zh": "数一数，是哪个泰文数字？"
+},
+"visual": "🐢🐢🐢🐢🐢🐢",
+"vlang": "",
+"answer": "๖",
+"wrong": [
+"๗",
+"๔",
+"๕"
+],
+"olang": "th"
+},
+{
+"lv": 1,
+"src": "homework p079",
+"kind": "choice",
+"prompt": {
+"en": "Count them. Which Thai word is the number?",
+"th": "นับแล้วเลือกคำอ่านของจำนวน",
+"zh": "数一数，选出对的泰语数字词。"
+},
+"visual": "🌟🌟🌟🌟🌟",
+"vlang": "",
+"answer": "ห้า",
+"wrong": [
+"หก",
+"สอง",
+"แปด"
+],
+"olang": "th"
+},
+{
+"lv": 1,
+"src": "homework p081",
+"kind": "choice",
+"prompt": {
+"en": "Count them. Which Thai number is it?",
+"th": "นับแล้วตอบเป็นเลขไทย",
+"zh": "数一数，是哪个泰文数字？"
+},
+"visual": "🍩🍩🍩🍩🍩🍩🍩",
+"vlang": "",
+"answer": "๗",
+"wrong": [
+"๘",
+"๕",
+"๙"
+],
+"olang": "th"
+},
+{
+"lv": 1,
+"src": "homework p079",
+"kind": "choice",
+"prompt": {
+"en": "Count them. Which Thai word is the number?",
+"th": "นับแล้วเลือกคำอ่านของจำนวน",
+"zh": "数一数，选出对的泰语数字词。"
+},
+"visual": "🍓🍓🍓🍓",
+"vlang": "",
+"answer": "สี่",
+"wrong": [
+"ห้า",
+"สาม",
+"หก"
+],
+"olang": "th"
+},
+{
+"lv": 1,
+"src": "homework p089",
+"kind": "choice",
+"prompt": {
+"en": "Count them. Which Thai word is the number?",
+"th": "นับแล้วเลือกคำอ่านของจำนวน",
+"zh": "数一数，选出对的泰语数字词。"
+},
+"visual": "🍩🍩🍩🍩🍩🍩",
+"vlang": "",
+"answer": "หก",
+"wrong": [
+"เจ็ด",
+"สาม",
+"เก้า"
+],
+"olang": "th"
+},
+{
+"lv": 1,
+"src": "homework p089",
+"kind": "choice",
+"prompt": {
+"en": "Count them. Which Thai word is the number?",
+"th": "นับแล้วเลือกคำอ่านของจำนวน",
+"zh": "数一数，选出对的泰语数字词。"
+},
+"visual": "🍓🍓🍓🍓🍓🍓🍓🍓🍓",
+"vlang": "",
+"answer": "เก้า",
+"wrong": [
+"สิบ",
+"หก",
+"สิบสอง"
+],
+"olang": "th"
+},
+{
+"lv": 1,
+"src": "homework p079",
+"kind": "choice",
+"prompt": {
+"en": "Count them. Which Thai word is the number?",
+"th": "นับแล้วเลือกคำอ่านของจำนวน",
+"zh": "数一数，选出对的泰语数字词。"
+},
+"visual": "🐢🐢🐢🐢",
+"vlang": "",
+"answer": "สี่",
+"wrong": [
+"ห้า",
+"สอง",
+"หก"
+],
+"olang": "th"
+},
+{
+"lv": 1,
+"src": "homework p081",
+"kind": "choice",
+"prompt": {
+"en": "Count them. Which Thai number is it?",
+"th": "นับแล้วตอบเป็นเลขไทย",
+"zh": "数一数，是哪个泰文数字？"
+},
+"visual": "🍊🍊🍊🍊🍊🍊🍊🍊🍊",
+"vlang": "",
+"answer": "๙",
+"wrong": [
+"๑๐",
+"๗",
+"๑๒"
+],
+"olang": "th"
+},
+{
+"lv": 1,
+"src": "homework p081",
+"kind": "choice",
+"prompt": {
+"en": "Count them. Which Thai number is it?",
+"th": "นับแล้วตอบเป็นเลขไทย",
+"zh": "数一数，是哪个泰文数字？"
+},
+"visual": "🐸🐸🐸",
+"vlang": "",
+"answer": "๓",
+"wrong": [
+"๔",
+"๒",
+"๕"
+],
+"olang": "th"
+},
+{
+"lv": 2,
+"src": "homework p079",
+"kind": "choice",
+"prompt": {
+"en": "Count them. Which Thai word is the number?",
+"th": "นับแล้วเลือกคำอ่านของจำนวน",
+"zh": "数一数，选出对的泰语数字词。"
+},
+"visual": "🐥🐥🐥🐥🐥🐥🐥🐥🐥🐥🐥🐥",
+"vlang": "",
+"answer": "สิบสอง",
+"wrong": [
+"สิบสาม",
+"เก้า",
+"สิบ"
+],
+"olang": "th"
+},
+{
+"lv": 2,
+"src": "homework p075",
+"kind": "choice",
+"prompt": {
+"en": "Count them. Which Thai number is it?",
+"th": "นับแล้วตอบเป็นเลขไทย",
+"zh": "数一数，是哪个泰文数字？"
+},
+"visual": "🍪🍪🍪🍪🍪🍪🍪🍪🍪🍪🍪🍪🍪🍪🍪🍪🍪🍪",
+"vlang": "",
+"answer": "๑๘",
+"wrong": [
+"๑๙",
+"๘",
+"๑๗"
+],
+"olang": "th"
+},
+{
+"lv": 2,
+"src": "homework p075",
+"kind": "choice",
+"prompt": {
+"en": "Count them. Which Thai number is it?",
+"th": "นับแล้วตอบเป็นเลขไทย",
+"zh": "数一数，是哪个泰文数字？"
+},
+"visual": "🍎🍎🍎🍎🍎🍎🍎🍎🍎🍎🍎🍎🍎🍎🍎🍎🍎",
+"vlang": "",
+"answer": "๑๗",
+"wrong": [
+"๑๘",
+"๑๔",
+"๗"
+],
+"olang": "th"
+},
+{
+"lv": 2,
+"src": "homework p081",
+"kind": "choice",
+"prompt": {
+"en": "Count them. Which Thai number is it?",
+"th": "นับแล้วตอบเป็นเลขไทย",
+"zh": "数一数，是哪个泰文数字？"
+},
+"visual": "🐞🐞🐞🐞🐞🐞🐞🐞🐞🐞🐞🐞🐞🐞🐞",
+"vlang": "",
+"answer": "๑๕",
+"wrong": [
+"๑๖",
+"๑๓",
+"๑๗"
+],
+"olang": "th"
+},
+{
+"lv": 2,
+"src": "homework p075",
+"kind": "choice",
+"prompt": {
+"en": "Count them. Which Thai number is it?",
+"th": "นับแล้วตอบเป็นเลขไทย",
+"zh": "数一数，是哪个泰文数字？"
+},
+"visual": "🐥🐥🐥🐥🐥🐥🐥🐥🐥🐥🐥🐥🐥🐥🐥🐥🐥",
+"vlang": "",
+"answer": "๑๗",
+"wrong": [
+"๑๘",
+"๑๕",
+"๗"
+],
+"olang": "th"
+},
+{
+"lv": 2,
+"src": "homework p081",
+"kind": "choice",
+"prompt": {
+"en": "Count them. Which Thai number is it?",
+"th": "นับแล้วตอบเป็นเลขไทย",
+"zh": "数一数，是哪个泰文数字？"
+},
+"visual": "🐞🐞🐞🐞🐞🐞🐞🐞🐞🐞🐞🐞🐞",
+"vlang": "",
+"answer": "๑๓",
+"wrong": [
+"๑๔",
+"๑๒",
+"๑๐"
+],
+"olang": "th"
+},
+{
+"lv": 2,
+"src": "homework p081",
+"kind": "choice",
+"prompt": {
+"en": "Count them. Which Thai number is it?",
+"th": "นับแล้วตอบเป็นเลขไทย",
+"zh": "数一数，是哪个泰文数字？"
+},
+"visual": "🐞🐞🐞🐞🐞🐞🐞🐞🐞🐞🐞🐞🐞🐞🐞🐞🐞🐞",
+"vlang": "",
+"answer": "๑๘",
+"wrong": [
+"๑๙",
+"๑๗",
+"๑๖"
+],
+"olang": "th"
+},
+{
+"lv": 2,
+"src": "homework p081",
+"kind": "choice",
+"prompt": {
+"en": "Count them. Which Thai word is the number?",
+"th": "นับแล้วเลือกคำอ่านของจำนวน",
+"zh": "数一数，选出对的泰语数字词。"
+},
+"visual": "🐞🐞🐞🐞🐞🐞🐞🐞🐞🐞🐞🐞🐞🐞🐞🐞",
+"vlang": "",
+"answer": "สิบหก",
+"wrong": [
+"สิบเจ็ด",
+"หก",
+"สิบสาม"
+],
+"olang": "th"
+},
+{
+"lv": 2,
+"src": "homework p081",
+"kind": "choice",
+"prompt": {
+"en": "Count them. Which Thai number is it?",
+"th": "นับแล้วตอบเป็นเลขไทย",
+"zh": "数一数，是哪个泰文数字？"
+},
+"visual": "🦋🦋🦋🦋🦋🦋🦋🦋🦋🦋🦋",
+"vlang": "",
+"answer": "๑๑",
+"wrong": [
+"๑๒",
+"๑",
+"๙"
+],
+"olang": "th"
+},
+{
+"lv": 2,
+"src": "homework p089",
+"kind": "choice",
+"prompt": {
+"en": "Count them. Which Thai word is the number?",
+"th": "นับแล้วเลือกคำอ่านของจำนวน",
+"zh": "数一数，选出对的泰语数字词。"
+},
+"visual": "🍪🍪🍪🍪🍪🍪🍪🍪🍪🍪🍪🍪🍪🍪🍪🍪🍪",
+"vlang": "",
+"answer": "สิบเจ็ด",
+"wrong": [
+"สิบแปด",
+"สิบสี่",
+"สิบเก้า"
+],
+"olang": "th"
+},
+{
+"lv": 1,
+"src": "homework p029",
+"kind": "write",
+"prompt": {
+"en": "Write this Thai number with the numbers we use every day.",
+"th": "เขียนเลขไทยนี้เป็นเลขอารบิก",
+"zh": "把这个泰文数字写成阿拉伯数字。"
+},
+"visual": "๑",
+"vlang": "th",
+"target": "1",
+"mode": "answer",
+"script": "latin"
+},
+{
+"lv": 1,
+"src": "homework p029",
+"kind": "write",
+"prompt": {
+"en": "Write this Thai number with the numbers we use every day.",
+"th": "เขียนเลขไทยนี้เป็นเลขอารบิก",
+"zh": "把这个泰文数字写成阿拉伯数字。"
+},
+"visual": "๒",
+"vlang": "th",
+"target": "2",
+"mode": "answer",
+"script": "latin"
+},
+{
+"lv": 1,
+"src": "homework p029",
+"kind": "write",
+"prompt": {
+"en": "Write this Thai number with the numbers we use every day.",
+"th": "เขียนเลขไทยนี้เป็นเลขอารบิก",
+"zh": "把这个泰文数字写成阿拉伯数字。"
+},
+"visual": "๓",
+"vlang": "th",
+"target": "3",
+"mode": "answer",
+"script": "latin"
+},
+{
+"lv": 1,
+"src": "homework p029",
+"kind": "write",
+"prompt": {
+"en": "Write this Thai number with the numbers we use every day.",
+"th": "เขียนเลขไทยนี้เป็นเลขอารบิก",
+"zh": "把这个泰文数字写成阿拉伯数字。"
+},
+"visual": "๔",
+"vlang": "th",
+"target": "4",
+"mode": "answer",
+"script": "latin"
+},
+{
+"lv": 1,
+"src": "homework p075",
+"kind": "write",
+"prompt": {
+"en": "Write this Thai number with the numbers we use every day.",
+"th": "เขียนเลขไทยนี้เป็นเลขอารบิก",
+"zh": "把这个泰文数字写成阿拉伯数字。"
+},
+"visual": "๕",
+"vlang": "th",
+"target": "5",
+"mode": "answer",
+"script": "latin"
+},
+{
+"lv": 1,
+"src": "homework p075",
+"kind": "write",
+"prompt": {
+"en": "Write this Thai number with the numbers we use every day.",
+"th": "เขียนเลขไทยนี้เป็นเลขอารบิก",
+"zh": "把这个泰文数字写成阿拉伯数字。"
+},
+"visual": "๖",
+"vlang": "th",
+"target": "6",
+"mode": "answer",
+"script": "latin"
+},
+{
+"lv": 1,
+"src": "homework p029",
+"kind": "write",
+"prompt": {
+"en": "Write this Thai number with the numbers we use every day.",
+"th": "เขียนเลขไทยนี้เป็นเลขอารบิก",
+"zh": "把这个泰文数字写成阿拉伯数字。"
+},
+"visual": "๗",
+"vlang": "th",
+"target": "7",
+"mode": "answer",
+"script": "latin"
+},
+{
+"lv": 1,
+"src": "homework p029",
+"kind": "write",
+"prompt": {
+"en": "Write this Thai number with the numbers we use every day.",
+"th": "เขียนเลขไทยนี้เป็นเลขอารบิก",
+"zh": "把这个泰文数字写成阿拉伯数字。"
+},
+"visual": "๘",
+"vlang": "th",
+"target": "8",
+"mode": "answer",
+"script": "latin"
+},
+{
+"lv": 1,
+"src": "homework p075",
+"kind": "write",
+"prompt": {
+"en": "Write this Thai number with the numbers we use every day.",
+"th": "เขียนเลขไทยนี้เป็นเลขอารบิก",
+"zh": "把这个泰文数字写成阿拉伯数字。"
+},
+"visual": "๙",
+"vlang": "th",
+"target": "9",
+"mode": "answer",
+"script": "latin"
+},
+{
+"lv": 2,
+"src": "homework p007",
+"kind": "write",
+"prompt": {
+"en": "Write the number for this Thai word.",
+"th": "เขียนตัวเลขของคำนี้",
+"zh": "写出这个泰语词的数字。"
+},
+"visual": "หนึ่ง",
+"vlang": "th",
+"target": "1",
+"mode": "answer",
+"script": "latin"
+},
+{
+"lv": 2,
+"src": "homework p115",
+"kind": "write",
+"prompt": {
+"en": "Write the number for this Thai word.",
+"th": "เขียนตัวเลขของคำนี้",
+"zh": "写出这个泰语词的数字。"
+},
+"visual": "สอง",
+"vlang": "th",
+"target": "2",
+"mode": "answer",
+"script": "latin"
+},
+{
+"lv": 2,
+"src": "homework p115",
+"kind": "write",
+"prompt": {
+"en": "Write the number for this Thai word.",
+"th": "เขียนตัวเลขของคำนี้",
+"zh": "写出这个泰语词的数字。"
+},
+"visual": "สาม",
+"vlang": "th",
+"target": "3",
+"mode": "answer",
+"script": "latin"
+},
+{
+"lv": 2,
+"src": "homework p115",
+"kind": "write",
+"prompt": {
+"en": "Write the number for this Thai word.",
+"th": "เขียนตัวเลขของคำนี้",
+"zh": "写出这个泰语词的数字。"
+},
+"visual": "สี่",
+"vlang": "th",
+"target": "4",
+"mode": "answer",
+"script": "latin"
+},
+{
+"lv": 2,
+"src": "homework p007",
+"kind": "write",
+"prompt": {
+"en": "Write the number for this Thai word.",
+"th": "เขียนตัวเลขของคำนี้",
+"zh": "写出这个泰语词的数字。"
+},
+"visual": "ห้า",
+"vlang": "th",
+"target": "5",
+"mode": "answer",
+"script": "latin"
+},
+{
+"lv": 2,
+"src": "homework p115",
+"kind": "write",
+"prompt": {
+"en": "Write the number for this Thai word.",
+"th": "เขียนตัวเลขของคำนี้",
+"zh": "写出这个泰语词的数字。"
+},
+"visual": "หก",
+"vlang": "th",
+"target": "6",
+"mode": "answer",
+"script": "latin"
+},
+{
+"lv": 2,
+"src": "homework p007",
+"kind": "write",
+"prompt": {
+"en": "Write the number for this Thai word.",
+"th": "เขียนตัวเลขของคำนี้",
+"zh": "写出这个泰语词的数字。"
+},
+"visual": "เจ็ด",
+"vlang": "th",
+"target": "7",
+"mode": "answer",
+"script": "latin"
+},
+{
+"lv": 2,
+"src": "homework p115",
+"kind": "write",
+"prompt": {
+"en": "Write the number for this Thai word.",
+"th": "เขียนตัวเลขของคำนี้",
+"zh": "写出这个泰语词的数字。"
+},
+"visual": "แปด",
+"vlang": "th",
+"target": "8",
+"mode": "answer",
+"script": "latin"
+},
+{
+"lv": 2,
+"src": "homework p007",
+"kind": "write",
+"prompt": {
+"en": "Write the number for this Thai word.",
+"th": "เขียนตัวเลขของคำนี้",
+"zh": "写出这个泰语词的数字。"
+},
+"visual": "เก้า",
+"vlang": "th",
+"target": "9",
+"mode": "answer",
+"script": "latin"
+},
+{
+"lv": 1,
+"src": "homework p109",
+"kind": "write",
+"prompt": {
+"en": "Trace the number for this Thai word.",
+"th": "ลากเส้นตามตัวเลขของคำนี้",
+"zh": "描出这个泰语词的数字。"
+},
+"visual": "สิบ",
+"vlang": "th",
+"target": "10",
+"mode": "trace",
+"script": "latin",
+"say": [
+[
+"สิบ",
+"th"
+]
+]
+},
+{
+"lv": 1,
+"src": "homework p105",
+"kind": "write",
+"prompt": {
+"en": "Trace the number for this Thai word.",
+"th": "ลากเส้นตามตัวเลขของคำนี้",
+"zh": "描出这个泰语词的数字。"
+},
+"visual": "สิบเอ็ด",
+"vlang": "th",
+"target": "11",
+"mode": "trace",
+"script": "latin",
+"say": [
+[
+"สิบเอ็ด",
+"th"
+]
+]
+},
+{
+"lv": 1,
+"src": "homework p105",
+"kind": "write",
+"prompt": {
+"en": "Trace the number for this Thai word.",
+"th": "ลากเส้นตามตัวเลขของคำนี้",
+"zh": "描出这个泰语词的数字。"
+},
+"visual": "สิบสอง",
+"vlang": "th",
+"target": "12",
+"mode": "trace",
+"script": "latin",
+"say": [
+[
+"สิบสอง",
+"th"
+]
+]
+},
+{
+"lv": 1,
+"src": "homework p105",
+"kind": "write",
+"prompt": {
+"en": "Trace the number for this Thai word.",
+"th": "ลากเส้นตามตัวเลขของคำนี้",
+"zh": "描出这个泰语词的数字。"
+},
+"visual": "สิบสาม",
+"vlang": "th",
+"target": "13",
+"mode": "trace",
+"script": "latin",
+"say": [
+[
+"สิบสาม",
+"th"
+]
+]
+},
+{
+"lv": 2,
+"src": "homework p105",
+"kind": "write",
+"prompt": {
+"en": "Trace the number for this Thai word.",
+"th": "ลากเส้นตามตัวเลขของคำนี้",
+"zh": "描出这个泰语词的数字。"
+},
+"visual": "สิบสี่",
+"vlang": "th",
+"target": "14",
+"mode": "trace",
+"script": "latin",
+"say": [
+[
+"สิบสี่",
+"th"
+]
+]
+},
+{
+"lv": 2,
+"src": "homework p105",
+"kind": "write",
+"prompt": {
+"en": "Trace the number for this Thai word.",
+"th": "ลากเส้นตามตัวเลขของคำนี้",
+"zh": "描出这个泰语词的数字。"
+},
+"visual": "สิบห้า",
+"vlang": "th",
+"target": "15",
+"mode": "trace",
+"script": "latin",
+"say": [
+[
+"สิบห้า",
+"th"
+]
+]
+},
+{
+"lv": 2,
+"src": "homework p109",
+"kind": "write",
+"prompt": {
+"en": "Trace the number for this Thai word.",
+"th": "ลากเส้นตามตัวเลขของคำนี้",
+"zh": "描出这个泰语词的数字。"
+},
+"visual": "สิบหก",
+"vlang": "th",
+"target": "16",
+"mode": "trace",
+"script": "latin",
+"say": [
+[
+"สิบหก",
+"th"
+]
+]
+},
+{
+"lv": 2,
+"src": "homework p031",
+"kind": "write",
+"prompt": {
+"en": "Trace the number for this Thai word.",
+"th": "ลากเส้นตามตัวเลขของคำนี้",
+"zh": "描出这个泰语词的数字。"
+},
+"visual": "สิบเจ็ด",
+"vlang": "th",
+"target": "17",
+"mode": "trace",
+"script": "latin",
+"say": [
+[
+"สิบเจ็ด",
+"th"
+]
+]
+},
+{
+"lv": 3,
+"src": "homework p105",
+"kind": "write",
+"prompt": {
+"en": "Trace the number for this Thai word.",
+"th": "ลากเส้นตามตัวเลขของคำนี้",
+"zh": "描出这个泰语词的数字。"
+},
+"visual": "สิบแปด",
+"vlang": "th",
+"target": "18",
+"mode": "trace",
+"script": "latin",
+"say": [
+[
+"สิบแปด",
+"th"
+]
+]
+},
+{
+"lv": 3,
+"src": "homework p031",
+"kind": "write",
+"prompt": {
+"en": "Trace the number for this Thai word.",
+"th": "ลากเส้นตามตัวเลขของคำนี้",
+"zh": "描出这个泰语词的数字。"
+},
+"visual": "สิบเก้า",
+"vlang": "th",
+"target": "19",
+"mode": "trace",
+"script": "latin",
+"say": [
+[
+"สิบเก้า",
+"th"
+]
+]
+},
+{
+"lv": 3,
+"src": "homework p105",
+"kind": "write",
+"prompt": {
+"en": "Trace the number for this Thai word.",
+"th": "ลากเส้นตามตัวเลขของคำนี้",
+"zh": "描出这个泰语词的数字。"
+},
+"visual": "ยี่สิบ",
+"vlang": "th",
+"target": "20",
+"mode": "trace",
+"script": "latin",
+"say": [
+[
+"ยี่สิบ",
+"th"
+]
+]
+},
+{
+"lv": 3,
+"src": "homework p089",
+"kind": "write",
+"prompt": {
+"en": "Trace this Thai number in everyday numbers.",
+"th": "ลากเส้นตามเลขอารบิกของเลขไทยนี้",
+"zh": "描出这个泰文数字的阿拉伯数字。"
+},
+"visual": "๑๕",
+"vlang": "th",
+"target": "15",
+"mode": "trace",
+"script": "latin"
+},
+{
+"lv": 3,
+"src": "homework p079",
+"kind": "write",
+"prompt": {
+"en": "Trace this Thai number in everyday numbers.",
+"th": "ลากเส้นตามเลขอารบิกของเลขไทยนี้",
+"zh": "描出这个泰文数字的阿拉伯数字。"
+},
+"visual": "๑๐",
+"vlang": "th",
+"target": "10",
+"mode": "trace",
+"script": "latin"
+},
+{
+"lv": 3,
+"src": "homework p079",
+"kind": "write",
+"prompt": {
+"en": "Trace this Thai number in everyday numbers.",
+"th": "ลากเส้นตามเลขอารบิกของเลขไทยนี้",
+"zh": "描出这个泰文数字的阿拉伯数字。"
+},
+"visual": "๒๐",
+"vlang": "th",
+"target": "20",
+"mode": "trace",
+"script": "latin"
+},
+{
+"lv": 3,
+"src": "homework p089",
+"kind": "write",
+"prompt": {
+"en": "Trace this Thai number in everyday numbers.",
+"th": "ลากเส้นตามเลขอารบิกของเลขไทยนี้",
+"zh": "描出这个泰文数字的阿拉伯数字。"
+},
+"visual": "๑๗",
+"vlang": "th",
+"target": "17",
+"mode": "trace",
+"script": "latin"
+},
+{
+"lv": 1,
+"src": "homework p111",
+"kind": "choice",
+"prompt": {
+"en": "What number is in between?",
+"th": "เลขที่อยู่ตรงกลางคือเลขอะไร",
+"zh": "中间的数是几？"
+},
+"visual": "8 ? 10",
+"vlang": "",
+"answer": "9",
+"wrong": [
+"11",
+"12",
+"7"
+]
+},
+{
+"lv": 1,
+"src": "homework p049",
+"kind": "choice",
+"prompt": {
+"en": "What number comes just after?",
+"th": "เลขที่อยู่ข้างหลังคือเลขอะไร",
+"zh": "后面的数是几？"
+},
+"visual": "9 ?",
+"vlang": "",
+"answer": "10",
+"wrong": [
+"8",
+"7",
+"20"
+]
+},
+{
+"lv": 1,
+"src": "homework p049",
+"kind": "choice",
+"prompt": {
+"en": "What number comes just before?",
+"th": "เลขที่อยู่ข้างหน้าคือเลขอะไร",
+"zh": "前面的数是几？"
+},
+"visual": "? 8",
+"vlang": "",
+"answer": "7",
+"wrong": [
+"9",
+"4",
+"10"
+]
+},
+{
+"lv": 1,
+"src": "homework p049",
+"kind": "choice",
+"prompt": {
+"en": "What number is in between?",
+"th": "เลขที่อยู่ตรงกลางคือเลขอะไร",
+"zh": "中间的数是几？"
+},
+"visual": "2 ? 4",
+"vlang": "",
+"answer": "3",
+"wrong": [
+"5",
+"1",
+"6"
+]
+},
+{
+"lv": 1,
+"src": "homework p111",
+"kind": "choice",
+"prompt": {
+"en": "What number comes just after?",
+"th": "เลขที่อยู่ข้างหลังคือเลขอะไร",
+"zh": "后面的数是几？"
+},
+"visual": "5 ?",
+"vlang": "",
+"answer": "6",
+"wrong": [
+"4",
+"7",
+"9"
+]
+},
+{
+"lv": 1,
+"src": "homework p043",
+"kind": "choice",
+"prompt": {
+"en": "What number comes just after?",
+"th": "เลขที่อยู่ข้างหลังคือเลขอะไร",
+"zh": "后面的数是几？"
+},
+"visual": "1 ?",
+"vlang": "",
+"answer": "2",
+"wrong": [
+"3",
+"0",
+"4"
+]
+},
+{
+"lv": 1,
+"src": "homework p049",
+"kind": "choice",
+"prompt": {
+"en": "What number comes just before?",
+"th": "เลขที่อยู่ข้างหน้าคือเลขอะไร",
+"zh": "前面的数是几？"
+},
+"visual": "? 10",
+"vlang": "",
+"answer": "9",
+"wrong": [
+"11",
+"7",
+"8"
+]
+},
+{
+"lv": 1,
+"src": "homework p111",
+"kind": "choice",
+"prompt": {
+"en": "What number comes just after?",
+"th": "เลขที่อยู่ข้างหลังคือเลขอะไร",
+"zh": "后面的数是几？"
+},
+"visual": "5 ?",
+"vlang": "",
+"answer": "6",
+"wrong": [
+"4",
+"3",
+"8"
+]
+},
+{
+"lv": 1,
+"src": "homework p113",
+"kind": "choice",
+"prompt": {
+"en": "What number is in between?",
+"th": "เลขที่อยู่ตรงกลางคือเลขอะไร",
+"zh": "中间的数是几？"
+},
+"visual": "8 ? 10",
+"vlang": "",
+"answer": "9",
+"wrong": [
+"11",
+"6",
+"7"
+]
+},
+{
+"lv": 1,
+"src": "homework p111",
+"kind": "choice",
+"prompt": {
+"en": "What number comes just before?",
+"th": "เลขที่อยู่ข้างหน้าคือเลขอะไร",
+"zh": "前面的数是几？"
+},
+"visual": "? 4",
+"vlang": "",
+"answer": "3",
+"wrong": [
+"5",
+"2",
+"6"
+]
+},
+{
+"lv": 2,
+"src": "homework p043",
+"kind": "choice",
+"prompt": {
+"en": "What number comes just before?",
+"th": "เลขที่อยู่ข้างหน้าคือเลขอะไร",
+"zh": "前面的数是几？"
+},
+"visual": "? 13",
+"vlang": "",
+"answer": "12",
+"wrong": [
+"14",
+"2",
+"15"
+]
+},
+{
+"lv": 2,
+"src": "homework p049",
+"kind": "choice",
+"prompt": {
+"en": "What number comes just before?",
+"th": "เลขที่อยู่ข้างหน้าคือเลขอะไร",
+"zh": "前面的数是几？"
+},
+"visual": "? 11",
+"vlang": "",
+"answer": "10",
+"wrong": [
+"12",
+"0",
+"20"
+]
+},
+{
+"lv": 2,
+"src": "homework p113",
+"kind": "choice",
+"prompt": {
+"en": "What number is in between?",
+"th": "เลขที่อยู่ตรงกลางคือเลขอะไร",
+"zh": "中间的数是几？"
+},
+"visual": "13 ? 15",
+"vlang": "",
+"answer": "14",
+"wrong": [
+"16",
+"41",
+"4"
+]
+},
+{
+"lv": 2,
+"src": "homework p043",
+"kind": "choice",
+"prompt": {
+"en": "What number is in between?",
+"th": "เลขที่อยู่ตรงกลางคือเลขอะไร",
+"zh": "中间的数是几？"
+},
+"visual": "13 ? 15",
+"vlang": "",
+"answer": "14",
+"wrong": [
+"16",
+"24",
+"41"
+]
+},
+{
+"lv": 2,
+"src": "homework p113",
+"kind": "choice",
+"prompt": {
+"en": "What number is in between?",
+"th": "เลขที่อยู่ตรงกลางคือเลขอะไร",
+"zh": "中间的数是几？"
+},
+"visual": "18 ? 20",
+"vlang": "",
+"answer": "19",
+"wrong": [
+"21",
+"16",
+"9"
+]
+},
+{
+"lv": 2,
+"src": "homework p111",
+"kind": "choice",
+"prompt": {
+"en": "What number is in between?",
+"th": "เลขที่อยู่ตรงกลางคือเลขอะไร",
+"zh": "中间的数是几？"
+},
+"visual": "11 ? 13",
+"vlang": "",
+"answer": "12",
+"wrong": [
+"14",
+"9",
+"10"
+]
+},
+{
+"lv": 2,
+"src": "homework p111",
+"kind": "choice",
+"prompt": {
+"en": "What number is in between?",
+"th": "เลขที่อยู่ตรงกลางคือเลขอะไร",
+"zh": "中间的数是几？"
+},
+"visual": "10 ? 12",
+"vlang": "",
+"answer": "11",
+"wrong": [
+"13",
+"21",
+"1"
+]
+},
+{
+"lv": 2,
+"src": "homework p043",
+"kind": "choice",
+"prompt": {
+"en": "What number comes just after?",
+"th": "เลขที่อยู่ข้างหลังคือเลขอะไร",
+"zh": "后面的数是几？"
+},
+"visual": "13 ?",
+"vlang": "",
+"answer": "14",
+"wrong": [
+"12",
+"17",
+"24"
+]
+},
+{
+"lv": 2,
+"src": "homework p049",
+"kind": "choice",
+"prompt": {
+"en": "What number comes just after?",
+"th": "เลขที่อยู่ข้างหลังคือเลขอะไร",
+"zh": "后面的数是几？"
+},
+"visual": "10 ?",
+"vlang": "",
+"answer": "11",
+"wrong": [
+"9",
+"13",
+"8"
+]
+},
+{
+"lv": 2,
+"src": "homework p043",
+"kind": "choice",
+"prompt": {
+"en": "What number comes just after?",
+"th": "เลขที่อยู่ข้างหลังคือเลขอะไร",
+"zh": "后面的数是几？"
+},
+"visual": "18 ?",
+"vlang": "",
+"answer": "19",
+"wrong": [
+"17",
+"22",
+"21"
+]
+},
+{
+"lv": 3,
+"src": "homework p111",
+"kind": "choice",
+"prompt": {
+"en": "What number comes just before?",
+"th": "เลขที่อยู่ข้างหน้าคือเลขอะไร",
+"zh": "前面的数是几？"
+},
+"visual": "? 40",
+"vlang": "",
+"answer": "39",
+"wrong": [
+"41",
+"36",
+"49"
+]
+},
+{
+"lv": 3,
+"src": "homework p113",
+"kind": "choice",
+"prompt": {
+"en": "What number comes just after?",
+"th": "เลขที่อยู่ข้างหลังคือเลขอะไร",
+"zh": "后面的数是几？"
+},
+"visual": "42 ?",
+"vlang": "",
+"answer": "43",
+"wrong": [
+"41",
+"34",
+"33"
+]
+},
+{
+"lv": 3,
+"src": "homework p049",
+"kind": "choice",
+"prompt": {
+"en": "What number is in between?",
+"th": "เลขที่อยู่ตรงกลางคือเลขอะไร",
+"zh": "中间的数是几？"
+},
+"visual": "35 ? 37",
+"vlang": "",
+"answer": "36",
+"wrong": [
+"38",
+"46",
+"34"
+]
+},
+{
+"lv": 3,
+"src": "homework p049",
+"kind": "choice",
+"prompt": {
+"en": "What number comes just after?",
+"th": "เลขที่อยู่ข้างหลังคือเลขอะไร",
+"zh": "后面的数是几？"
+},
+"visual": "34 ?",
+"vlang": "",
+"answer": "35",
+"wrong": [
+"33",
+"53",
+"36"
+]
+},
+{
+"lv": 3,
+"src": "homework p113",
+"kind": "choice",
+"prompt": {
+"en": "What number comes just after?",
+"th": "เลขที่อยู่ข้างหลังคือเลขอะไร",
+"zh": "后面的数是几？"
+},
+"visual": "44 ?",
+"vlang": "",
+"answer": "45",
+"wrong": [
+"43",
+"47",
+"46"
+]
+},
+{
+"lv": 3,
+"src": "homework p113",
+"kind": "choice",
+"prompt": {
+"en": "What number is in between?",
+"th": "เลขที่อยู่ตรงกลางคือเลขอะไร",
+"zh": "中间的数是几？"
+},
+"visual": "41 ? 43",
+"vlang": "",
+"answer": "42",
+"wrong": [
+"44",
+"40",
+"32"
+]
+},
+{
+"lv": 3,
+"src": "homework p111",
+"kind": "choice",
+"prompt": {
+"en": "What number comes just before?",
+"th": "เลขที่อยู่ข้างหน้าคือเลขอะไร",
+"zh": "前面的数是几？"
+},
+"visual": "? 48",
+"vlang": "",
+"answer": "47",
+"wrong": [
+"49",
+"37",
+"46"
+]
+},
+{
+"lv": 3,
+"src": "homework p049",
+"kind": "choice",
+"prompt": {
+"en": "What number is in between?",
+"th": "เลขที่อยู่ตรงกลางคือเลขอะไร",
+"zh": "中间的数是几？"
+},
+"visual": "39 ? 41",
+"vlang": "",
+"answer": "40",
+"wrong": [
+"42",
+"37",
+"30"
+]
+},
+{
+"lv": 3,
+"src": "homework p111",
+"kind": "choice",
+"prompt": {
+"en": "What number comes just after?",
+"th": "เลขที่อยู่ข้างหลังคือเลขอะไร",
+"zh": "后面的数是几？"
+},
+"visual": "39 ?",
+"vlang": "",
+"answer": "40",
+"wrong": [
+"38",
+"41",
+"43"
+]
+},
+{
+"lv": 3,
+"src": "homework p043",
+"kind": "choice",
+"prompt": {
+"en": "What number comes just after?",
+"th": "เลขที่อยู่ข้างหลังคือเลขอะไร",
+"zh": "后面的数是几？"
+},
+"visual": "44 ?",
+"vlang": "",
+"answer": "45",
+"wrong": [
+"43",
+"35",
+"54"
+]
+},
+{
+"lv": 2,
+"src": "homework p011",
+"kind": "choice",
+"prompt": {
+"en": "What number comes just after?",
+"th": "เลขที่อยู่ข้างหลังคือเลขอะไร",
+"zh": "后面的数是几？"
+},
+"visual": "๑๑ ?",
+"vlang": "th",
+"answer": "๑๒",
+"wrong": [
+"๑๐",
+"๑๕",
+"๑๓"
+],
+"olang": "th"
+},
+{
+"lv": 2,
+"src": "homework p011",
+"kind": "choice",
+"prompt": {
+"en": "What number is in between?",
+"th": "เลขที่อยู่ตรงกลางคือเลขอะไร",
+"zh": "中间的数是几？"
+},
+"visual": "๑๘ ? ๒๐",
+"vlang": "th",
+"answer": "๑๙",
+"wrong": [
+"๒๑",
+"๒๙",
+"๙"
+],
+"olang": "th"
+},
+{
+"lv": 2,
+"src": "homework p097",
+"kind": "choice",
+"prompt": {
+"en": "What number is in between?",
+"th": "เลขที่อยู่ตรงกลางคือเลขอะไร",
+"zh": "中间的数是几？"
+},
+"visual": "๑๘ ? ๒๐",
+"vlang": "th",
+"answer": "๑๙",
+"wrong": [
+"๒๑",
+"๑๗",
+"๑๖"
+],
+"olang": "th"
+},
+{
+"lv": 2,
+"src": "homework p097",
+"kind": "choice",
+"prompt": {
+"en": "What number comes just after?",
+"th": "เลขที่อยู่ข้างหลังคือเลขอะไร",
+"zh": "后面的数是几？"
+},
+"visual": "๑๑ ?",
+"vlang": "th",
+"answer": "๑๒",
+"wrong": [
+"๑๐",
+"๒",
+"๒๑"
+],
+"olang": "th"
+},
+{
+"lv": 2,
+"src": "homework p113",
+"kind": "choice",
+"prompt": {
+"en": "What number comes just before?",
+"th": "เลขที่อยู่ข้างหน้าคือเลขอะไร",
+"zh": "前面的数是几？"
+},
+"visual": "? ๑๔",
+"vlang": "th",
+"answer": "๑๓",
+"wrong": [
+"๑๕",
+"๑๖",
+"๑๑"
+],
+"olang": "th"
+},
+{
+"lv": 2,
+"src": "homework p097",
+"kind": "choice",
+"prompt": {
+"en": "What number comes just before?",
+"th": "เลขที่อยู่ข้างหน้าคือเลขอะไร",
+"zh": "前面的数是几？"
+},
+"visual": "? ๑๔",
+"vlang": "th",
+"answer": "๑๓",
+"wrong": [
+"๑๕",
+"๑๖",
+"๒๓"
+],
+"olang": "th"
+},
+{
+"lv": 2,
+"src": "homework p097",
+"kind": "choice",
+"prompt": {
+"en": "What number comes just before?",
+"th": "เลขที่อยู่ข้างหน้าคือเลขอะไร",
+"zh": "前面的数是几？"
+},
+"visual": "? ๑๓",
+"vlang": "th",
+"answer": "๑๒",
+"wrong": [
+"๑๔",
+"๑๐",
+"๒"
+],
+"olang": "th"
+},
+{
+"lv": 3,
+"src": "homework p011",
+"kind": "choice",
+"prompt": {
+"en": "What number is in between?",
+"th": "เลขที่อยู่ตรงกลางคือเลขอะไร",
+"zh": "中间的数是几？"
+},
+"visual": "๓๘ ? ๔๐",
+"vlang": "th",
+"answer": "๓๙",
+"wrong": [
+"๔๑",
+"๒๙",
+"๔๙"
+],
+"olang": "th"
+},
+{
+"lv": 3,
+"src": "homework p011",
+"kind": "choice",
+"prompt": {
+"en": "What number comes just before?",
+"th": "เลขที่อยู่ข้างหน้าคือเลขอะไร",
+"zh": "前面的数是几？"
+},
+"visual": "? ๒๓",
+"vlang": "th",
+"answer": "๒๒",
+"wrong": [
+"๒๔",
+"๒๕",
+"๑๙"
+],
+"olang": "th"
+},
+{
+"lv": 3,
+"src": "homework p113",
+"kind": "choice",
+"prompt": {
+"en": "What number comes just before?",
+"th": "เลขที่อยู่ข้างหน้าคือเลขอะไร",
+"zh": "前面的数是几？"
+},
+"visual": "? ๒๙",
+"vlang": "th",
+"answer": "๒๘",
+"wrong": [
+"๓๐",
+"๓๘",
+"๓๑"
+],
+"olang": "th"
+},
+{
+"lv": 3,
+"src": "homework p113",
+"kind": "choice",
+"prompt": {
+"en": "What number comes just before?",
+"th": "เลขที่อยู่ข้างหน้าคือเลขอะไร",
+"zh": "前面的数是几？"
+},
+"visual": "? ๔๕",
+"vlang": "th",
+"answer": "๔๔",
+"wrong": [
+"๔๖",
+"๕๔",
+"๔๗"
+],
+"olang": "th"
+},
+{
+"lv": 3,
+"src": "homework p011",
+"kind": "choice",
+"prompt": {
+"en": "What number is in between?",
+"th": "เลขที่อยู่ตรงกลางคือเลขอะไร",
+"zh": "中间的数是几？"
+},
+"visual": "๓๗ ? ๓๙",
+"vlang": "th",
+"answer": "๓๘",
+"wrong": [
+"๔๐",
+"๓๕",
+"๔๑"
+],
+"olang": "th"
+},
+{
+"lv": 3,
+"src": "homework p011",
+"kind": "choice",
+"prompt": {
+"en": "What number is in between?",
+"th": "เลขที่อยู่ตรงกลางคือเลขอะไร",
+"zh": "中间的数是几？"
+},
+"visual": "๔๐ ? ๔๒",
+"vlang": "th",
+"answer": "๔๑",
+"wrong": [
+"๔๓",
+"๓๙",
+"๕๑"
+],
+"olang": "th"
+},
+{
+"lv": 3,
+"src": "homework p097",
+"kind": "choice",
+"prompt": {
+"en": "What number comes just after?",
+"th": "เลขที่อยู่ข้างหลังคือเลขอะไร",
+"zh": "后面的数是几？"
+},
+"visual": "๔๗ ?",
+"vlang": "th",
+"answer": "๔๘",
+"wrong": [
+"๔๖",
+"๔๙",
+"๔๕"
+],
+"olang": "th"
+},
+{
+"lv": 1,
+"src": "homework p113",
+"kind": "choice",
+"prompt": {
+"en": "What number comes just before?",
+"th": "เลขที่อยู่ข้างหน้าคือเลขอะไร",
+"zh": "前面的数是几？"
+},
+"visual": "? สิบ",
+"vlang": "th",
+"answer": "เก้า",
+"wrong": [
+"สิบเอ็ด",
+"เจ็ด",
+"หก"
+],
+"olang": "th"
+},
+{
+"lv": 1,
+"src": "homework p113",
+"kind": "choice",
+"prompt": {
+"en": "What number comes just before?",
+"th": "เลขที่อยู่ข้างหน้าคือเลขอะไร",
+"zh": "前面的数是几？"
+},
+"visual": "? แปด",
+"vlang": "th",
+"answer": "เจ็ด",
+"wrong": [
+"เก้า",
+"สี่",
+"ห้า"
+],
+"olang": "th"
+},
+{
+"lv": 1,
+"src": "homework p113",
+"kind": "choice",
+"prompt": {
+"en": "What number comes just after?",
+"th": "เลขที่อยู่ข้างหลังคือเลขอะไร",
+"zh": "后面的数是几？"
+},
+"visual": "เก้า ?",
+"vlang": "th",
+"answer": "สิบ",
+"wrong": [
+"แปด",
+"เจ็ด",
+"สิบสอง"
+],
+"olang": "th"
+},
+{
+"lv": 1,
+"src": "homework p113",
+"kind": "choice",
+"prompt": {
+"en": "What number comes just after?",
+"th": "เลขที่อยู่ข้างหลังคือเลขอะไร",
+"zh": "后面的数是几？"
+},
+"visual": "หก ?",
+"vlang": "th",
+"answer": "เจ็ด",
+"wrong": [
+"ห้า",
+"แปด",
+"เก้า"
+],
+"olang": "th"
+},
+{
+"lv": 2,
+"src": "homework p113",
+"kind": "choice",
+"prompt": {
+"en": "What number comes just before?",
+"th": "เลขที่อยู่ข้างหน้าคือเลขอะไร",
+"zh": "前面的数是几？"
+},
+"visual": "? สิบเจ็ด",
+"vlang": "th",
+"answer": "สิบหก",
+"wrong": [
+"สิบแปด",
+"ยี่สิบหก",
+"สิบห้า"
+],
+"olang": "th"
+},
+{
+"lv": 2,
+"src": "homework p113",
+"kind": "choice",
+"prompt": {
+"en": "What number comes just before?",
+"th": "เลขที่อยู่ข้างหน้าคือเลขอะไร",
+"zh": "前面的数是几？"
+},
+"visual": "? สิบสี่",
+"vlang": "th",
+"answer": "สิบสาม",
+"wrong": [
+"สิบห้า",
+"สาม",
+"สิบสอง"
+],
+"olang": "th"
+},
+{
+"lv": 2,
+"src": "homework p113",
+"kind": "choice",
+"prompt": {
+"en": "What number comes just after?",
+"th": "เลขที่อยู่ข้างหลังคือเลขอะไร",
+"zh": "后面的数是几？"
+},
+"visual": "สิบสาม ?",
+"vlang": "th",
+"answer": "สิบสี่",
+"wrong": [
+"สิบสอง",
+"สี่สิบเอ็ด",
+"สิบเจ็ด"
+],
+"olang": "th"
+},
+{
+"lv": 2,
+"src": "homework p113",
+"kind": "choice",
+"prompt": {
+"en": "What number comes just before?",
+"th": "เลขที่อยู่ข้างหน้าคือเลขอะไร",
+"zh": "前面的数是几？"
+},
+"visual": "? สิบสาม",
+"vlang": "th",
+"answer": "สิบสอง",
+"wrong": [
+"สิบสี่",
+"สอง",
+"ยี่สิบเอ็ด"
+],
+"olang": "th"
+},
+{
+"lv": 2,
+"src": "homework p113",
+"kind": "choice",
+"prompt": {
+"en": "What number comes just before?",
+"th": "เลขที่อยู่ข้างหน้าคือเลขอะไร",
+"zh": "前面的数是几？"
+},
+"visual": "? สิบเอ็ด",
+"vlang": "th",
+"answer": "สิบ",
+"wrong": [
+"สิบสอง",
+"เก้า",
+"ยี่สิบ"
+],
+"olang": "th"
+},
+{
+"lv": 2,
+"src": "homework p113",
+"kind": "choice",
+"prompt": {
+"en": "What number comes just before?",
+"th": "เลขที่อยู่ข้างหน้าคือเลขอะไร",
+"zh": "前面的数是几？"
+},
+"visual": "? สิบเจ็ด",
+"vlang": "th",
+"answer": "สิบหก",
+"wrong": [
+"สิบแปด",
+"สิบสี่",
+"หก"
+],
+"olang": "th"
+},
+{
+"lv": 3,
+"src": "homework p113",
+"kind": "choice",
+"prompt": {
+"en": "What number comes just after?",
+"th": "เลขที่อยู่ข้างหลังคือเลขอะไร",
+"zh": "后面的数是几？"
+},
+"visual": "สามสิบเก้า ?",
+"vlang": "th",
+"answer": "สี่สิบ",
+"wrong": [
+"สามสิบแปด",
+"ห้าสิบ",
+"สามสิบ"
+],
+"olang": "th"
+},
+{
+"lv": 3,
+"src": "homework p113",
+"kind": "choice",
+"prompt": {
+"en": "What number comes just before?",
+"th": "เลขที่อยู่ข้างหน้าคือเลขอะไร",
+"zh": "前面的数是几？"
+},
+"visual": "? ยี่สิบเอ็ด",
+"vlang": "th",
+"answer": "ยี่สิบ",
+"wrong": [
+"ยี่สิบสอง",
+"สิบแปด",
+"สิบเจ็ด"
+],
+"olang": "th"
+},
+{
+"lv": 3,
+"src": "homework p113",
+"kind": "choice",
+"prompt": {
+"en": "What number comes just before?",
+"th": "เลขที่อยู่ข้างหน้าคือเลขอะไร",
+"zh": "前面的数是几？"
+},
+"visual": "? สามสิบเอ็ด",
+"vlang": "th",
+"answer": "สามสิบ",
+"wrong": [
+"สามสิบสอง",
+"สามสิบสาม",
+"ยี่สิบเจ็ด"
+],
+"olang": "th"
+},
+{
+"lv": 3,
+"src": "homework p113",
+"kind": "choice",
+"prompt": {
+"en": "What number comes just after?",
+"th": "เลขที่อยู่ข้างหลังคือเลขอะไร",
+"zh": "后面的数是几？"
+},
+"visual": "สี่สิบเจ็ด ?",
+"vlang": "th",
+"answer": "สี่สิบแปด",
+"wrong": [
+"สี่สิบหก",
+"สี่สิบห้า",
+"สี่สิบเก้า"
+],
+"olang": "th"
+},
+{
+"lv": 2,
+"src": "homework p077",
+"kind": "choice",
+"prompt": {
+"en": "Which two numbers come next?",
+"th": "สองจำนวนถัดไปคืออะไร",
+"zh": "接下来的两个数是什么？"
+},
+"visual": "14, 15, ?, ?",
+"vlang": "",
+"answer": "16, 17",
+"wrong": [
+"16, 18",
+"17, 16",
+"15, 16"
+]
+},
+{
+"lv": 2,
+"src": "homework p077",
+"kind": "choice",
+"prompt": {
+"en": "Which two numbers come next?",
+"th": "สองจำนวนถัดไปคืออะไร",
+"zh": "接下来的两个数是什么？"
+},
+"visual": "7, 8, ?, ?",
+"vlang": "",
+"answer": "9, 10",
+"wrong": [
+"9, 11",
+"8, 9",
+"10, 11"
+]
+},
+{
+"lv": 2,
+"src": "homework p077",
+"kind": "choice",
+"prompt": {
+"en": "Which two numbers come next?",
+"th": "สองจำนวนถัดไปคืออะไร",
+"zh": "接下来的两个数是什么？"
+},
+"visual": "2, 3, ?, ?",
+"vlang": "",
+"answer": "4, 5",
+"wrong": [
+"4, 6",
+"5, 6",
+"5, 4"
+]
+},
+{
+"lv": 2,
+"src": "homework p077",
+"kind": "choice",
+"prompt": {
+"en": "Which two numbers come next?",
+"th": "สองจำนวนถัดไปคืออะไร",
+"zh": "接下来的两个数是什么？"
+},
+"visual": "5, 6, ?, ?",
+"vlang": "",
+"answer": "7, 8",
+"wrong": [
+"8, 9",
+"6, 7",
+"7, 9"
+]
+},
+{
+"lv": 2,
+"src": "homework p077",
+"kind": "choice",
+"prompt": {
+"en": "Which two numbers come next?",
+"th": "สองจำนวนถัดไปคืออะไร",
+"zh": "接下来的两个数是什么？"
+},
+"visual": "4, 5, ?, ?",
+"vlang": "",
+"answer": "6, 7",
+"wrong": [
+"6, 8",
+"5, 6",
+"7, 8"
+]
+},
+{
+"lv": 2,
+"src": "homework p077",
+"kind": "choice",
+"prompt": {
+"en": "Which two numbers come next?",
+"th": "สองจำนวนถัดไปคืออะไร",
+"zh": "接下来的两个数是什么？"
+},
+"visual": "6, 7, ?, ?",
+"vlang": "",
+"answer": "8, 9",
+"wrong": [
+"9, 10",
+"7, 8",
+"9, 8"
+]
+},
+{
+"lv": 3,
+"src": "homework p077",
+"kind": "choice",
+"prompt": {
+"en": "Which two numbers come next?",
+"th": "สองจำนวนถัดไปคืออะไร",
+"zh": "接下来的两个数是什么？"
+},
+"visual": "15, 17, ?, ?",
+"vlang": "",
+"answer": "19, 21",
+"wrong": [
+"19, 22",
+"21, 19",
+"17, 19"
+]
+},
+{
+"lv": 3,
+"src": "homework p077",
+"kind": "choice",
+"prompt": {
+"en": "Which two numbers come next?",
+"th": "สองจำนวนถัดไปคืออะไร",
+"zh": "接下来的两个数是什么？"
+},
+"visual": "12, 14, ?, ?",
+"vlang": "",
+"answer": "16, 18",
+"wrong": [
+"16, 19",
+"18, 16",
+"17, 19"
+]
+},
+{
+"lv": 3,
+"src": "homework p077",
+"kind": "choice",
+"prompt": {
+"en": "Which two numbers come next?",
+"th": "สองจำนวนถัดไปคืออะไร",
+"zh": "接下来的两个数是什么？"
+},
+"visual": "22, 24, ?, ?",
+"vlang": "",
+"answer": "26, 28",
+"wrong": [
+"26, 29",
+"28, 26",
+"24, 26"
+]
+},
+{
+"lv": 3,
+"src": "homework p077",
+"kind": "choice",
+"prompt": {
+"en": "Which two numbers come next?",
+"th": "สองจำนวนถัดไปคืออะไร",
+"zh": "接下来的两个数是什么？"
+},
+"visual": "12, 13, ?, ?",
+"vlang": "",
+"answer": "14, 15",
+"wrong": [
+"13, 14",
+"15, 16",
+"14, 16"
+]
+},
+{
+"lv": 3,
+"src": "homework p077",
+"kind": "choice",
+"prompt": {
+"en": "Which two numbers come next?",
+"th": "สองจำนวนถัดไปคืออะไร",
+"zh": "接下来的两个数是什么？"
+},
+"visual": "35, 37, ?, ?",
+"vlang": "",
+"answer": "39, 41",
+"wrong": [
+"37, 39",
+"38, 39",
+"41, 39"
+]
+},
+{
+"lv": 3,
+"src": "homework p077",
+"kind": "choice",
+"prompt": {
+"en": "Which two numbers come next?",
+"th": "สองจำนวนถัดไปคืออะไร",
+"zh": "接下来的两个数是什么？"
+},
+"visual": "11, 12, ?, ?",
+"vlang": "",
+"answer": "13, 14",
+"wrong": [
+"12, 13",
+"13, 15",
+"14, 13"
+]
+},
+{
+"lv": 1,
+"src": "homework p049",
+"kind": "choice",
+"prompt": {
+"en": "Which number is 1 less than 4?",
+"th": "เลขที่น้อยกว่า 4 อยู่ 1 คือเลขอะไร",
+"zh": "比4少1的数是几？"
+},
+"visual": "4",
+"vlang": "",
+"answer": "3",
+"wrong": [
+"5",
+"2"
+]
+},
+{
+"lv": 1,
+"src": "homework p049",
+"kind": "choice",
+"prompt": {
+"en": "Which number is 1 less than 8?",
+"th": "เลขที่น้อยกว่า 8 อยู่ 1 คือเลขอะไร",
+"zh": "比8少1的数是几？"
+},
+"visual": "8",
+"vlang": "",
+"answer": "7",
+"wrong": [
+"9",
+"5"
+]
+},
+{
+"lv": 1,
+"src": "homework p049",
+"kind": "choice",
+"prompt": {
+"en": "Which number is 1 less than 9?",
+"th": "เลขที่น้อยกว่า 9 อยู่ 1 คือเลขอะไร",
+"zh": "比9少1的数是几？"
+},
+"visual": "9",
+"vlang": "",
+"answer": "8",
+"wrong": [
+"10",
+"7"
+]
+},
+{
+"lv": 1,
+"src": "homework p049",
+"kind": "choice",
+"prompt": {
+"en": "Which number is 1 more than 3?",
+"th": "เลขที่มากกว่า 3 อยู่ 1 คือเลขอะไร",
+"zh": "比3多1的数是几？"
+},
+"visual": "3",
+"vlang": "",
+"answer": "4",
+"wrong": [
+"2",
+"5"
+]
+},
+{
+"lv": 1,
+"src": "homework p049",
+"kind": "choice",
+"prompt": {
+"en": "Which number is 1 more than 6?",
+"th": "เลขที่มากกว่า 6 อยู่ 1 คือเลขอะไร",
+"zh": "比6多1的数是几？"
+},
+"visual": "6",
+"vlang": "",
+"answer": "7",
+"wrong": [
+"5",
+"4"
+]
+},
+{
+"lv": 2,
+"src": "homework p049",
+"kind": "choice",
+"prompt": {
+"en": "Which number is 1 more than 10?",
+"th": "เลขที่มากกว่า 10 อยู่ 1 คือเลขอะไร",
+"zh": "比10多1的数是几？"
+},
+"visual": "10",
+"vlang": "",
+"answer": "11",
+"wrong": [
+"9",
+"14"
+]
+},
+{
+"lv": 2,
+"src": "homework p049",
+"kind": "choice",
+"prompt": {
+"en": "Which number is 1 less than 11?",
+"th": "เลขที่น้อยกว่า 11 อยู่ 1 คือเลขอะไร",
+"zh": "比11少1的数是几？"
+},
+"visual": "11",
+"vlang": "",
+"answer": "10",
+"wrong": [
+"12",
+"8"
+]
+},
+{
+"lv": 2,
+"src": "homework p049",
+"kind": "choice",
+"prompt": {
+"en": "Which number is 1 more than 16?",
+"th": "เลขที่มากกว่า 16 อยู่ 1 คือเลขอะไร",
+"zh": "比16多1的数是几？"
+},
+"visual": "16",
+"vlang": "",
+"answer": "17",
+"wrong": [
+"15",
+"27"
+]
+},
+{
+"lv": 2,
+"src": "homework p049",
+"kind": "choice",
+"prompt": {
+"en": "Which number is 1 less than 19?",
+"th": "เลขที่น้อยกว่า 19 อยู่ 1 คือเลขอะไร",
+"zh": "比19少1的数是几？"
+},
+"visual": "19",
+"vlang": "",
+"answer": "18",
+"wrong": [
+"20",
+"16"
+]
+},
+{
+"lv": 2,
+"src": "homework p049",
+"kind": "choice",
+"prompt": {
+"en": "Which number is 1 less than 12?",
+"th": "เลขที่น้อยกว่า 12 อยู่ 1 คือเลขอะไร",
+"zh": "比12少1的数是几？"
+},
+"visual": "12",
+"vlang": "",
+"answer": "11",
+"wrong": [
+"13",
+"8"
+]
+},
+{
+"lv": 3,
+"src": "homework p049",
+"kind": "choice",
+"prompt": {
+"en": "Which number is 1 less than 22?",
+"th": "เลขที่น้อยกว่า 22 อยู่ 1 คือเลขอะไร",
+"zh": "比22少1的数是几？"
+},
+"visual": "22",
+"vlang": "",
+"answer": "21",
+"wrong": [
+"23",
+"19"
+]
+},
+{
+"lv": 3,
+"src": "homework p049",
+"kind": "choice",
+"prompt": {
+"en": "Which number is 1 less than 29?",
+"th": "เลขที่น้อยกว่า 29 อยู่ 1 คือเลขอะไร",
+"zh": "比29少1的数是几？"
+},
+"visual": "29",
+"vlang": "",
+"answer": "28",
+"wrong": [
+"30",
+"38"
+]
+},
+{
+"lv": 3,
+"src": "homework p049",
+"kind": "choice",
+"prompt": {
+"en": "Which number is 1 less than 25?",
+"th": "เลขที่น้อยกว่า 25 อยู่ 1 คือเลขอะไร",
+"zh": "比25少1的数是几？"
+},
+"visual": "25",
+"vlang": "",
+"answer": "24",
+"wrong": [
+"26",
+"21"
+]
+},
+{
+"lv": 3,
+"src": "homework p049",
+"kind": "choice",
+"prompt": {
+"en": "Which number is 1 more than 44?",
+"th": "เลขที่มากกว่า 44 อยู่ 1 คือเลขอะไร",
+"zh": "比44多1的数是几？"
+},
+"visual": "44",
+"vlang": "",
+"answer": "45",
+"wrong": [
+"43",
+"46"
+]
+},
+{
+"lv": 1,
+"src": "homework p113",
+"kind": "write",
+"prompt": {
+"en": "Write the number that comes just after.",
+"th": "เขียนเลขที่อยู่ข้างหลัง",
+"zh": "写出后面的数。"
+},
+"visual": "6 ?",
+"vlang": "",
+"target": "7",
+"mode": "answer",
+"script": "latin"
+},
+{
+"lv": 1,
+"src": "homework p113",
+"kind": "write",
+"prompt": {
+"en": "Write the number that comes just before.",
+"th": "เขียนเลขที่อยู่ข้างหน้า",
+"zh": "写出前面的数。"
+},
+"visual": "? 7",
+"vlang": "",
+"target": "6",
+"mode": "answer",
+"script": "latin"
+},
+{
+"lv": 1,
+"src": "homework p111",
+"kind": "write",
+"prompt": {
+"en": "Write the number that comes just before.",
+"th": "เขียนเลขที่อยู่ข้างหน้า",
+"zh": "写出前面的数。"
+},
+"visual": "? 9",
+"vlang": "",
+"target": "8",
+"mode": "answer",
+"script": "latin"
+},
+{
+"lv": 1,
+"src": "homework p049",
+"kind": "write",
+"prompt": {
+"en": "Write the number that comes just before.",
+"th": "เขียนเลขที่อยู่ข้างหน้า",
+"zh": "写出前面的数。"
+},
+"visual": "? 3",
+"vlang": "",
+"target": "2",
+"mode": "answer",
+"script": "latin"
+},
+{
+"lv": 1,
+"src": "homework p111",
+"kind": "write",
+"prompt": {
+"en": "Write the number that comes just after.",
+"th": "เขียนเลขที่อยู่ข้างหลัง",
+"zh": "写出后面的数。"
+},
+"visual": "3 ?",
+"vlang": "",
+"target": "4",
+"mode": "answer",
+"script": "latin"
+},
+{
+"lv": 1,
+"src": "homework p045",
+"kind": "choice",
+"prompt": {
+"en": "Which Thai number is the smallest?",
+"th": "เลขไทยตัวไหนน้อยที่สุด",
+"zh": "哪个泰文数字最小？"
+},
+"visual": "",
+"vlang": "",
+"answer": "๑",
+"wrong": [
+"๔",
+"๗",
+"๕"
+],
+"olang": "th"
+},
+{
+"lv": 1,
+"src": "homework p009",
+"kind": "choice",
+"prompt": {
+"en": "Which Thai number is the biggest?",
+"th": "เลขไทยตัวไหนมากที่สุด",
+"zh": "哪个泰文数字最大？"
+},
+"visual": "",
+"vlang": "",
+"answer": "๘",
+"wrong": [
+"๖",
+"๑",
+"๓"
+],
+"olang": "th"
+},
+{
+"lv": 1,
+"src": "homework p009",
+"kind": "choice",
+"prompt": {
+"en": "Which Thai number is the biggest?",
+"th": "เลขไทยตัวไหนมากที่สุด",
+"zh": "哪个泰文数字最大？"
+},
+"visual": "",
+"vlang": "",
+"answer": "๖",
+"wrong": [
+"๔",
+"๑",
+"๒"
+],
+"olang": "th"
+},
+{
+"lv": 1,
+"src": "homework p045",
+"kind": "choice",
+"prompt": {
+"en": "Which Thai number is the smallest?",
+"th": "เลขไทยตัวไหนน้อยที่สุด",
+"zh": "哪个泰文数字最小？"
+},
+"visual": "",
+"vlang": "",
+"answer": "๑",
+"wrong": [
+"๙",
+"๑๐",
+"๒"
+],
+"olang": "th"
+},
+{
+"lv": 1,
+"src": "homework p045",
+"kind": "choice",
+"prompt": {
+"en": "Which Thai number is the biggest?",
+"th": "เลขไทยตัวไหนมากที่สุด",
+"zh": "哪个泰文数字最大？"
+},
+"visual": "",
+"vlang": "",
+"answer": "๕",
+"wrong": [
+"๔",
+"๑",
+"๓"
+],
+"olang": "th"
+},
+{
+"lv": 1,
+"src": "homework p045",
+"kind": "choice",
+"prompt": {
+"en": "Which Thai number is the smallest?",
+"th": "เลขไทยตัวไหนน้อยที่สุด",
+"zh": "哪个泰文数字最小？"
+},
+"visual": "",
+"vlang": "",
+"answer": "๒",
+"wrong": [
+"๘",
+"๓",
+"๑๐"
+],
+"olang": "th"
+},
+{
+"lv": 1,
+"src": "homework p045",
+"kind": "choice",
+"prompt": {
+"en": "Which Thai number is the biggest?",
+"th": "เลขไทยตัวไหนมากที่สุด",
+"zh": "哪个泰文数字最大？"
+},
+"visual": "",
+"vlang": "",
+"answer": "๑๐",
+"wrong": [
+"๘",
+"๔",
+"๖"
+],
+"olang": "th"
+},
+{
+"lv": 2,
+"src": "homework p045",
+"kind": "choice",
+"prompt": {
+"en": "Which Thai number is the smallest?",
+"th": "เลขไทยตัวไหนน้อยที่สุด",
+"zh": "哪个泰文数字最小？"
+},
+"visual": "",
+"vlang": "",
+"answer": "๕",
+"wrong": [
+"๑๐",
+"๑๙",
+"๘"
+],
+"olang": "th"
+},
+{
+"lv": 2,
+"src": "homework p101",
+"kind": "choice",
+"prompt": {
+"en": "Which Thai number is the biggest?",
+"th": "เลขไทยตัวไหนมากที่สุด",
+"zh": "哪个泰文数字最大？"
+},
+"visual": "",
+"vlang": "",
+"answer": "๒๐",
+"wrong": [
+"๑๐",
+"๑๔",
+"๗"
+],
+"olang": "th"
+},
+{
+"lv": 2,
+"src": "homework p101",
+"kind": "choice",
+"prompt": {
+"en": "Which Thai number is the biggest?",
+"th": "เลขไทยตัวไหนมากที่สุด",
+"zh": "哪个泰文数字最大？"
+},
+"visual": "",
+"vlang": "",
+"answer": "๑๘",
+"wrong": [
+"๑๖",
+"๘",
+"๖"
+],
+"olang": "th"
+},
+{
+"lv": 2,
+"src": "homework p009",
+"kind": "choice",
+"prompt": {
+"en": "Which Thai number is the smallest?",
+"th": "เลขไทยตัวไหนน้อยที่สุด",
+"zh": "哪个泰文数字最小？"
+},
+"visual": "",
+"vlang": "",
+"answer": "๙",
+"wrong": [
+"๒๐",
+"๑๖",
+"๑๐"
+],
+"olang": "th"
+},
+{
+"lv": 2,
+"src": "homework p101",
+"kind": "choice",
+"prompt": {
+"en": "Which Thai number is the smallest?",
+"th": "เลขไทยตัวไหนน้อยที่สุด",
+"zh": "哪个泰文数字最小？"
+},
+"visual": "",
+"vlang": "",
+"answer": "๙",
+"wrong": [
+"๑๔",
+"๑๙",
+"๑๖"
+],
+"olang": "th"
+},
+{
+"lv": 2,
+"src": "homework p009",
+"kind": "choice",
+"prompt": {
+"en": "Which Thai number is the smallest?",
+"th": "เลขไทยตัวไหนน้อยที่สุด",
+"zh": "哪个泰文数字最小？"
+},
+"visual": "",
+"vlang": "",
+"answer": "๑๑",
+"wrong": [
+"๑๓",
+"๑๗",
+"๑๘"
+],
+"olang": "th"
+},
+{
+"lv": 2,
+"src": "homework p045",
+"kind": "choice",
+"prompt": {
+"en": "Which Thai number is the biggest?",
+"th": "เลขไทยตัวไหนมากที่สุด",
+"zh": "哪个泰文数字最大？"
+},
+"visual": "",
+"vlang": "",
+"answer": "๑๘",
+"wrong": [
+"๘",
+"๕",
+"๙"
+],
+"olang": "th"
+},
+{
+"lv": 3,
+"src": "homework p009",
+"kind": "choice",
+"prompt": {
+"en": "Which Thai number is the biggest?",
+"th": "เลขไทยตัวไหนมากที่สุด",
+"zh": "哪个泰文数字最大？"
+},
+"visual": "",
+"vlang": "",
+"answer": "๔๕",
+"wrong": [
+"๔๑",
+"๓๘",
+"๑๑"
+],
+"olang": "th"
+},
+{
+"lv": 3,
+"src": "homework p045",
+"kind": "choice",
+"prompt": {
+"en": "Which Thai number is the biggest?",
+"th": "เลขไทยตัวไหนมากที่สุด",
+"zh": "哪个泰文数字最大？"
+},
+"visual": "",
+"vlang": "",
+"answer": "๓๔",
+"wrong": [
+"๑๑",
+"๑๔",
+"๒๐"
+],
+"olang": "th"
+},
+{
+"lv": 3,
+"src": "homework p009",
+"kind": "choice",
+"prompt": {
+"en": "Which Thai number is the biggest?",
+"th": "เลขไทยตัวไหนมากที่สุด",
+"zh": "哪个泰文数字最大？"
+},
+"visual": "",
+"vlang": "",
+"answer": "๒๓",
+"wrong": [
+"๒๐",
+"๑๙",
+"๑๓"
+],
+"olang": "th"
+},
+{
+"lv": 3,
+"src": "homework p101",
+"kind": "choice",
+"prompt": {
+"en": "Which Thai number is the biggest?",
+"th": "เลขไทยตัวไหนมากที่สุด",
+"zh": "哪个泰文数字最大？"
+},
+"visual": "",
+"vlang": "",
+"answer": "๔๕",
+"wrong": [
+"๓๓",
+"๓๑",
+"๒๓"
+],
+"olang": "th"
+},
+{
+"lv": 3,
+"src": "homework p045",
+"kind": "choice",
+"prompt": {
+"en": "Which Thai number is the biggest?",
+"th": "เลขไทยตัวไหนมากที่สุด",
+"zh": "哪个泰文数字最大？"
+},
+"visual": "",
+"vlang": "",
+"answer": "๕๐",
+"wrong": [
+"๒๒",
+"๔๙",
+"๑๙"
+],
+"olang": "th"
+},
+{
+"lv": 3,
+"src": "homework p009",
+"kind": "choice",
+"prompt": {
+"en": "Which Thai number is the smallest?",
+"th": "เลขไทยตัวไหนน้อยที่สุด",
+"zh": "哪个泰文数字最小？"
+},
+"visual": "",
+"vlang": "",
+"answer": "๒๓",
+"wrong": [
+"๒๗",
+"๔๙",
+"๔๐"
+],
+"olang": "th"
+},
+{
+"lv": 1,
+"src": "homework p025",
+"kind": "choice",
+"prompt": {
+"en": "Which word is the biggest number?",
+"th": "คำไหนเป็นจำนวนที่มากที่สุด",
+"zh": "哪个词表示的数最大？"
+},
+"visual": "",
+"vlang": "",
+"answer": "แปด",
+"wrong": [
+"ห้า",
+"หนึ่ง"
+],
+"olang": "th"
+},
+{
+"lv": 1,
+"src": "homework p105",
+"kind": "choice",
+"prompt": {
+"en": "Which word is the biggest number?",
+"th": "คำไหนเป็นจำนวนที่มากที่สุด",
+"zh": "哪个词表示的数最大？"
+},
+"visual": "",
+"vlang": "",
+"answer": "สิบ",
+"wrong": [
+"สอง",
+"หก"
+],
+"olang": "th"
+},
+{
+"lv": 1,
+"src": "homework p105",
+"kind": "choice",
+"prompt": {
+"en": "Which word is the smallest number?",
+"th": "คำไหนเป็นจำนวนที่น้อยที่สุด",
+"zh": "哪个词表示的数最小？"
+},
+"visual": "",
+"vlang": "",
+"answer": "สาม",
+"wrong": [
+"สิบ",
+"เก้า"
+],
+"olang": "th"
+},
+{
+"lv": 1,
+"src": "homework p025",
+"kind": "choice",
+"prompt": {
+"en": "Which word is the biggest number?",
+"th": "คำไหนเป็นจำนวนที่มากที่สุด",
+"zh": "哪个词表示的数最大？"
+},
+"visual": "",
+"vlang": "",
+"answer": "สิบ",
+"wrong": [
+"สี่",
+"หนึ่ง"
+],
+"olang": "th"
+},
+{
+"lv": 2,
+"src": "homework p105",
+"kind": "choice",
+"prompt": {
+"en": "Which word is the smallest number?",
+"th": "คำไหนเป็นจำนวนที่น้อยที่สุด",
+"zh": "哪个词表示的数最小？"
+},
+"visual": "",
+"vlang": "",
+"answer": "แปด",
+"wrong": [
+"ยี่สิบ",
+"สิบสอง"
+],
+"olang": "th"
+},
+{
+"lv": 2,
+"src": "homework p025",
+"kind": "choice",
+"prompt": {
+"en": "Which word is the biggest number?",
+"th": "คำไหนเป็นจำนวนที่มากที่สุด",
+"zh": "哪个词表示的数最大？"
+},
+"visual": "",
+"vlang": "",
+"answer": "สิบสาม",
+"wrong": [
+"สิบ",
+"สิบสอง"
+],
+"olang": "th"
+},
+{
+"lv": 2,
+"src": "homework p105",
+"kind": "choice",
+"prompt": {
+"en": "Which word is the smallest number?",
+"th": "คำไหนเป็นจำนวนที่น้อยที่สุด",
+"zh": "哪个词表示的数最小？"
+},
+"visual": "",
+"vlang": "",
+"answer": "หก",
+"wrong": [
+"ยี่สิบ",
+"สิบ"
+],
+"olang": "th"
+},
+{
+"lv": 2,
+"src": "homework p105",
+"kind": "choice",
+"prompt": {
+"en": "Which word is the biggest number?",
+"th": "คำไหนเป็นจำนวนที่มากที่สุด",
+"zh": "哪个词表示的数最大？"
+},
+"visual": "",
+"vlang": "",
+"answer": "สิบห้า",
+"wrong": [
+"สิบ",
+"สิบสาม"
+],
+"olang": "th"
+},
+{
+"lv": 2,
+"src": "homework p025",
+"kind": "choice",
+"prompt": {
+"en": "Which word is the smallest number?",
+"th": "คำไหนเป็นจำนวนที่น้อยที่สุด",
+"zh": "哪个词表示的数最小？"
+},
+"visual": "",
+"vlang": "",
+"answer": "แปด",
+"wrong": [
+"เก้า",
+"สิบสาม"
+],
+"olang": "th"
+},
+{
+"lv": 2,
+"src": "homework p025",
+"kind": "choice",
+"prompt": {
+"en": "Which word is the biggest number?",
+"th": "คำไหนเป็นจำนวนที่มากที่สุด",
+"zh": "哪个词表示的数最大？"
+},
+"visual": "",
+"vlang": "",
+"answer": "สิบหก",
+"wrong": [
+"หก",
+"สิบสอง"
+],
+"olang": "th"
+},
+{
+"lv": 3,
+"src": "homework p025",
+"kind": "choice",
+"prompt": {
+"en": "Which word is the smallest number?",
+"th": "คำไหนเป็นจำนวนที่น้อยที่สุด",
+"zh": "哪个词表示的数最小？"
+},
+"visual": "",
+"vlang": "",
+"answer": "สิบแปด",
+"wrong": [
+"สามสิบห้า",
+"สามสิบเจ็ด",
+"ยี่สิบ"
+],
+"olang": "th"
+},
+{
+"lv": 3,
+"src": "homework p105",
+"kind": "choice",
+"prompt": {
+"en": "Which word is the smallest number?",
+"th": "คำไหนเป็นจำนวนที่น้อยที่สุด",
+"zh": "哪个词表示的数最小？"
+},
+"visual": "",
+"vlang": "",
+"answer": "ยี่สิบห้า",
+"wrong": [
+"สามสิบแปด",
+"สามสิบสอง",
+"สามสิบเจ็ด"
+],
+"olang": "th"
+},
+{
+"lv": 3,
+"src": "homework p105",
+"kind": "choice",
+"prompt": {
+"en": "Which word is the smallest number?",
+"th": "คำไหนเป็นจำนวนที่น้อยที่สุด",
+"zh": "哪个词表示的数最小？"
+},
+"visual": "",
+"vlang": "",
+"answer": "ยี่สิบสาม",
+"wrong": [
+"สามสิบ",
+"สี่สิบหก",
+"สามสิบเอ็ด"
+],
+"olang": "th"
+},
+{
+"lv": 3,
+"src": "homework p105",
+"kind": "choice",
+"prompt": {
+"en": "Which word is the biggest number?",
+"th": "คำไหนเป็นจำนวนที่มากที่สุด",
+"zh": "哪个词表示的数最大？"
+},
+"visual": "",
+"vlang": "",
+"answer": "สี่สิบสาม",
+"wrong": [
+"สามสิบหก",
+"ยี่สิบแปด",
+"สิบแปด"
+],
+"olang": "th"
+},
+{
+"lv": 3,
+"src": "homework p025",
+"kind": "choice",
+"prompt": {
+"en": "Which word is the smallest number?",
+"th": "คำไหนเป็นจำนวนที่น้อยที่สุด",
+"zh": "哪个词表示的数最小？"
+},
+"visual": "",
+"vlang": "",
+"answer": "สามสิบห้า",
+"wrong": [
+"สี่สิบแปด",
+"สี่สิบหก",
+"สามสิบหก"
+],
+"olang": "th"
+},
+{
+"lv": 3,
+"src": "homework p025",
+"kind": "choice",
+"prompt": {
+"en": "Which word is the smallest number?",
+"th": "คำไหนเป็นจำนวนที่น้อยที่สุด",
+"zh": "哪个词表示的数最小？"
+},
+"visual": "",
+"vlang": "",
+"answer": "สิบแปด",
+"wrong": [
+"สี่สิบสาม",
+"ยี่สิบสี่",
+"สามสิบ"
+],
+"olang": "th"
+},
+{
+"lv": 2,
+"src": "homework p005",
+"kind": "choice",
+"prompt": {
+"en": "Which number is bigger than this one?",
+"th": "จำนวนไหนมากกว่าจำนวนนี้",
+"zh": "哪个数比它大？"
+},
+"visual": "6",
+"vlang": "",
+"answer": "8",
+"wrong": [
+"4",
+"1",
+"2"
+]
+},
+{
+"lv": 2,
+"src": "homework p005",
+"kind": "choice",
+"prompt": {
+"en": "Which number is smaller than this one?",
+"th": "จำนวนไหนน้อยกว่าจำนวนนี้",
+"zh": "哪个数比它小？"
+},
+"visual": "๘",
+"vlang": "th",
+"answer": "5",
+"wrong": [
+"10",
+"20",
+"9"
+]
+},
+{
+"lv": 2,
+"src": "homework p005",
+"kind": "choice",
+"prompt": {
+"en": "Which number is bigger than this one?",
+"th": "จำนวนไหนมากกว่าจำนวนนี้",
+"zh": "哪个数比它大？"
+},
+"visual": "๗",
+"vlang": "th",
+"answer": "11",
+"wrong": [
+"1",
+"5",
+"2"
+]
+},
+{
+"lv": 2,
+"src": "homework p005",
+"kind": "choice",
+"prompt": {
+"en": "Which number is smaller than this one?",
+"th": "จำนวนไหนน้อยกว่าจำนวนนี้",
+"zh": "哪个数比它小？"
+},
+"visual": "9",
+"vlang": "",
+"answer": "5",
+"wrong": [
+"18",
+"11",
+"19"
+]
+},
+{
+"lv": 2,
+"src": "homework p005",
+"kind": "choice",
+"prompt": {
+"en": "Which number is smaller than this one?",
+"th": "จำนวนไหนน้อยกว่าจำนวนนี้",
+"zh": "哪个数比它小？"
+},
+"visual": "๑๔",
+"vlang": "th",
+"answer": "9",
+"wrong": [
+"18",
+"16",
+"21"
+]
+},
+{
+"lv": 2,
+"src": "homework p005",
+"kind": "choice",
+"prompt": {
+"en": "Which number is bigger than this one?",
+"th": "จำนวนไหนมากกว่าจำนวนนี้",
+"zh": "哪个数比它大？"
+},
+"visual": "15",
+"vlang": "",
+"answer": "17",
+"wrong": [
+"3",
+"12",
+"11"
+]
+},
+{
+"lv": 3,
+"src": "homework p005",
+"kind": "choice",
+"prompt": {
+"en": "Which number is smaller than this one?",
+"th": "จำนวนไหนน้อยกว่าจำนวนนี้",
+"zh": "哪个数比它小？"
+},
+"visual": "๔๕",
+"vlang": "th",
+"answer": "30",
+"wrong": [
+"56",
+"51",
+"54"
+]
+},
+{
+"lv": 3,
+"src": "homework p005",
+"kind": "choice",
+"prompt": {
+"en": "Which number is smaller than this one?",
+"th": "จำนวนไหนน้อยกว่าจำนวนนี้",
+"zh": "哪个数比它小？"
+},
+"visual": "25",
+"vlang": "",
+"answer": "22",
+"wrong": [
+"29",
+"36",
+"30"
+]
+},
+{
+"lv": 3,
+"src": "homework p005",
+"kind": "choice",
+"prompt": {
+"en": "Which number is smaller than this one?",
+"th": "จำนวนไหนน้อยกว่าจำนวนนี้",
+"zh": "哪个数比它小？"
+},
+"visual": "33",
+"vlang": "",
+"answer": "25",
+"wrong": [
+"34",
+"37",
+"36"
+]
+},
+{
+"lv": 3,
+"src": "homework p005",
+"kind": "choice",
+"prompt": {
+"en": "Which number is smaller than this one?",
+"th": "จำนวนไหนน้อยกว่าจำนวนนี้",
+"zh": "哪个数比它小？"
+},
+"visual": "๓๖",
+"vlang": "th",
+"answer": "25",
+"wrong": [
+"46",
+"47",
+"41"
+]
+},
+{
+"lv": 3,
+"src": "homework p005",
+"kind": "choice",
+"prompt": {
+"en": "Which number is bigger than this one?",
+"th": "จำนวนไหนมากกว่าจำนวนนี้",
+"zh": "哪个数比它大？"
+},
+"visual": "45",
+"vlang": "",
+"answer": "59",
+"wrong": [
+"41",
+"35",
+"40"
+]
+},
+{
+"lv": 3,
+"src": "homework p005",
+"kind": "choice",
+"prompt": {
+"en": "Which number is smaller than this one?",
+"th": "จำนวนไหนน้อยกว่าจำนวนนี้",
+"zh": "哪个数比它小？"
+},
+"visual": "๓๖",
+"vlang": "th",
+"answer": "21",
+"wrong": [
+"47",
+"44",
+"45"
+]
+},
+{
+"lv": 2,
+"src": "homework p055",
+"kind": "choice",
+"prompt": {
+"en": "Which row goes from small to big?",
+"th": "แถวไหนเรียงจากน้อยไปมาก",
+"zh": "哪一行是从小到大？"
+},
+"visual": "",
+"vlang": "",
+"answer": "14 15 19",
+"wrong": [
+"15 19 14",
+"19 15 14",
+"14 19 15"
+]
+},
+{
+"lv": 2,
+"src": "homework p055",
+"kind": "choice",
+"prompt": {
+"en": "Which row goes from small to big?",
+"th": "แถวไหนเรียงจากน้อยไปมาก",
+"zh": "哪一行是从小到大？"
+},
+"visual": "",
+"vlang": "",
+"answer": "3 9 11",
+"wrong": [
+"11 3 9",
+"11 9 3",
+"9 3 11"
+]
+},
+{
+"lv": 2,
+"src": "homework p055",
+"kind": "choice",
+"prompt": {
+"en": "Which row goes from small to big?",
+"th": "แถวไหนเรียงจากน้อยไปมาก",
+"zh": "哪一行是从小到大？"
+},
+"visual": "",
+"vlang": "",
+"answer": "6 7 13",
+"wrong": [
+"13 6 7",
+"7 13 6",
+"6 13 7"
+]
+},
+{
+"lv": 2,
+"src": "homework p055",
+"kind": "choice",
+"prompt": {
+"en": "Which row goes from big to small?",
+"th": "แถวไหนเรียงจากมากไปน้อย",
+"zh": "哪一行是从大到小？"
+},
+"visual": "",
+"vlang": "",
+"answer": "14 12 9",
+"wrong": [
+"9 12 14",
+"12 14 9",
+"9 14 12"
+]
+},
+{
+"lv": 2,
+"src": "homework p055",
+"kind": "choice",
+"prompt": {
+"en": "Which row goes from big to small?",
+"th": "แถวไหนเรียงจากมากไปน้อย",
+"zh": "哪一行是从大到小？"
+},
+"visual": "",
+"vlang": "",
+"answer": "12 6 5",
+"wrong": [
+"12 5 6",
+"5 12 6",
+"6 12 5"
+]
+},
+{
+"lv": 2,
+"src": "homework p055",
+"kind": "choice",
+"prompt": {
+"en": "Which row goes from small to big?",
+"th": "แถวไหนเรียงจากน้อยไปมาก",
+"zh": "哪一行是从小到大？"
+},
+"visual": "",
+"vlang": "",
+"answer": "1 5 11",
+"wrong": [
+"11 5 1",
+"5 1 11",
+"1 11 5"
+]
+},
+{
+"lv": 3,
+"src": "homework p055",
+"kind": "choice",
+"prompt": {
+"en": "Which row goes from small to big?",
+"th": "แถวไหนเรียงจากน้อยไปมาก",
+"zh": "哪一行是从小到大？"
+},
+"visual": "",
+"vlang": "",
+"answer": "10 22 28 37",
+"wrong": [
+"10 28 22 37",
+"28 10 22 37",
+"22 37 10 28"
+]
+},
+{
+"lv": 3,
+"src": "homework p055",
+"kind": "choice",
+"prompt": {
+"en": "Which row goes from small to big?",
+"th": "แถวไหนเรียงจากน้อยไปมาก",
+"zh": "哪一行是从小到大？"
+},
+"visual": "",
+"vlang": "",
+"answer": "18 28 33 40",
+"wrong": [
+"28 40 33 18",
+"28 33 40 18",
+"40 33 18 28"
+]
+},
+{
+"lv": 3,
+"src": "homework p055",
+"kind": "choice",
+"prompt": {
+"en": "Which row goes from small to big?",
+"th": "แถวไหนเรียงจากน้อยไปมาก",
+"zh": "哪一行是从小到大？"
+},
+"visual": "",
+"vlang": "",
+"answer": "11 21 24 26",
+"wrong": [
+"24 11 26 21",
+"11 24 26 21",
+"24 11 21 26"
+]
+},
+{
+"lv": 3,
+"src": "homework p055",
+"kind": "choice",
+"prompt": {
+"en": "Which row goes from big to small?",
+"th": "แถวไหนเรียงจากมากไปน้อย",
+"zh": "哪一行是从大到小？"
+},
+"visual": "",
+"vlang": "",
+"answer": "38 19 18 11",
+"wrong": [
+"38 11 18 19",
+"38 11 19 18",
+"11 18 19 38"
+]
+},
+{
+"lv": 3,
+"src": "homework p055",
+"kind": "choice",
+"prompt": {
+"en": "Which row goes from big to small?",
+"th": "แถวไหนเรียงจากมากไปน้อย",
+"zh": "哪一行是从大到小？"
+},
+"visual": "",
+"vlang": "",
+"answer": "28 24 23 15",
+"wrong": [
+"23 15 28 24",
+"15 23 28 24",
+"23 28 15 24"
+]
+},
+{
+"lv": 3,
+"src": "homework p055",
+"kind": "choice",
+"prompt": {
+"en": "Which row goes from big to small?",
+"th": "แถวไหนเรียงจากมากไปน้อย",
+"zh": "哪一行是从大到小？"
+},
+"visual": "",
+"vlang": "",
+"answer": "39 36 27 13",
+"wrong": [
+"27 36 39 13",
+"13 36 27 39",
+"39 36 13 27"
+]
+},
+{
+"lv": 2,
+"src": "homework p039",
+"kind": "choice",
+"prompt": {
+"en": "Which one is true?",
+"th": "ข้อไหนถูกต้อง",
+"zh": "哪个是对的？"
+},
+"visual": "",
+"vlang": "",
+"answer": "13 < 20",
+"wrong": [
+"13 > 20",
+"17 = 7",
+"2 > 19"
+]
+},
+{
+"lv": 2,
+"src": "homework p039",
+"kind": "choice",
+"prompt": {
+"en": "Which one is true?",
+"th": "ข้อไหนถูกต้อง",
+"zh": "哪个是对的？"
+},
+"visual": "",
+"vlang": "",
+"answer": "6 < 11",
+"wrong": [
+"6 > 11",
+"17 < 2",
+"4 = 1"
+]
+},
+{
+"lv": 2,
+"src": "homework p039",
+"kind": "choice",
+"prompt": {
+"en": "Which one is true?",
+"th": "ข้อไหนถูกต้อง",
+"zh": "哪个是对的？"
+},
+"visual": "",
+"vlang": "",
+"answer": "13 < 16",
+"wrong": [
+"13 > 16",
+"8 > 16",
+"1 > 20"
+]
+},
+{
+"lv": 2,
+"src": "homework p039",
+"kind": "choice",
+"prompt": {
+"en": "Which one is true?",
+"th": "ข้อไหนถูกต้อง",
+"zh": "哪个是对的？"
+},
+"visual": "",
+"vlang": "",
+"answer": "16 > 7",
+"wrong": [
+"16 < 7",
+"8 > 12",
+"14 > 18"
+]
+},
+{
+"lv": 2,
+"src": "homework p039",
+"kind": "choice",
+"prompt": {
+"en": "Which one is true?",
+"th": "ข้อไหนถูกต้อง",
+"zh": "哪个是对的？"
+},
+"visual": "",
+"vlang": "",
+"answer": "1 < 19",
+"wrong": [
+"1 > 19",
+"9 = 19",
+"8 = 12"
+]
+},
+{
+"lv": 2,
+"src": "homework p039",
+"kind": "choice",
+"prompt": {
+"en": "Which one is true?",
+"th": "ข้อไหนถูกต้อง",
+"zh": "哪个是对的？"
+},
+"visual": "",
+"vlang": "",
+"answer": "8 < 17",
+"wrong": [
+"8 > 17",
+"2 > 12",
+"15 = 17"
+]
+},
+{
+"lv": 3,
+"src": "homework p039",
+"kind": "choice",
+"prompt": {
+"en": "Which one is true?",
+"th": "ข้อไหนถูกต้อง",
+"zh": "哪个是对的？"
+},
+"visual": "",
+"vlang": "",
+"answer": "18 > ๑๑",
+"wrong": [
+"18 < ๑๑",
+"13 > ๓๙",
+"23 < ๑๘"
+],
+"olang": "th"
+},
+{
+"lv": 3,
+"src": "homework p039",
+"kind": "choice",
+"prompt": {
+"en": "Which one is true?",
+"th": "ข้อไหนถูกต้อง",
+"zh": "哪个是对的？"
+},
+"visual": "",
+"vlang": "",
+"answer": "20 < 43",
+"wrong": [
+"20 > 43",
+"32 < 11",
+"2 > 30"
+],
+"olang": "th"
+},
+{
+"lv": 3,
+"src": "homework p039",
+"kind": "choice",
+"prompt": {
+"en": "Which one is true?",
+"th": "ข้อไหนถูกต้อง",
+"zh": "哪个是对的？"
+},
+"visual": "",
+"vlang": "",
+"answer": "๔๑ > ๑๖",
+"wrong": [
+"๔๑ < ๑๖",
+"๔๔ = ๔๗",
+"๒๕ = ๑๑"
+],
+"olang": "th"
+},
+{
+"lv": 3,
+"src": "homework p039",
+"kind": "choice",
+"prompt": {
+"en": "Which one is true?",
+"th": "ข้อไหนถูกต้อง",
+"zh": "哪个是对的？"
+},
+"visual": "",
+"vlang": "",
+"answer": "๓๓ > ๔",
+"wrong": [
+"๓๓ < ๔",
+"๒๖ > ๒๘",
+"๙ > ๑๔"
+],
+"olang": "th"
+},
+{
+"lv": 3,
+"src": "homework p039",
+"kind": "choice",
+"prompt": {
+"en": "Which one is true?",
+"th": "ข้อไหนถูกต้อง",
+"zh": "哪个是对的？"
+},
+"visual": "",
+"vlang": "",
+"answer": "24 > 20",
+"wrong": [
+"24 < 20",
+"9 = 28",
+"17 = 48"
+],
+"olang": "th"
+},
+{
+"lv": 3,
+"src": "homework p039",
+"kind": "choice",
+"prompt": {
+"en": "Which one is true?",
+"th": "ข้อไหนถูกต้อง",
+"zh": "哪个是对的？"
+},
+"visual": "",
+"vlang": "",
+"answer": "๓๐ > 9",
+"wrong": [
+"๓๐ < 9",
+"๓๐ = 46",
+"๑๕ = 3"
+],
+"olang": "th"
+},
+{
+"lv": 2,
+"src": "homework p015",
+"kind": "choice",
+"prompt": {
+"en": "Which sign is right?",
+"th": "ควรใส่เครื่องหมายอะไร",
+"zh": "应该填哪个符号？"
+},
+"visual": "๙ ? เก้า",
+"vlang": "th",
+"answer": "=",
+"wrong": [
+">",
+"<"
+]
+},
+{
+"lv": 2,
+"src": "homework p099",
+"kind": "choice",
+"prompt": {
+"en": "Which sign is right?",
+"th": "ควรใส่เครื่องหมายอะไร",
+"zh": "应该填哪个符号？"
+},
+"visual": "๒๐ ? สิบเจ็ด",
+"vlang": "th",
+"answer": ">",
+"wrong": [
+"<",
+"="
+]
+},
+{
+"lv": 2,
+"src": "homework p015",
+"kind": "choice",
+"prompt": {
+"en": "Which sign is right?",
+"th": "ควรใส่เครื่องหมายอะไร",
+"zh": "应该填哪个符号？"
+},
+"visual": "สิบเก้า ? ๑๗",
+"vlang": "th",
+"answer": ">",
+"wrong": [
+"<",
+"="
+]
+},
+{
+"lv": 2,
+"src": "homework p015",
+"kind": "choice",
+"prompt": {
+"en": "Which sign is right?",
+"th": "ควรใส่เครื่องหมายอะไร",
+"zh": "应该填哪个符号？"
+},
+"visual": "๗ ? 6",
+"vlang": "th",
+"answer": ">",
+"wrong": [
+"<",
+"="
+]
+},
+{
+"lv": 2,
+"src": "homework p107",
+"kind": "choice",
+"prompt": {
+"en": "Which sign is right?",
+"th": "ควรใส่เครื่องหมายอะไร",
+"zh": "应该填哪个符号？"
+},
+"visual": "๕ ? 8",
+"vlang": "th",
+"answer": "<",
+"wrong": [
+">",
+"="
+]
+},
+{
+"lv": 2,
+"src": "homework p015",
+"kind": "choice",
+"prompt": {
+"en": "Which sign is right?",
+"th": "ควรใส่เครื่องหมายอะไร",
+"zh": "应该填哪个符号？"
+},
+"visual": "แปด ? ๔",
+"vlang": "th",
+"answer": ">",
+"wrong": [
+"<",
+"="
+]
+},
+{
+"lv": 3,
+"src": "homework p099",
+"kind": "choice",
+"prompt": {
+"en": "Which sign is right?",
+"th": "ควรใส่เครื่องหมายอะไร",
+"zh": "应该填哪个符号？"
+},
+"visual": "๔๒ ? 28",
+"vlang": "th",
+"answer": ">",
+"wrong": [
+"<",
+"="
+]
+},
+{
+"lv": 3,
+"src": "homework p107",
+"kind": "choice",
+"prompt": {
+"en": "Which sign is right?",
+"th": "ควรใส่เครื่องหมายอะไร",
+"zh": "应该填哪个符号？"
+},
+"visual": "๔๐ ? 11",
+"vlang": "th",
+"answer": ">",
+"wrong": [
+"<",
+"="
+]
+},
+{
+"lv": 3,
+"src": "homework p011",
+"kind": "choice",
+"prompt": {
+"en": "Which sign is right?",
+"th": "ควรใส่เครื่องหมายอะไร",
+"zh": "应该填哪个符号？"
+},
+"visual": "๔๕ ? สี่สิบห้า",
+"vlang": "th",
+"answer": "=",
+"wrong": [
+">",
+"<"
+]
+},
+{
+"lv": 3,
+"src": "homework p099",
+"kind": "choice",
+"prompt": {
+"en": "Which sign is right?",
+"th": "ควรใส่เครื่องหมายอะไร",
+"zh": "应该填哪个符号？"
+},
+"visual": "สามสิบหก ? 36",
+"vlang": "th",
+"answer": "=",
+"wrong": [
+">",
+"<"
+]
+},
+{
+"lv": 3,
+"src": "homework p015",
+"kind": "choice",
+"prompt": {
+"en": "Which sign is right?",
+"th": "ควรใส่เครื่องหมายอะไร",
+"zh": "应该填哪个符号？"
+},
+"visual": "๒๖ ? ยี่สิบสอง",
+"vlang": "th",
+"answer": ">",
+"wrong": [
+"<",
+"="
+]
+},
+{
+"lv": 3,
+"src": "homework p015",
+"kind": "choice",
+"prompt": {
+"en": "Which sign is right?",
+"th": "ควรใส่เครื่องหมายอะไร",
+"zh": "应该填哪个符号？"
+},
+"visual": "๒๓ ? สิบแปด",
+"vlang": "th",
+"answer": ">",
+"wrong": [
+"<",
+"="
+]
+},
+{
+"lv": 2,
+"src": "homework p017",
+"kind": "choice",
+"prompt": {
+"en": "How many more is 10 than 7?",
+"th": "10 มากกว่า 7 อยู่เท่าไร",
+"zh": "10比7多几？"
+},
+"visual": "10 ↔ 7",
+"vlang": "",
+"answer": "3",
+"wrong": [
+"17",
+"2",
+"5"
+]
+},
+{
+"lv": 2,
+"src": "homework p017",
+"kind": "choice",
+"prompt": {
+"en": "How many more is 11 than 2?",
+"th": "11 มากกว่า 2 อยู่เท่าไร",
+"zh": "11比2多几？"
+},
+"visual": "11 ↔ 2",
+"vlang": "",
+"answer": "9",
+"wrong": [
+"13",
+"7",
+"6"
+]
+},
+{
+"lv": 2,
+"src": "homework p015",
+"kind": "choice",
+"prompt": {
+"en": "How many less is 4 than 13?",
+"th": "4 น้อยกว่า 13 อยู่เท่าไร",
+"zh": "4比13少几？"
+},
+"visual": "4 ↔ 13",
+"vlang": "",
+"answer": "9",
+"wrong": [
+"17",
+"8",
+"6"
+]
+},
+{
+"lv": 2,
+"src": "homework p017",
+"kind": "choice",
+"prompt": {
+"en": "How many more is 13 than 8?",
+"th": "13 มากกว่า 8 อยู่เท่าไร",
+"zh": "13比8多几？"
+},
+"visual": "13 ↔ 8",
+"vlang": "",
+"answer": "5",
+"wrong": [
+"21",
+"7",
+"3"
+]
+},
+{
+"lv": 2,
+"src": "homework p015",
+"kind": "choice",
+"prompt": {
+"en": "How many less is 10 than 19?",
+"th": "10 น้อยกว่า 19 อยู่เท่าไร",
+"zh": "10比19少几？"
+},
+"visual": "10 ↔ 19",
+"vlang": "",
+"answer": "9",
+"wrong": [
+"29",
+"8",
+"10"
+]
+},
+{
+"lv": 2,
+"src": "homework p103",
+"kind": "choice",
+"prompt": {
+"en": "How many more is 14 than 9?",
+"th": "14 มากกว่า 9 อยู่เท่าไร",
+"zh": "14比9多几？"
+},
+"visual": "14 ↔ 9",
+"vlang": "",
+"answer": "5",
+"wrong": [
+"23",
+"7",
+"4"
+]
+},
+{
+"lv": 3,
+"src": "homework p017",
+"kind": "choice",
+"prompt": {
+"en": "How many more is 19 than 17?",
+"th": "19 มากกว่า 17 อยู่เท่าไร",
+"zh": "19比17多几？"
+},
+"visual": "19 ↔ 17",
+"vlang": "",
+"answer": "2",
+"wrong": [
+"3",
+"4",
+"1"
+]
+},
+{
+"lv": 3,
+"src": "homework p015",
+"kind": "choice",
+"prompt": {
+"en": "How many less is 1 than 10?",
+"th": "1 น้อยกว่า 10 อยู่เท่าไร",
+"zh": "1比10少几？"
+},
+"visual": "1 ↔ 10",
+"vlang": "",
+"answer": "9",
+"wrong": [
+"11",
+"8",
+"10"
+]
+},
+{
+"lv": 3,
+"src": "homework p017",
+"kind": "choice",
+"prompt": {
+"en": "How many less is 17 than 24?",
+"th": "17 น้อยกว่า 24 อยู่เท่าไร",
+"zh": "17比24少几？"
+},
+"visual": "17 ↔ 24",
+"vlang": "",
+"answer": "7",
+"wrong": [
+"8",
+"4",
+"10"
+]
+},
+{
+"lv": 3,
+"src": "homework p017",
+"kind": "choice",
+"prompt": {
+"en": "How many more is 44 than 25?",
+"th": "44 มากกว่า 25 อยู่เท่าไร",
+"zh": "44比25多几？"
+},
+"visual": "44 ↔ 25",
+"vlang": "",
+"answer": "19",
+"wrong": [
+"20",
+"9",
+"22"
+]
+},
+{
+"lv": 3,
+"src": "homework p103",
+"kind": "choice",
+"prompt": {
+"en": "How many more is 44 than 38?",
+"th": "44 มากกว่า 38 อยู่เท่าไร",
+"zh": "44比38多几？"
+},
+"visual": "44 ↔ 38",
+"vlang": "",
+"answer": "6",
+"wrong": [
+"7",
+"3",
+"8"
+]
+},
+{
+"lv": 3,
+"src": "homework p017",
+"kind": "choice",
+"prompt": {
+"en": "How many more is 30 than 15?",
+"th": "30 มากกว่า 15 อยู่เท่าไร",
+"zh": "30比15多几？"
+},
+"visual": "30 ↔ 15",
+"vlang": "",
+"answer": "15",
+"wrong": [
+"16",
+"13",
+"5"
+]
+},
+{
+"lv": 1,
+"src": "homework p045",
+"kind": "order",
+"prompt": {
+"en": "Put the Thai numbers in order, smallest first.",
+"th": "เรียงเลขไทยจากน้อยไปมาก",
+"zh": "把泰文数字从小到大排一排。"
+},
+"visual": "",
+"vlang": "",
+"tiles": [
+"๑",
+"๓",
+"๕",
+"๘"
+],
+"olang": "th"
+},
+{
+"lv": 1,
+"src": "homework p091",
+"kind": "order",
+"prompt": {
+"en": "Put the Thai numbers in order, smallest first.",
+"th": "เรียงเลขไทยจากน้อยไปมาก",
+"zh": "把泰文数字从小到大排一排。"
+},
+"visual": "",
+"vlang": "",
+"tiles": [
+"๓",
+"๕",
+"๗",
+"๘"
+],
+"olang": "th"
+},
+{
+"lv": 1,
+"src": "homework p091",
+"kind": "order",
+"prompt": {
+"en": "Put the Thai numbers in order, smallest first.",
+"th": "เรียงเลขไทยจากน้อยไปมาก",
+"zh": "把泰文数字从小到大排一排。"
+},
+"visual": "",
+"vlang": "",
+"tiles": [
+"๒",
+"๖",
+"๘",
+"๙"
+],
+"olang": "th"
+},
+{
+"lv": 1,
+"src": "homework p027",
+"kind": "order",
+"prompt": {
+"en": "Put the Thai numbers in order, smallest first.",
+"th": "เรียงเลขไทยจากน้อยไปมาก",
+"zh": "把泰文数字从小到大排一排。"
+},
+"visual": "",
+"vlang": "",
+"tiles": [
+"๒",
+"๔",
+"๘",
+"๑๐"
+],
+"olang": "th"
+},
+{
+"lv": 1,
+"src": "homework p045",
+"kind": "order",
+"prompt": {
+"en": "Put the Thai numbers in order, smallest first.",
+"th": "เรียงเลขไทยจากน้อยไปมาก",
+"zh": "把泰文数字从小到大排一排。"
+},
+"visual": "",
+"vlang": "",
+"tiles": [
+"๑",
+"๓",
+"๔",
+"๘"
+],
+"olang": "th"
+},
+{
+"lv": 1,
+"src": "homework p091",
+"kind": "order",
+"prompt": {
+"en": "Put the Thai numbers in order, smallest first.",
+"th": "เรียงเลขไทยจากน้อยไปมาก",
+"zh": "把泰文数字从小到大排一排。"
+},
+"visual": "",
+"vlang": "",
+"tiles": [
+"๑",
+"๒",
+"๓",
+"๔"
+],
+"olang": "th"
+},
+{
+"lv": 2,
+"src": "homework p091",
+"kind": "order",
+"prompt": {
+"en": "Put the Thai numbers in order, smallest first.",
+"th": "เรียงเลขไทยจากน้อยไปมาก",
+"zh": "把泰文数字从小到大排一排。"
+},
+"visual": "",
+"vlang": "",
+"tiles": [
+"๔",
+"๑๐",
+"๑๕",
+"๑๙"
+],
+"olang": "th"
+},
+{
+"lv": 2,
+"src": "homework p027",
+"kind": "order",
+"prompt": {
+"en": "Put the Thai numbers in order, smallest first.",
+"th": "เรียงเลขไทยจากน้อยไปมาก",
+"zh": "把泰文数字从小到大排一排。"
+},
+"visual": "",
+"vlang": "",
+"tiles": [
+"๗",
+"๙",
+"๑๓",
+"๑๕"
+],
+"olang": "th"
+},
+{
+"lv": 2,
+"src": "homework p045",
+"kind": "order",
+"prompt": {
+"en": "Put the Thai numbers in order, smallest first.",
+"th": "เรียงเลขไทยจากน้อยไปมาก",
+"zh": "把泰文数字从小到大排一排。"
+},
+"visual": "",
+"vlang": "",
+"tiles": [
+"๑๒",
+"๑๔",
+"๑๗",
+"๑๙"
+],
+"olang": "th"
+},
+{
+"lv": 2,
+"src": "homework p045",
+"kind": "order",
+"prompt": {
+"en": "Put the Thai numbers in order, smallest first.",
+"th": "เรียงเลขไทยจากน้อยไปมาก",
+"zh": "把泰文数字从小到大排一排。"
+},
+"visual": "",
+"vlang": "",
+"tiles": [
+"๗",
+"๑๕",
+"๑๖",
+"๑๗"
+],
+"olang": "th"
+},
+{
+"lv": 2,
+"src": "homework p029",
+"kind": "order",
+"prompt": {
+"en": "Put the Thai numbers in order, smallest first.",
+"th": "เรียงเลขไทยจากน้อยไปมาก",
+"zh": "把泰文数字从小到大排一排。"
+},
+"visual": "",
+"vlang": "",
+"tiles": [
+"๑",
+"๖",
+"๑๑",
+"๑๕"
+],
+"olang": "th"
+},
+{
+"lv": 3,
+"src": "homework p091",
+"kind": "order",
+"prompt": {
+"en": "Put the Thai numbers in order, smallest first.",
+"th": "เรียงเลขไทยจากน้อยไปมาก",
+"zh": "把泰文数字从小到大排一排。"
+},
+"visual": "",
+"vlang": "",
+"tiles": [
+"๑๔",
+"๒๗",
+"๔๑",
+"๔๔",
+"๔๗"
+],
+"olang": "th"
+},
+{
+"lv": 3,
+"src": "homework p091",
+"kind": "order",
+"prompt": {
+"en": "Put the Thai numbers in order, smallest first.",
+"th": "เรียงเลขไทยจากน้อยไปมาก",
+"zh": "把泰文数字从小到大排一排。"
+},
+"visual": "",
+"vlang": "",
+"tiles": [
+"๒๓",
+"๓๑",
+"๓๖",
+"๔๒",
+"๔๔"
+],
+"olang": "th"
+},
+{
+"lv": 3,
+"src": "homework p027",
+"kind": "order",
+"prompt": {
+"en": "Put the Thai numbers in order, smallest first.",
+"th": "เรียงเลขไทยจากน้อยไปมาก",
+"zh": "把泰文数字从小到大排一排。"
+},
+"visual": "",
+"vlang": "",
+"tiles": [
+"๑๑",
+"๒๖",
+"๓๓",
+"๔๕",
+"๔๘"
+],
+"olang": "th"
+},
+{
+"lv": 3,
+"src": "homework p029",
+"kind": "order",
+"prompt": {
+"en": "Put the Thai numbers in order, smallest first.",
+"th": "เรียงเลขไทยจากน้อยไปมาก",
+"zh": "把泰文数字从小到大排一排。"
+},
+"visual": "",
+"vlang": "",
+"tiles": [
+"๑๗",
+"๒๒",
+"๒๔",
+"๓๔",
+"๔๔"
+],
+"olang": "th"
+},
+{
+"lv": 3,
+"src": "homework p027",
+"kind": "order",
+"prompt": {
+"en": "Put the Thai numbers in order, smallest first.",
+"th": "เรียงเลขไทยจากน้อยไปมาก",
+"zh": "把泰文数字从小到大排一排。"
+},
+"visual": "",
+"vlang": "",
+"tiles": [
+"๑๘",
+"๒๑",
+"๒๒",
+"๓๙",
+"๕๐"
+],
+"olang": "th"
+},
+{
+"lv": 2,
+"src": "homework p065",
+"kind": "order",
+"prompt": {
+"en": "Put the Thai numbers in order, biggest first.",
+"th": "เรียงเลขไทยจากมากไปน้อย",
+"zh": "把泰文数字从大到小排一排。"
+},
+"visual": "",
+"vlang": "",
+"tiles": [
+"๑๘",
+"๑๗",
+"๑๑",
+"๙"
+],
+"olang": "th"
+},
+{
+"lv": 2,
+"src": "homework p065",
+"kind": "order",
+"prompt": {
+"en": "Put the Thai numbers in order, biggest first.",
+"th": "เรียงเลขไทยจากมากไปน้อย",
+"zh": "把泰文数字从大到小排一排。"
+},
+"visual": "",
+"vlang": "",
+"tiles": [
+"๑๙",
+"๑๒",
+"๑๑",
+"๗"
+],
+"olang": "th"
+},
+{
+"lv": 2,
+"src": "homework p025",
+"kind": "order",
+"prompt": {
+"en": "Put the Thai numbers in order, biggest first.",
+"th": "เรียงเลขไทยจากมากไปน้อย",
+"zh": "把泰文数字从大到小排一排。"
+},
+"visual": "",
+"vlang": "",
+"tiles": [
+"๑๙",
+"๑๘",
+"๑๕",
+"๕"
+],
+"olang": "th"
+},
+{
+"lv": 2,
+"src": "homework p077",
+"kind": "order",
+"prompt": {
+"en": "Put the Thai numbers in order, biggest first.",
+"th": "เรียงเลขไทยจากมากไปน้อย",
+"zh": "把泰文数字从大到小排一排。"
+},
+"visual": "",
+"vlang": "",
+"tiles": [
+"๑๘",
+"๑๗",
+"๑๖",
+"๗"
+],
+"olang": "th"
+},
+{
+"lv": 3,
+"src": "homework p115",
+"kind": "order",
+"prompt": {
+"en": "Put the Thai numbers in order, biggest first.",
+"th": "เรียงเลขไทยจากมากไปน้อย",
+"zh": "把泰文数字从大到小排一排。"
+},
+"visual": "",
+"vlang": "",
+"tiles": [
+"๕๐",
+"๔๖",
+"๓๑",
+"๒๑",
+"๑๑"
+],
+"olang": "th"
+},
+{
+"lv": 3,
+"src": "homework p065",
+"kind": "order",
+"prompt": {
+"en": "Put the Thai numbers in order, biggest first.",
+"th": "เรียงเลขไทยจากมากไปน้อย",
+"zh": "把泰文数字从大到小排一排。"
+},
+"visual": "",
+"vlang": "",
+"tiles": [
+"๕๐",
+"๔๒",
+"๓๗",
+"๒๗",
+"๑๔"
+],
+"olang": "th"
+},
+{
+"lv": 3,
+"src": "homework p077",
+"kind": "order",
+"prompt": {
+"en": "Put the Thai numbers in order, biggest first.",
+"th": "เรียงเลขไทยจากมากไปน้อย",
+"zh": "把泰文数字从大到小排一排。"
+},
+"visual": "",
+"vlang": "",
+"tiles": [
+"๔๙",
+"๔๗",
+"๔๕",
+"๑๗",
+"๑๓"
+],
+"olang": "th"
+},
+{
+"lv": 3,
+"src": "homework p025",
+"kind": "order",
+"prompt": {
+"en": "Put the Thai numbers in order, biggest first.",
+"th": "เรียงเลขไทยจากมากไปน้อย",
+"zh": "把泰文数字从大到小排一排。"
+},
+"visual": "",
+"vlang": "",
+"tiles": [
+"๔๕",
+"๒๖",
+"๒๒",
+"๑๖",
+"๑๑"
+],
+"olang": "th"
+},
+{
+"lv": 1,
+"src": "homework p025",
+"kind": "order",
+"prompt": {
+"en": "Put the number words in order, biggest first.",
+"th": "เรียงคำจากจำนวนมากไปน้อย",
+"zh": "把泰语数字词从大到小排一排。"
+},
+"visual": "",
+"vlang": "",
+"tiles": [
+"เก้า",
+"หก",
+"ห้า"
+],
+"olang": "th"
+},
+{
+"lv": 1,
+"src": "homework p027",
+"kind": "order",
+"prompt": {
+"en": "Put the number words in order, smallest first.",
+"th": "เรียงคำจากจำนวนน้อยไปมาก",
+"zh": "把泰语数字词从小到大排一排。"
+},
+"visual": "",
+"vlang": "",
+"tiles": [
+"สอง",
+"สาม",
+"สิบ"
+],
+"olang": "th"
+},
+{
+"lv": 1,
+"src": "homework p027",
+"kind": "order",
+"prompt": {
+"en": "Put the number words in order, smallest first.",
+"th": "เรียงคำจากจำนวนน้อยไปมาก",
+"zh": "把泰语数字词从小到大排一排。"
+},
+"visual": "",
+"vlang": "",
+"tiles": [
+"สอง",
+"สาม",
+"หก"
+],
+"olang": "th"
+},
+{
+"lv": 2,
+"src": "homework p045",
+"kind": "order",
+"prompt": {
+"en": "Put the number words in order, smallest first.",
+"th": "เรียงคำจากจำนวนน้อยไปมาก",
+"zh": "把泰语数字词从小到大排一排。"
+},
+"visual": "",
+"vlang": "",
+"tiles": [
+"หนึ่ง",
+"สิบสอง",
+"สิบหก"
+],
+"olang": "th"
+},
+{
+"lv": 2,
+"src": "homework p065",
+"kind": "order",
+"prompt": {
+"en": "Put the number words in order, biggest first.",
+"th": "เรียงคำจากจำนวนมากไปน้อย",
+"zh": "把泰语数字词从大到小排一排。"
+},
+"visual": "",
+"vlang": "",
+"tiles": [
+"สิบห้า",
+"สิบสอง",
+"สาม"
+],
+"olang": "th"
+},
+{
+"lv": 2,
+"src": "homework p115",
+"kind": "order",
+"prompt": {
+"en": "Put the number words in order, biggest first.",
+"th": "เรียงคำจากจำนวนมากไปน้อย",
+"zh": "把泰语数字词从大到小排一排。"
+},
+"visual": "",
+"vlang": "",
+"tiles": [
+"สิบ",
+"เก้า",
+"สี่"
+],
+"olang": "th"
+},
+{
+"lv": 2,
+"src": "homework p027",
+"kind": "order",
+"prompt": {
+"en": "Put the number words in order, smallest first.",
+"th": "เรียงคำจากจำนวนน้อยไปมาก",
+"zh": "把泰语数字词从小到大排一排。"
+},
+"visual": "",
+"vlang": "",
+"tiles": [
+"เก้า",
+"สิบเก้า",
+"ยี่สิบ"
+],
+"olang": "th"
+},
+{
+"lv": 3,
+"src": "homework p091",
+"kind": "order",
+"prompt": {
+"en": "Put the number words in order, smallest first.",
+"th": "เรียงคำจากจำนวนน้อยไปมาก",
+"zh": "把泰语数字词从小到大排一排。"
+},
+"visual": "",
+"vlang": "",
+"tiles": [
+"ยี่สิบสอง",
+"ยี่สิบแปด",
+"สามสิบสาม",
+"สี่สิบสาม"
+],
+"olang": "th"
+},
+{
+"lv": 3,
+"src": "homework p065",
+"kind": "order",
+"prompt": {
+"en": "Put the number words in order, biggest first.",
+"th": "เรียงคำจากจำนวนมากไปน้อย",
+"zh": "把泰语数字词从大到小排一排。"
+},
+"visual": "",
+"vlang": "",
+"tiles": [
+"สี่สิบเก้า",
+"สี่สิบแปด",
+"สามสิบ",
+"สิบเอ็ด"
+],
+"olang": "th"
+},
+{
+"lv": 3,
+"src": "homework p045",
+"kind": "order",
+"prompt": {
+"en": "Put the number words in order, smallest first.",
+"th": "เรียงคำจากจำนวนน้อยไปมาก",
+"zh": "把泰语数字词从小到大排一排。"
+},
+"visual": "",
+"vlang": "",
+"tiles": [
+"สิบสาม",
+"สิบเก้า",
+"สามสิบสอง",
+"สี่สิบสี่"
+],
+"olang": "th"
+},
+{
+"lv": 3,
+"src": "homework p029",
+"kind": "order",
+"prompt": {
+"en": "Put the number words in order, smallest first.",
+"th": "เรียงคำจากจำนวนน้อยไปมาก",
+"zh": "把泰语数字词从小到大排一排。"
+},
+"visual": "",
+"vlang": "",
+"tiles": [
+"สิบ",
+"ยี่สิบ",
+"ยี่สิบแปด",
+"สามสิบเก้า"
+],
+"olang": "th"
+},
+{
+"lv": 3,
+"src": "homework p029",
+"kind": "order",
+"prompt": {
+"en": "Put the numbers in order, smallest first.",
+"th": "เรียงจำนวนจากน้อยไปมาก",
+"zh": "把这些数从小到大排一排。"
+},
+"visual": "",
+"vlang": "",
+"tiles": [
+"๒๙",
+"43",
+"๔๔",
+"สี่สิบเก้า"
+],
+"olang": "th"
+},
+{
+"lv": 3,
+"src": "homework p027",
+"kind": "order",
+"prompt": {
+"en": "Put the numbers in order, smallest first.",
+"th": "เรียงจำนวนจากน้อยไปมาก",
+"zh": "把这些数从小到大排一排。"
+},
+"visual": "",
+"vlang": "",
+"tiles": [
+"สิบเอ็ด",
+"๒๖",
+"๓๐",
+"38"
+],
+"olang": "th"
+},
+{
+"lv": 3,
+"src": "homework p091",
+"kind": "order",
+"prompt": {
+"en": "Put the numbers in order, smallest first.",
+"th": "เรียงจำนวนจากน้อยไปมาก",
+"zh": "把这些数从小到大排一排。"
+},
+"visual": "",
+"vlang": "",
+"tiles": [
+"๒๖",
+"๔๒",
+"47",
+"สี่สิบเก้า"
+],
+"olang": "th"
+},
+{
+"lv": 3,
+"src": "homework p091",
+"kind": "order",
+"prompt": {
+"en": "Put the numbers in order, smallest first.",
+"th": "เรียงจำนวนจากน้อยไปมาก",
+"zh": "把这些数从小到大排一排。"
+},
+"visual": "",
+"vlang": "",
+"tiles": [
+"12",
+"สิบเก้า",
+"20",
+"๓๓"
+],
+"olang": "th"
+},
+{
+"lv": 3,
+"src": "homework p029",
+"kind": "order",
+"prompt": {
+"en": "Put the numbers in order, smallest first.",
+"th": "เรียงจำนวนจากน้อยไปมาก",
+"zh": "把这些数从小到大排一排。"
+},
+"visual": "",
+"vlang": "",
+"tiles": [
+"๑๔",
+"๓๑",
+"สามสิบหก",
+"50"
+],
+"olang": "th"
+},
+{
+"lv": 3,
+"src": "homework p027",
+"kind": "order",
+"prompt": {
+"en": "Put the numbers in order, smallest first.",
+"th": "เรียงจำนวนจากน้อยไปมาก",
+"zh": "把这些数从小到大排一排。"
+},
+"visual": "",
+"vlang": "",
+"tiles": [
+"ยี่สิบหก",
+"๓๐",
+"44",
+"๕๐"
+],
+"olang": "th"
+},
+{
+"lv": 3,
+"src": "homework p091",
+"kind": "order",
+"prompt": {
+"en": "Put the numbers in order, smallest first.",
+"th": "เรียงจำนวนจากน้อยไปมาก",
+"zh": "把这些数从小到大排一排。"
+},
+"visual": "",
+"vlang": "",
+"tiles": [
+"14",
+"สามสิบหก",
+"๓๗",
+"44"
+],
+"olang": "th"
+},
+{
+"lv": 3,
+"src": "homework p045",
+"kind": "order",
+"prompt": {
+"en": "Put the numbers in order, smallest first.",
+"th": "เรียงจำนวนจากน้อยไปมาก",
+"zh": "把这些数从小到大排一排。"
+},
+"visual": "",
+"vlang": "",
+"tiles": [
+"19",
+"สามสิบเจ็ด",
+"๓๘",
+"๔๐"
+],
+"olang": "th"
+},
+{
+"lv": 2,
+"src": "homework p047",
+"kind": "choice",
+"prompt": {
+"en": "Each ten-box is 10. Each blue dot is 1. What number is it?",
+"th": "กล่องสิบมีค่า 10 จุดสีน้ำเงินมีค่า 1 รวมเป็นจำนวนเท่าไร",
+"zh": "每个“10”是十，每个蓝点是一。一共是多少？"
+},
+"visual": "🔟🔵🔵🔵🔵",
+"vlang": "",
+"answer": "14",
+"wrong": [
+"41",
+"16",
+"17"
+]
+},
+{
+"lv": 2,
+"src": "homework p099",
+"kind": "choice",
+"prompt": {
+"en": "Each ten-box is 10. Each blue dot is 1. What number is it?",
+"th": "กล่องสิบมีค่า 10 จุดสีน้ำเงินมีค่า 1 รวมเป็นจำนวนเท่าไร",
+"zh": "每个“10”是十，每个蓝点是一。一共是多少？"
+},
+"visual": "🔟🔵🔵🔵🔵🔵🔵🔵",
+"vlang": "",
+"answer": "17",
+"wrong": [
+"18",
+"20",
+"27"
+]
+},
+{
+"lv": 2,
+"src": "homework p099",
+"kind": "choice",
+"prompt": {
+"en": "Each ten-box is 10. Each blue dot is 1. What number is it?",
+"th": "กล่องสิบมีค่า 10 จุดสีน้ำเงินมีค่า 1 รวมเป็นจำนวนเท่าไร",
+"zh": "每个“10”是十，每个蓝点是一。一共是多少？"
+},
+"visual": "🔟🔵🔵",
+"vlang": "",
+"answer": "12",
+"wrong": [
+"21",
+"14",
+"10"
+]
+},
+{
+"lv": 2,
+"src": "homework p099",
+"kind": "choice",
+"prompt": {
+"en": "Each ten-box is 10. Each blue dot is 1. What number is it?",
+"th": "กล่องสิบมีค่า 10 จุดสีน้ำเงินมีค่า 1 รวมเป็นจำนวนเท่าไร",
+"zh": "每个“10”是十，每个蓝点是一。一共是多少？"
+},
+"visual": "🔟🔵🔵🔵",
+"vlang": "",
+"answer": "13",
+"wrong": [
+"31",
+"3",
+"12"
+]
+},
+{
+"lv": 2,
+"src": "homework p099",
+"kind": "choice",
+"prompt": {
+"en": "Each ten-box is 10. Each blue dot is 1. What number is it?",
+"th": "กล่องสิบมีค่า 10 จุดสีน้ำเงินมีค่า 1 รวมเป็นจำนวนเท่าไร",
+"zh": "每个“10”是十，每个蓝点是一。一共是多少？"
+},
+"visual": "🔟🔵🔵",
+"vlang": "",
+"answer": "12",
+"wrong": [
+"21",
+"10",
+"9"
+]
+},
+{
+"lv": 2,
+"src": "homework p047",
+"kind": "choice",
+"prompt": {
+"en": "Each ten-box is 10. Each blue dot is 1. What number is it?",
+"th": "กล่องสิบมีค่า 10 จุดสีน้ำเงินมีค่า 1 รวมเป็นจำนวนเท่าไร",
+"zh": "每个“10”是十，每个蓝点是一。一共是多少？"
+},
+"visual": "🔟🔵🔵🔵🔵🔵🔵🔵",
+"vlang": "",
+"answer": "17",
+"wrong": [
+"18",
+"7",
+"19"
+]
+},
+{
+"lv": 2,
+"src": "homework p099",
+"kind": "choice",
+"prompt": {
+"en": "Each ten-box is 10. Each blue dot is 1. What number is it?",
+"th": "กล่องสิบมีค่า 10 จุดสีน้ำเงินมีค่า 1 รวมเป็นจำนวนเท่าไร",
+"zh": "每个“10”是十，每个蓝点是一。一共是多少？"
+},
+"visual": "🔟🔵🔵🔵🔵🔵🔵🔵🔵🔵",
+"vlang": "",
+"answer": "19",
+"wrong": [
+"20",
+"16",
+"22"
+]
+},
+{
+"lv": 2,
+"src": "homework p099",
+"kind": "choice",
+"prompt": {
+"en": "Each ten-box is 10. Each blue dot is 1. What number is it?",
+"th": "กล่องสิบมีค่า 10 จุดสีน้ำเงินมีค่า 1 รวมเป็นจำนวนเท่าไร",
+"zh": "每个“10”是十，每个蓝点是一。一共是多少？"
+},
+"visual": "🔟🔵🔵🔵",
+"vlang": "",
+"answer": "13",
+"wrong": [
+"31",
+"10",
+"12"
+]
+},
+{
+"lv": 3,
+"src": "homework p047",
+"kind": "choice",
+"prompt": {
+"en": "Each ten-box is 10. Each blue dot is 1. What number is it?",
+"th": "กล่องสิบมีค่า 10 จุดสีน้ำเงินมีค่า 1 รวมเป็นจำนวนเท่าไร",
+"zh": "每个“10”是十，每个蓝点是一。一共是多少？"
+},
+"visual": "🔟🔟🔟🔵🔵🔵🔵🔵🔵",
+"vlang": "",
+"answer": "36",
+"wrong": [
+"37",
+"35",
+"34"
+]
+},
+{
+"lv": 3,
+"src": "homework p099",
+"kind": "choice",
+"prompt": {
+"en": "Each ten-box is 10. Each blue dot is 1. What number is it?",
+"th": "กล่องสิบมีค่า 10 จุดสีน้ำเงินมีค่า 1 รวมเป็นจำนวนเท่าไร",
+"zh": "每个“10”是十，每个蓝点是一。一共是多少？"
+},
+"visual": "🔟🔟🔟🔟🔵🔵🔵🔵🔵🔵🔵🔵",
+"vlang": "",
+"answer": "48",
+"wrong": [
+"49",
+"51",
+"58"
+]
+},
+{
+"lv": 3,
+"src": "homework p099",
+"kind": "choice",
+"prompt": {
+"en": "Each ten-box is 10. Each blue dot is 1. What number is it?",
+"th": "กล่องสิบมีค่า 10 จุดสีน้ำเงินมีค่า 1 รวมเป็นจำนวนเท่าไร",
+"zh": "每个“10”是十，每个蓝点是一。一共是多少？"
+},
+"visual": "🔟🔟🔟🔵🔵🔵🔵🔵🔵🔵🔵",
+"vlang": "",
+"answer": "38",
+"wrong": [
+"39",
+"37",
+"28"
+]
+},
+{
+"lv": 3,
+"src": "homework p099",
+"kind": "choice",
+"prompt": {
+"en": "Each ten-box is 10. Each blue dot is 1. What number is it?",
+"th": "กล่องสิบมีค่า 10 จุดสีน้ำเงินมีค่า 1 รวมเป็นจำนวนเท่าไร",
+"zh": "每个“10”是十，每个蓝点是一。一共是多少？"
+},
+"visual": "🔟🔟🔟🔵🔵",
+"vlang": "",
+"answer": "32",
+"wrong": [
+"23",
+"34",
+"35"
+]
+},
+{
+"lv": 3,
+"src": "homework p047",
+"kind": "choice",
+"prompt": {
+"en": "Each ten-box is 10. Each blue dot is 1. What number is it?",
+"th": "กล่องสิบมีค่า 10 จุดสีน้ำเงินมีค่า 1 รวมเป็นจำนวนเท่าไร",
+"zh": "每个“10”是十，每个蓝点是一。一共是多少？"
+},
+"visual": "🔟🔟",
+"vlang": "",
+"answer": "20",
+"wrong": [
+"21",
+"22",
+"10"
+]
+},
+{
+"lv": 3,
+"src": "homework p099",
+"kind": "choice",
+"prompt": {
+"en": "Each ten-box is 10. Each blue dot is 1. What number is it?",
+"th": "กล่องสิบมีค่า 10 จุดสีน้ำเงินมีค่า 1 รวมเป็นจำนวนเท่าไร",
+"zh": "每个“10”是十，每个蓝点是一。一共是多少？"
+},
+"visual": "🔟🔟🔟🔟🔵🔵🔵🔵",
+"vlang": "",
+"answer": "44",
+"wrong": [
+"45",
+"54",
+"43"
+]
+},
+{
+"lv": 3,
+"src": "homework p047",
+"kind": "choice",
+"prompt": {
+"en": "Each ten-box is 10. Each blue dot is 1. What number is it?",
+"th": "กล่องสิบมีค่า 10 จุดสีน้ำเงินมีค่า 1 รวมเป็นจำนวนเท่าไร",
+"zh": "每个“10”是十，每个蓝点是一。一共是多少？"
+},
+"visual": "🔟🔟🔟🔵🔵🔵🔵",
+"vlang": "",
+"answer": "34",
+"wrong": [
+"43",
+"36",
+"24"
+]
+},
+{
+"lv": 3,
+"src": "homework p047",
+"kind": "choice",
+"prompt": {
+"en": "Each ten-box is 10. Each blue dot is 1. What number is it?",
+"th": "กล่องสิบมีค่า 10 จุดสีน้ำเงินมีค่า 1 รวมเป็นจำนวนเท่าไร",
+"zh": "每个“10”是十，每个蓝点是一。一共是多少？"
+},
+"visual": "🔟🔟🔟🔟🔵🔵🔵🔵🔵🔵🔵🔵🔵",
+"vlang": "",
+"answer": "49",
+"wrong": [
+"50",
+"39",
+"47"
+]
+},
+{
+"lv": 3,
+"src": "homework p047",
+"kind": "choice",
+"prompt": {
+"en": "Each ten-box is 10. Each blue dot is 1. What number is it?",
+"th": "กล่องสิบมีค่า 10 จุดสีน้ำเงินมีค่า 1 รวมเป็นจำนวนเท่าไร",
+"zh": "每个“10”是十，每个蓝点是一。一共是多少？"
+},
+"visual": "🔟🔟🔟🔵🔵",
+"vlang": "",
+"answer": "32",
+"wrong": [
+"23",
+"34",
+"30"
+]
+},
+{
+"lv": 3,
+"src": "homework p099",
+"kind": "choice",
+"prompt": {
+"en": "Each ten-box is 10. Each blue dot is 1. What number is it?",
+"th": "กล่องสิบมีค่า 10 จุดสีน้ำเงินมีค่า 1 รวมเป็นจำนวนเท่าไร",
+"zh": "每个“10”是十，每个蓝点是一。一共是多少？"
+},
+"visual": "🔟🔟🔟🔵🔵🔵🔵🔵🔵",
+"vlang": "",
+"answer": "36",
+"wrong": [
+"37",
+"39",
+"38"
+]
+},
+{
+"lv": 2,
+"src": "homework p047",
+"kind": "choice",
+"prompt": {
+"en": "How many ones?",
+"th": "มีกี่หน่วย (หลักหน่วย)",
+"zh": "有几个一？"
+},
+"visual": "15",
+"vlang": "",
+"answer": "5",
+"wrong": [
+"1",
+"6",
+"4"
+]
+},
+{
+"lv": 2,
+"src": "homework p047",
+"kind": "choice",
+"prompt": {
+"en": "How many ones?",
+"th": "มีกี่หน่วย (หลักหน่วย)",
+"zh": "有几个一？"
+},
+"visual": "18",
+"vlang": "",
+"answer": "8",
+"wrong": [
+"1",
+"9",
+"7"
+]
+},
+{
+"lv": 2,
+"src": "homework p099",
+"kind": "choice",
+"prompt": {
+"en": "How many ones?",
+"th": "มีกี่หน่วย (หลักหน่วย)",
+"zh": "有几个一？"
+},
+"visual": "19",
+"vlang": "",
+"answer": "9",
+"wrong": [
+"1",
+"10",
+"8"
+]
+},
+{
+"lv": 2,
+"src": "homework p099",
+"kind": "choice",
+"prompt": {
+"en": "How many ones?",
+"th": "มีกี่หน่วย (หลักหน่วย)",
+"zh": "有几个一？"
+},
+"visual": "16",
+"vlang": "",
+"answer": "6",
+"wrong": [
+"1",
+"7",
+"5"
+]
+},
+{
+"lv": 2,
+"src": "homework p047",
+"kind": "choice",
+"prompt": {
+"en": "How many tens?",
+"th": "มีกี่สิบ (หลักสิบ)",
+"zh": "有几个十？"
+},
+"visual": "17",
+"vlang": "",
+"answer": "1",
+"wrong": [
+"7",
+"2",
+"0"
+]
+},
+{
+"lv": 3,
+"src": "homework p099",
+"kind": "choice",
+"prompt": {
+"en": "How many tens?",
+"th": "มีกี่สิบ (หลักสิบ)",
+"zh": "有几个十？"
+},
+"visual": "28",
+"vlang": "",
+"answer": "2",
+"wrong": [
+"8",
+"3",
+"1"
+]
+},
+{
+"lv": 3,
+"src": "homework p047",
+"kind": "choice",
+"prompt": {
+"en": "How many ones?",
+"th": "มีกี่หน่วย (หลักหน่วย)",
+"zh": "有几个一？"
+},
+"visual": "42",
+"vlang": "",
+"answer": "2",
+"wrong": [
+"4",
+"3",
+"1"
+]
+},
+{
+"lv": 3,
+"src": "homework p099",
+"kind": "choice",
+"prompt": {
+"en": "How many tens?",
+"th": "มีกี่สิบ (หลักสิบ)",
+"zh": "有几个十？"
+},
+"visual": "44",
+"vlang": "",
+"answer": "4",
+"wrong": [
+"5",
+"3",
+"44"
+]
+},
+{
+"lv": 3,
+"src": "homework p099",
+"kind": "choice",
+"prompt": {
+"en": "How many tens?",
+"th": "มีกี่สิบ (หลักสิบ)",
+"zh": "有几个十？"
+},
+"visual": "36",
+"vlang": "",
+"answer": "3",
+"wrong": [
+"6",
+"4",
+"2"
+]
+},
+{
+"lv": 3,
+"src": "homework p099",
+"kind": "choice",
+"prompt": {
+"en": "How many ones?",
+"th": "มีกี่หน่วย (หลักหน่วย)",
+"zh": "有几个一？"
+},
+"visual": "33",
+"vlang": "",
+"answer": "3",
+"wrong": [
+"4",
+"2",
+"33"
+]
+},
+{
+"lv": 3,
+"src": "homework p047",
+"kind": "choice",
+"prompt": {
+"en": "How many ones?",
+"th": "มีกี่หน่วย (หลักหน่วย)",
+"zh": "有几个一？"
+},
+"visual": "20",
+"vlang": "",
+"answer": "0",
+"wrong": [
+"2",
+"1",
+"20"
+]
+},
+{
+"lv": 3,
+"src": "homework p047",
+"kind": "choice",
+"prompt": {
+"en": "How many tens?",
+"th": "มีกี่สิบ (หลักสิบ)",
+"zh": "有几个十？"
+},
+"visual": "47",
+"vlang": "",
+"answer": "4",
+"wrong": [
+"7",
+"5",
+"3"
+]
+},
+{
+"lv": 3,
+"src": "homework p099",
+"kind": "choice",
+"prompt": {
+"en": "How many tens?",
+"th": "มีกี่สิบ (หลักสิบ)",
+"zh": "有几个十？"
+},
+"visual": "37",
+"vlang": "",
+"answer": "3",
+"wrong": [
+"7",
+"4",
+"2"
+]
+},
+{
+"lv": 2,
+"src": "homework p099",
+"kind": "choice",
+"prompt": {
+"en": "Which number has 1 ten and 2 ones?",
+"th": "จำนวนใดมี 1 สิบ กับ 2 หน่วย",
+"zh": "哪个数有1个十和2个一？"
+},
+"visual": "",
+"vlang": "",
+"answer": "12",
+"wrong": [
+"21",
+"13",
+"22"
+]
+},
+{
+"lv": 2,
+"src": "homework p099",
+"kind": "choice",
+"prompt": {
+"en": "Which number has 1 ten and 5 ones?",
+"th": "จำนวนใดมี 1 สิบ กับ 5 หน่วย",
+"zh": "哪个数有1个十和5个一？"
+},
+"visual": "",
+"vlang": "",
+"answer": "15",
+"wrong": [
+"51",
+"16",
+"25"
+]
+},
+{
+"lv": 2,
+"src": "homework p099",
+"kind": "choice",
+"prompt": {
+"en": "Which number has 1 ten and 7 ones?",
+"th": "จำนวนใดมี 1 สิบ กับ 7 หน่วย",
+"zh": "哪个数有1个十和7个一？"
+},
+"visual": "",
+"vlang": "",
+"answer": "17",
+"wrong": [
+"71",
+"18",
+"27"
+]
+},
+{
+"lv": 3,
+"src": "homework p099",
+"kind": "choice",
+"prompt": {
+"en": "Which number has 4 tens and 7 ones?",
+"th": "จำนวนใดมี 4 สิบ กับ 7 หน่วย",
+"zh": "哪个数有4个十和7个一？"
+},
+"visual": "",
+"vlang": "",
+"answer": "47",
+"wrong": [
+"74",
+"48",
+"57"
+]
+},
+{
+"lv": 3,
+"src": "homework p099",
+"kind": "choice",
+"prompt": {
+"en": "Which number has 2 tens and 3 ones?",
+"th": "จำนวนใดมี 2 สิบ กับ 3 หน่วย",
+"zh": "哪个数有2个十和3个一？"
+},
+"visual": "",
+"vlang": "",
+"answer": "23",
+"wrong": [
+"32",
+"24",
+"33"
+]
+},
+{
+"lv": 3,
+"src": "homework p099",
+"kind": "choice",
+"prompt": {
+"en": "Which number has 4 tens and 2 ones?",
+"th": "จำนวนใดมี 4 สิบ กับ 2 หน่วย",
+"zh": "哪个数有4个十和2个一？"
+},
+"visual": "",
+"vlang": "",
+"answer": "42",
+"wrong": [
+"24",
+"43",
+"52"
+]
+},
+{
+"lv": 3,
+"src": "homework p099",
+"kind": "choice",
+"prompt": {
+"en": "Which number has 2 tens and 4 ones?",
+"th": "จำนวนใดมี 2 สิบ กับ 4 หน่วย",
+"zh": "哪个数有2个十和4个一？"
+},
+"visual": "",
+"vlang": "",
+"answer": "24",
+"wrong": [
+"42",
+"25",
+"34"
+]
+},
+{
+"lv": 3,
+"src": "homework p099",
+"kind": "choice",
+"prompt": {
+"en": "Which number has 4 tens and 5 ones?",
+"th": "จำนวนใดมี 4 สิบ กับ 5 หน่วย",
+"zh": "哪个数有4个十和5个一？"
+},
+"visual": "",
+"vlang": "",
+"answer": "45",
+"wrong": [
+"54",
+"46",
+"55"
+]
+},
+{
+"lv": 3,
+"src": "homework p099",
+"kind": "choice",
+"prompt": {
+"en": "Which number has 3 tens and 9 ones?",
+"th": "จำนวนใดมี 3 สิบ กับ 9 หน่วย",
+"zh": "哪个数有3个十和9个一？"
+},
+"visual": "",
+"vlang": "",
+"answer": "39",
+"wrong": [
+"93",
+"40",
+"49"
+]
+},
+{
+"lv": 3,
+"src": "homework p099",
+"kind": "write",
+"prompt": {
+"en": "How many tens? Write it.",
+"th": "มีกี่สิบ เขียนคำตอบ",
+"zh": "有几个十？写出来。"
+},
+"visual": "47",
+"vlang": "",
+"target": "4",
+"mode": "answer",
+"script": "latin"
+},
+{
+"lv": 3,
+"src": "homework p099",
+"kind": "write",
+"prompt": {
+"en": "How many ones? Write it.",
+"th": "มีกี่หน่วย เขียนคำตอบ",
+"zh": "有几个一？写出来。"
+},
+"visual": "38",
+"vlang": "",
+"target": "8",
+"mode": "answer",
+"script": "latin"
+},
+{
+"lv": 3,
+"src": "homework p099",
+"kind": "write",
+"prompt": {
+"en": "How many tens? Write it.",
+"th": "มีกี่สิบ เขียนคำตอบ",
+"zh": "有几个十？写出来。"
+},
+"visual": "28",
+"vlang": "",
+"target": "2",
+"mode": "answer",
+"script": "latin"
+},
+{
+"lv": 3,
+"src": "homework p099",
+"kind": "write",
+"prompt": {
+"en": "How many ones? Write it.",
+"th": "มีกี่หน่วย เขียนคำตอบ",
+"zh": "有几个一？写出来。"
+},
+"visual": "48",
+"vlang": "",
+"target": "8",
+"mode": "answer",
+"script": "latin"
+},
+{
+"lv": 1,
+"src": "homework p067",
+"kind": "choice",
+"prompt": {
+"en": "How many frogs are there?",
+"th": "มีกบกี่ตัว",
+"zh": "有几只青蛙？"
+},
+"visual": "🐸🎈🐸🐸🐸🐸🐸🎈🐸",
+"vlang": "",
+"answer": "7",
+"wrong": [
+"9",
+"6",
+"8"
+]
+},
+{
+"lv": 1,
+"src": "homework p087",
+"kind": "choice",
+"prompt": {
+"en": "How many ladybugs are there?",
+"th": "มีเต่าทองกี่ตัว",
+"zh": "有几只瓢虫？"
+},
+"visual": "🐞🦋🦋🦋🐞🐞🐞🐞🦋🦋🐞🐞🐞🐞🦋",
+"vlang": "",
+"answer": "9",
+"wrong": [
+"15",
+"12",
+"10"
+]
+},
+{
+"lv": 1,
+"src": "homework p087",
+"kind": "choice",
+"prompt": {
+"en": "How many apples are there?",
+"th": "มีแอปเปิลกี่ผล",
+"zh": "有几个苹果？"
+},
+"visual": "🍎🍎🍎🍎🍎🐞🍎🐞🐞🍎🍎🍎🐞",
+"vlang": "",
+"answer": "9",
+"wrong": [
+"13",
+"6",
+"11"
+]
+},
+{
+"lv": 1,
+"src": "homework p087",
+"kind": "choice",
+"prompt": {
+"en": "How many ladybugs are there?",
+"th": "มีเต่าทองกี่ตัว",
+"zh": "有几只瓢虫？"
+},
+"visual": "🐞🐞🎈🎈🐞🎈",
+"vlang": "",
+"answer": "3",
+"wrong": [
+"6",
+"1",
+"4"
+]
+},
+{
+"lv": 1,
+"src": "homework p085",
+"kind": "choice",
+"prompt": {
+"en": "How many apples are there?",
+"th": "มีแอปเปิลกี่ผล",
+"zh": "有几个苹果？"
+},
+"visual": "🍎🍎🍎🌸🍎🌸🌸🍎🌸🌸🍎🌸🍎🍎",
+"vlang": "",
+"answer": "8",
+"wrong": [
+"14",
+"11",
+"10"
+]
+},
+{
+"lv": 1,
+"src": "homework p085",
+"kind": "choice",
+"prompt": {
+"en": "How many flowers are there?",
+"th": "มีดอกไม้กี่ดอก",
+"zh": "有几朵花？"
+},
+"visual": "🐟🐟🌸🌸🐟🐟🌸🐟🌸🐟",
+"vlang": "",
+"answer": "4",
+"wrong": [
+"10",
+"6",
+"7"
+]
+},
+{
+"lv": 1,
+"src": "homework p087",
+"kind": "choice",
+"prompt": {
+"en": "How many chicks are there?",
+"th": "มีลูกเจี๊ยบกี่ตัว",
+"zh": "有几只小鸡？"
+},
+"visual": "🍓🍓🐥🍓🐥🐥🍓🐥🐥🐥🐥🍓🐥",
+"vlang": "",
+"answer": "8",
+"wrong": [
+"13",
+"11",
+"9"
+]
+},
+{
+"lv": 1,
+"src": "homework p067",
+"kind": "choice",
+"prompt": {
+"en": "How many crabs are there?",
+"th": "มีปูกี่ตัว",
+"zh": "有几只螃蟹？"
+},
+"visual": "🦀🦀🌸🌸🌸🌸🦀🦀",
+"vlang": "",
+"answer": "4",
+"wrong": [
+"8",
+"1",
+"2"
+]
+},
+{
+"lv": 1,
+"src": "homework p087",
+"kind": "choice",
+"prompt": {
+"en": "How many fish are there?",
+"th": "มีปลากี่ตัว",
+"zh": "有几条鱼？"
+},
+"visual": "🐥🐥🐟🐥🐟🐥🐟🐥",
+"vlang": "",
+"answer": "3",
+"wrong": [
+"8",
+"5",
+"4"
+]
+},
+{
+"lv": 2,
+"src": "homework p085",
+"kind": "choice",
+"prompt": {
+"en": "How many flowers are there?",
+"th": "มีดอกไม้กี่ดอก",
+"zh": "有几朵花？"
+},
+"visual": "🌸🌸🦋🌸🦋🌸🌸🌸🦋🦋🌸🌸🦋🦋🦋🌸🦋🦋",
+"vlang": "",
+"answer": "9",
+"wrong": [
+"18",
+"7",
+"6"
+]
+},
+{
+"lv": 2,
+"src": "homework p085",
+"kind": "choice",
+"prompt": {
+"en": "How many cookies are there?",
+"th": "มีคุกกี้กี่ชิ้น",
+"zh": "有几块饼干？"
+},
+"visual": "🐞🐞🍪🍪🍪🍪🍪🍪🍪🍪🐞",
+"vlang": "",
+"answer": "8",
+"wrong": [
+"11",
+"9",
+"7"
+]
+},
+{
+"lv": 2,
+"src": "homework p087",
+"kind": "choice",
+"prompt": {
+"en": "How many apples are there?",
+"th": "มีแอปเปิลกี่ผล",
+"zh": "有几个苹果？"
+},
+"visual": "🍎🍎🦋🍎🍎🍎🦋🦋🦋🦋🦋🍎🍎🦋🍎🍎🍎🦋",
+"vlang": "",
+"answer": "10",
+"wrong": [
+"18",
+"11",
+"20"
+]
+},
+{
+"lv": 2,
+"src": "homework p087",
+"kind": "choice",
+"prompt": {
+"en": "How many frogs are there?",
+"th": "มีกบกี่ตัว",
+"zh": "有几只青蛙？"
+},
+"visual": "🐸🐸🐞🐸🐸🐞🐸🐞🐸🐞🐞🐸🐸🐸🐸🐸🐸🐸🐸🐞",
+"vlang": "",
+"answer": "14",
+"wrong": [
+"20",
+"11",
+"15"
+]
+},
+{
+"lv": 2,
+"src": "homework p087",
+"kind": "choice",
+"prompt": {
+"en": "How many frogs are there?",
+"th": "มีกบกี่ตัว",
+"zh": "有几只青蛙？"
+},
+"visual": "🎈🎈🎈🎈🐸🐸🐸🐸🎈🐸🐸🐸🎈🐸🐸🐸🐸🎈",
+"vlang": "",
+"answer": "11",
+"wrong": [
+"18",
+"9",
+"13"
+]
+},
+{
+"lv": 2,
+"src": "homework p087",
+"kind": "choice",
+"prompt": {
+"en": "How many crabs are there?",
+"th": "มีปูกี่ตัว",
+"zh": "有几只螃蟹？"
+},
+"visual": "🦀🦀🦀🚗🚗🦀🦀🦀🦀🦀🚗🦀🦀🚗🦀🦀🦀🚗🦀🚗",
+"vlang": "",
+"answer": "14",
+"wrong": [
+"20",
+"13",
+"4"
+]
+},
+{
+"lv": 2,
+"src": "homework p085",
+"kind": "choice",
+"prompt": {
+"en": "How many flowers are there?",
+"th": "มีดอกไม้กี่ดอก",
+"zh": "有几朵花？"
+},
+"visual": "🌸🌸🍓🌸🍓🍓🌸🌸🌸🌸🌸🌸🍓🍓🌸🌸🍓🌸🌸🌸",
+"vlang": "",
+"answer": "14",
+"wrong": [
+"20",
+"4",
+"12"
+]
+},
+{
+"lv": 2,
+"src": "homework p087",
+"kind": "choice",
+"prompt": {
+"en": "How many crabs are there?",
+"th": "มีปูกี่ตัว",
+"zh": "有几只螃蟹？"
+},
+"visual": "🎈🦀🎈🦀🦀🎈🎈🦀🦀🎈🦀🎈🦀🎈🦀🎈🦀🦀",
+"vlang": "",
+"answer": "10",
+"wrong": [
+"18",
+"7",
+"9"
+]
+},
+{
+"lv": 2,
+"src": "homework p067",
+"kind": "choice",
+"prompt": {
+"en": "How many frogs are there?",
+"th": "มีกบกี่ตัว",
+"zh": "有几只青蛙？"
+},
+"visual": "🐥🐸🐥🐥🐸🐸🐥🐸🐸🐥🐸🐥🐥🐸🐥🐸🐥🐸🐥🐥",
+"vlang": "",
+"answer": "9",
+"wrong": [
+"20",
+"8",
+"11"
+]
+},
+{
+"lv": 1,
+"src": "homework p007",
+"kind": "choice",
+"prompt": {
+"en": "Which one has the most?",
+"th": "อะไรมีมากที่สุด",
+"zh": "哪一种最多？"
+},
+"visual": "🦋🦋🦋🦋🦋🦋🦋 🐸🐸🐸 🎈",
+"vlang": "",
+"answer": "🦋",
+"wrong": [
+"🐸",
+"🎈"
+]
+},
+{
+"lv": 1,
+"src": "homework p007",
+"kind": "choice",
+"prompt": {
+"en": "Which one has the fewest?",
+"th": "อะไรมีน้อยที่สุด",
+"zh": "哪一种最少？"
+},
+"visual": "🍎 🦋🦋🦋🦋🦋🦋🦋 🍓🍓🍓",
+"vlang": "",
+"answer": "🍎",
+"wrong": [
+"🦋",
+"🍓"
+]
+},
+{
+"lv": 1,
+"src": "homework p097",
+"kind": "choice",
+"prompt": {
+"en": "Which one has the most?",
+"th": "อะไรมีมากที่สุด",
+"zh": "哪一种最多？"
+},
+"visual": "🍌🍌🍌 🐟🐟🐟🐟🐟 🦋🦋🦋🦋🦋🦋🦋",
+"vlang": "",
+"answer": "🦋",
+"wrong": [
+"🍌",
+"🐟"
+]
+},
+{
+"lv": 1,
+"src": "homework p007",
+"kind": "choice",
+"prompt": {
+"en": "Which one has the most?",
+"th": "อะไรมีมากที่สุด",
+"zh": "哪一种最多？"
+},
+"visual": "🎈🎈 🍌🍌🍌🍌 🐸🐸🐸🐸🐸🐸",
+"vlang": "",
+"answer": "🐸",
+"wrong": [
+"🎈",
+"🍌"
+]
+},
+{
+"lv": 1,
+"src": "homework p007",
+"kind": "choice",
+"prompt": {
+"en": "Which one has the fewest?",
+"th": "อะไรมีน้อยที่สุด",
+"zh": "哪一种最少？"
+},
+"visual": "🌸🌸🌸 🐥 🍌🍌🍌🍌🍌🍌🍌",
+"vlang": "",
+"answer": "🐥",
+"wrong": [
+"🌸",
+"🍌"
+]
+},
+{
+"lv": 1,
+"src": "homework p007",
+"kind": "choice",
+"prompt": {
+"en": "Which one has the most?",
+"th": "อะไรมีมากที่สุด",
+"zh": "哪一种最多？"
+},
+"visual": "🐞🐞🐞🐞🐞 🚗🚗 🌸🌸🌸🌸🌸🌸🌸",
+"vlang": "",
+"answer": "🌸",
+"wrong": [
+"🐞",
+"🚗"
+]
+},
+{
+"lv": 1,
+"src": "homework p007",
+"kind": "choice",
+"prompt": {
+"en": "Which one has the most?",
+"th": "อะไรมีมากที่สุด",
+"zh": "哪一种最多？"
+},
+"visual": "🐟🐟🐟🐟🐟🐟🐟 🚗🚗 🐞🐞🐞🐞🐞",
+"vlang": "",
+"answer": "🐟",
+"wrong": [
+"🚗",
+"🐞"
+]
+},
+{
+"lv": 1,
+"src": "homework p097",
+"kind": "choice",
+"prompt": {
+"en": "Which one has the most?",
+"th": "อะไรมีมากที่สุด",
+"zh": "哪一种最多？"
+},
+"visual": "🚗🚗🚗🚗🚗🚗 🐥🐥🐥🐥 🍌",
+"vlang": "",
+"answer": "🚗",
+"wrong": [
+"🐥",
+"🍌"
+]
+},
+{
+"lv": 2,
+"src": "homework p007",
+"kind": "choice",
+"prompt": {
+"en": "Which one has the most?",
+"th": "อะไรมีมากที่สุด",
+"zh": "哪一种最多？"
+},
+"visual": "🐞🌸🐞🐞🐞🌸🐞🌸🦀🦀🐞🐞",
+"vlang": "",
+"answer": "🐞",
+"wrong": [
+"🌸",
+"🦀"
+]
+},
+{
+"lv": 2,
+"src": "homework p007",
+"kind": "choice",
+"prompt": {
+"en": "Which one has the most?",
+"th": "อะไรมีมากที่สุด",
+"zh": "哪一种最多？"
+},
+"visual": "🍪🐸🦀🐸🍪🍪🦀🍪🍪🦀🦀",
+"vlang": "",
+"answer": "🍪",
+"wrong": [
+"🦀",
+"🐸"
+]
+},
+{
+"lv": 2,
+"src": "homework p007",
+"kind": "choice",
+"prompt": {
+"en": "Which one has the fewest?",
+"th": "อะไรมีน้อยที่สุด",
+"zh": "哪一种最少？"
+},
+"visual": "🐟🐟🐟🍌🦀🐟🐟🦀🍌🦀🦀🐟🐟🐟",
+"vlang": "",
+"answer": "🍌",
+"wrong": [
+"🐟",
+"🦀"
+]
+},
+{
+"lv": 2,
+"src": "homework p007",
+"kind": "choice",
+"prompt": {
+"en": "Which one has the most?",
+"th": "อะไรมีมากที่สุด",
+"zh": "哪一种最多？"
+},
+"visual": "🍓🍓🚗🌸🚗🚗🍓🍓🍓🍓🚗🚗🌸🚗🚗",
+"vlang": "",
+"answer": "🚗",
+"wrong": [
+"🌸",
+"🍓"
+]
+},
+{
+"lv": 2,
+"src": "homework p007",
+"kind": "choice",
+"prompt": {
+"en": "Which one has the fewest?",
+"th": "อะไรมีน้อยที่สุด",
+"zh": "哪一种最少？"
+},
+"visual": "🍪🍪🍪🦋🦋🎈🦋🦋🦋🎈🍪🦋🍪🦋",
+"vlang": "",
+"answer": "🎈",
+"wrong": [
+"🍪",
+"🦋"
+]
+},
+{
+"lv": 2,
+"src": "homework p007",
+"kind": "choice",
+"prompt": {
+"en": "Which one has the fewest?",
+"th": "อะไรมีน้อยที่สุด",
+"zh": "哪一种最少？"
+},
+"visual": "🚗🐥🐥🐞🐥🐥🚗🚗🚗🚗🚗🚗🐥🐞🐥",
+"vlang": "",
+"answer": "🐞",
+"wrong": [
+"🚗",
+"🐥"
+]
+},
+{
+"lv": 2,
+"src": "homework p097",
+"kind": "choice",
+"prompt": {
+"en": "Which one has the fewest?",
+"th": "อะไรมีน้อยที่สุด",
+"zh": "哪一种最少？"
+},
+"visual": "🚗🍓🚗🚗🍌🍌🍌🍓🍓🍌🍌🍌🍓🍌🍌🍓🍓",
+"vlang": "",
+"answer": "🚗",
+"wrong": [
+"🍌",
+"🍓"
+]
+},
+{
+"lv": 2,
+"src": "homework p007",
+"kind": "choice",
+"prompt": {
+"en": "Which one has the most?",
+"th": "อะไรมีมากที่สุด",
+"zh": "哪一种最多？"
+},
+"visual": "🐥🐥🐥🦋🐥🚗🐥🐥🦋🦋🦋🐥🐥🚗🦋",
+"vlang": "",
+"answer": "🐥",
+"wrong": [
+"🚗",
+"🦋"
+]
+},
+{
+"lv": 2,
+"src": "homework p073",
+"kind": "choice",
+"prompt": {
+"en": "How many fruits in all? Pick the Thai number.",
+"th": "รวมมีผลไม้กี่ผล ตอบเป็นเลขไทย",
+"zh": "一共有几个水果？选泰文数字。"
+},
+"visual": "🍌🍌🍌🍌🍌🍌🍌🍌 🍎🍎🍎🍎🍎🍎🍎🍎🍎🍎🍎",
+"vlang": "",
+"answer": "๑๙",
+"wrong": [
+"๒๐",
+"๑๗",
+"๒๒"
+],
+"olang": "th"
+},
+{
+"lv": 2,
+"src": "homework p073",
+"kind": "choice",
+"prompt": {
+"en": "How many animals in all? Pick the Thai number.",
+"th": "รวมมีสัตว์กี่ตัว ตอบเป็นเลขไทย",
+"zh": "一共有几只动物？选泰文数字。"
+},
+"visual": "🐟🐟🐟🐟🐟🐟🐟🐟🐟🐟 🦀🦀🦀",
+"vlang": "",
+"answer": "๑๓",
+"wrong": [
+"๑๔",
+"๑๕",
+"๑๐"
+],
+"olang": "th"
+},
+{
+"lv": 2,
+"src": "homework p073",
+"kind": "choice",
+"prompt": {
+"en": "How many animals in all? Pick the Thai number.",
+"th": "รวมมีสัตว์กี่ตัว ตอบเป็นเลขไทย",
+"zh": "一共有几只动物？选泰文数字。"
+},
+"visual": "🦀🦀🦀🦀🦀🦀🦀🦀 🐞🐞🐞🐞🐞🐞🐞",
+"vlang": "",
+"answer": "๑๕",
+"wrong": [
+"๑๖",
+"๑๘",
+"๑๓"
+],
+"olang": "th"
+},
+{
+"lv": 2,
+"src": "homework p073",
+"kind": "choice",
+"prompt": {
+"en": "How many fruits in all? Pick the Thai number.",
+"th": "รวมมีผลไม้กี่ผล ตอบเป็นเลขไทย",
+"zh": "一共有几个水果？选泰文数字。"
+},
+"visual": "🍇🍇🍇🍇🍇🍇🍇🍇 🍐🍐",
+"vlang": "",
+"answer": "๑๐",
+"wrong": [
+"๑๑",
+"๙",
+"๑๒"
+],
+"olang": "th"
+},
+{
+"lv": 2,
+"src": "homework p073",
+"kind": "choice",
+"prompt": {
+"en": "How many fruits in all? Pick the Thai number.",
+"th": "รวมมีผลไม้กี่ผล ตอบเป็นเลขไทย",
+"zh": "一共有几个水果？选泰文数字。"
+},
+"visual": "🍓🍓🍓🍓🍓🍓🍓 🍊🍊🍊🍊🍊🍊🍊🍊🍊🍊🍊🍊🍊",
+"vlang": "",
+"answer": "๒๐",
+"wrong": [
+"๒๑",
+"๑๘",
+"๑๗"
+],
+"olang": "th"
+},
+{
+"lv": 2,
+"src": "homework p073",
+"kind": "choice",
+"prompt": {
+"en": "How many animals in all? Pick the Thai number.",
+"th": "รวมมีสัตว์กี่ตัว ตอบเป็นเลขไทย",
+"zh": "一共有几只动物？选泰文数字。"
+},
+"visual": "🐟🐟🐟🐟🐟🐟🐟 🐸🐸🐸",
+"vlang": "",
+"answer": "๑๐",
+"wrong": [
+"๑๑",
+"๑๒",
+"๙"
+],
+"olang": "th"
+},
+{
+"lv": 2,
+"src": "homework p073",
+"kind": "choice",
+"prompt": {
+"en": "How many animals in all? Pick the Thai number.",
+"th": "รวมมีสัตว์กี่ตัว ตอบเป็นเลขไทย",
+"zh": "一共有几只动物？选泰文数字。"
+},
+"visual": "🐥🐥🐥🐥🐥🐥 🦀🦀🦀🦀🦀🦀🦀🦀",
+"vlang": "",
+"answer": "๑๔",
+"wrong": [
+"๑๕",
+"๑๒",
+"๑๖"
+],
+"olang": "th"
+},
+{
+"lv": 2,
+"src": "homework p073",
+"kind": "choice",
+"prompt": {
+"en": "How many animals in all? Pick the Thai number.",
+"th": "รวมมีสัตว์กี่ตัว ตอบเป็นเลขไทย",
+"zh": "一共有几只动物？选泰文数字。"
+},
+"visual": "🐥🐥🐥🐥🐥🐥 🦀🦀🦀🦀🦀🦀🦀🦀🦀🦀🦀🦀🦀🦀",
+"vlang": "",
+"answer": "๒๐",
+"wrong": [
+"๒๑",
+"๑๘",
+"๒๒"
+],
+"olang": "th"
+},
+{
+"lv": 1,
+"src": "homework p045",
+"kind": "choice",
+"prompt": {
+"en": "How many hearts can you find?",
+"th": "มีรูปหัวใจกี่รูป",
+"zh": "有几个爱心？"
+},
+"visual": "💙💚💙⭐💚🟦💙💚🔴",
+"vlang": "",
+"answer": "6",
+"wrong": [
+"9",
+"8",
+"3"
+]
+},
+{
+"lv": 1,
+"src": "homework p049",
+"kind": "choice",
+"prompt": {
+"en": "How many stars can you find?",
+"th": "มีรูปดาวกี่รูป",
+"zh": "有几个星星？"
+},
+"visual": "🔺💚⭐🟥⭐⭐🔴💙",
+"vlang": "",
+"answer": "3",
+"wrong": [
+"8",
+"2",
+"5"
+]
+},
+{
+"lv": 1,
+"src": "homework p045",
+"kind": "choice",
+"prompt": {
+"en": "How many squares can you find?",
+"th": "มีรูปสี่เหลี่ยมกี่รูป",
+"zh": "有几个正方形？"
+},
+"visual": "⭐🔺🟦🔺🔵⭐🟦🔺🔺",
+"vlang": "",
+"answer": "2",
+"wrong": [
+"9",
+"3",
+"4"
+]
+},
+{
+"lv": 1,
+"src": "homework p049",
+"kind": "choice",
+"prompt": {
+"en": "How many circles can you find?",
+"th": "มีรูปวงกลมกี่รูป",
+"zh": "有几个圆形？"
+},
+"visual": "⭐🟥💚🔺🔴⭐🔴🔴",
+"vlang": "",
+"answer": "3",
+"wrong": [
+"8",
+"4",
+"5"
+]
+},
+{
+"lv": 1,
+"src": "homework p049",
+"kind": "choice",
+"prompt": {
+"en": "How many squares can you find?",
+"th": "มีรูปสี่เหลี่ยมกี่รูป",
+"zh": "有几个正方形？"
+},
+"visual": "⭐🟥🟦💙🟥🟥💙🟦🔺",
+"vlang": "",
+"answer": "5",
+"wrong": [
+"9",
+"3",
+"4"
+]
+},
+{
+"lv": 1,
+"src": "homework p077",
+"kind": "choice",
+"prompt": {
+"en": "How many hearts can you find?",
+"th": "มีรูปหัวใจกี่รูป",
+"zh": "有几个爱心？"
+},
+"visual": "🔴💚🟦🔺💚💙💙",
+"vlang": "",
+"answer": "4",
+"wrong": [
+"7",
+"5",
+"1"
+]
+},
+{
+"lv": 1,
+"src": "homework p049",
+"kind": "choice",
+"prompt": {
+"en": "How many triangles can you find?",
+"th": "มีรูปสามเหลี่ยมกี่รูป",
+"zh": "有几个三角形？"
+},
+"visual": "🔴🔺🔺🔺🔺🔺🔺🟦",
+"vlang": "",
+"answer": "6",
+"wrong": [
+"8",
+"9",
+"3"
+]
+},
+{
+"lv": 1,
+"src": "homework p077",
+"kind": "choice",
+"prompt": {
+"en": "How many stars can you find?",
+"th": "มีรูปดาวกี่รูป",
+"zh": "有几个星星？"
+},
+"visual": "🔺🔺🔺🔴⭐⭐⭐⭐⭐",
+"vlang": "",
+"answer": "5",
+"wrong": [
+"9",
+"6",
+"7"
+]
+},
+{
+"lv": 1,
+"src": "homework p045",
+"kind": "choice",
+"prompt": {
+"en": "How many stars can you find?",
+"th": "มีรูปดาวกี่รูป",
+"zh": "有几个星星？"
+},
+"visual": "⭐⭐⭐🟦⭐🟦⭐⭐",
+"vlang": "",
+"answer": "6",
+"wrong": [
+"8",
+"4",
+"5"
+]
+},
+{
+"lv": 2,
+"src": "homework p077",
+"kind": "choice",
+"prompt": {
+"en": "How many circles can you find?",
+"th": "มีรูปวงกลมกี่รูป",
+"zh": "有几个圆形？"
+},
+"visual": "💙🔵🟢🟡🟡🔵🔵💙🔵🟥🟦🟢🔺🟢🔴",
+"vlang": "",
+"answer": "10",
+"wrong": [
+"15",
+"20",
+"13"
+]
+},
+{
+"lv": 2,
+"src": "homework p077",
+"kind": "choice",
+"prompt": {
+"en": "How many hearts can you find?",
+"th": "มีรูปหัวใจกี่รูป",
+"zh": "有几个爱心？"
+},
+"visual": "💛🟨💙🔵💛💛💚💚🟦⭐💚💚💛💜",
+"vlang": "",
+"answer": "10",
+"wrong": [
+"14",
+"11",
+"20"
+]
+},
+{
+"lv": 2,
+"src": "homework p045",
+"kind": "choice",
+"prompt": {
+"en": "How many hearts can you find?",
+"th": "มีรูปหัวใจกี่รูป",
+"zh": "有几个爱心？"
+},
+"visual": "⭐💚💚💚💜🟨🟦💙",
+"vlang": "",
+"answer": "5",
+"wrong": [
+"8",
+"6",
+"2"
+]
+},
+{
+"lv": 2,
+"src": "homework p049",
+"kind": "choice",
+"prompt": {
+"en": "How many hearts can you find?",
+"th": "มีรูปหัวใจกี่รูป",
+"zh": "有几个爱心？"
+},
+"visual": "💜⭐⭐🟢🔵💛🟡🔺💙💛💜",
+"vlang": "",
+"answer": "5",
+"wrong": [
+"11",
+"3",
+"7"
+]
+},
+{
+"lv": 2,
+"src": "homework p049",
+"kind": "choice",
+"prompt": {
+"en": "How many hearts can you find?",
+"th": "มีรูปหัวใจกี่รูป",
+"zh": "有几个爱心？"
+},
+"visual": "💛💙💙🔻💜🔵⭐🔺🟩🔺💛💜💜",
+"vlang": "",
+"answer": "7",
+"wrong": [
+"13",
+"10",
+"4"
+]
+},
+{
+"lv": 2,
+"src": "homework p077",
+"kind": "choice",
+"prompt": {
+"en": "How many stars can you find?",
+"th": "มีรูปดาวกี่รูป",
+"zh": "有几个星星？"
+},
+"visual": "🟦💛🟡⭐⭐⭐🟥⭐⭐💛🔺⭐🔻⭐",
+"vlang": "",
+"answer": "7",
+"wrong": [
+"14",
+"5",
+"10"
+]
+},
+{
+"lv": 2,
+"src": "homework p045",
+"kind": "choice",
+"prompt": {
+"en": "How many stars can you find?",
+"th": "มีรูปดาวกี่รูป",
+"zh": "有几个星星？"
+},
+"visual": "⭐⭐⭐⭐💛🟡💜⭐🔵⭐🔺⭐🔺",
+"vlang": "",
+"answer": "7",
+"wrong": [
+"13",
+"9",
+"8"
+]
+},
+{
+"lv": 2,
+"src": "homework p045",
+"kind": "choice",
+"prompt": {
+"en": "How many hearts can you find?",
+"th": "มีรูปหัวใจกี่รูป",
+"zh": "有几个爱心？"
+},
+"visual": "⭐💜💙⭐🔵💙🔵⭐💚🔺🔺⭐🔻💙🟡💛",
+"vlang": "",
+"answer": "6",
+"wrong": [
+"16",
+"7",
+"3"
+]
+},
+{
+"lv": 2,
+"src": "homework p077",
+"kind": "choice",
+"prompt": {
+"en": "How many circles can you find?",
+"th": "มีรูปวงกลมกี่รูป",
+"zh": "有几个圆形？"
+},
+"visual": "🔵🔻🟡🟥🔴🔴🟢🔴🔻💚🟢🔴🟡",
+"vlang": "",
+"answer": "9",
+"wrong": [
+"13",
+"7",
+"11"
+]
+},
+{
+"lv": 3,
+"src": "homework p045",
+"kind": "choice",
+"prompt": {
+"en": "How many squares and hearts in all?",
+"th": "มีรูปสี่เหลี่ยมและรูปหัวใจรวมกันกี่รูป",
+"zh": "正方形和爱心一共有几个？"
+},
+"visual": "🟦🔻💚💜💚🔺💙⭐⭐🔴🟦🔻💛🟩🟩",
+"vlang": "",
+"answer": "9",
+"wrong": [
+"15",
+"11",
+"8"
+]
+},
+{
+"lv": 3,
+"src": "homework p045",
+"kind": "choice",
+"prompt": {
+"en": "How many hearts and stars in all?",
+"th": "มีรูปหัวใจและรูปดาวรวมกันกี่รูป",
+"zh": "爱心和星星一共有几个？"
+},
+"visual": "💚💚💚🟦🟨⭐🟦💛🟥💜🔵🔺💙🟢🔻💚💛⭐🔻",
+"vlang": "",
+"answer": "10",
+"wrong": [
+"19",
+"11",
+"12"
+]
+},
+{
+"lv": 3,
+"src": "homework p045",
+"kind": "choice",
+"prompt": {
+"en": "How many squares and stars in all?",
+"th": "มีรูปสี่เหลี่ยมและรูปดาวรวมกันกี่รูป",
+"zh": "正方形和星星一共有几个？"
+},
+"visual": "🔺🟨⭐💜⭐🔵🟩🟥🟡🟨🟩⭐⭐🟩🟦⭐",
+"vlang": "",
+"answer": "12",
+"wrong": [
+"16",
+"2",
+"15"
+]
+},
+{
+"lv": 3,
+"src": "homework p045",
+"kind": "choice",
+"prompt": {
+"en": "How many triangles and stars in all?",
+"th": "มีรูปสามเหลี่ยมและรูปดาวรวมกันกี่รูป",
+"zh": "三角形和星星一共有几个？"
+},
+"visual": "💚🔻⭐⭐⭐⭐🔻💜⭐⭐🟢🔵🔻⭐🟩⭐🔺⭐",
+"vlang": "",
+"answer": "13",
+"wrong": [
+"18",
+"11",
+"15"
+]
+},
+{
+"lv": 3,
+"src": "homework p045",
+"kind": "choice",
+"prompt": {
+"en": "How many circles and stars in all?",
+"th": "มีรูปวงกลมและรูปดาวรวมกันกี่รูป",
+"zh": "圆形和星星一共有几个？"
+},
+"visual": "🟩⭐🔵🔴⭐🟢🔻🟨🟡🟡⭐🟢⭐🟡💛",
+"vlang": "",
+"answer": "11",
+"wrong": [
+"15",
+"8",
+"1"
+]
+},
+{
+"lv": 3,
+"src": "homework p045",
+"kind": "choice",
+"prompt": {
+"en": "How many squares and circles in all?",
+"th": "มีรูปสี่เหลี่ยมและรูปวงกลมรวมกันกี่รูป",
+"zh": "正方形和圆形一共有几个？"
+},
+"visual": "🟨🟩🔻🟦🔵🔻🔵⭐🟥🟥🟦⭐🟩🟡🟨",
+"vlang": "",
+"answer": "11",
+"wrong": [
+"15",
+"14",
+"12"
+]
+},
+{
+"lv": 3,
+"src": "homework p045",
+"kind": "choice",
+"prompt": {
+"en": "How many hearts and triangles in all?",
+"th": "มีรูปหัวใจและรูปสามเหลี่ยมรวมกันกี่รูป",
+"zh": "爱心和三角形一共有几个？"
+},
+"visual": "💛💜🔵💚🟥🔺⭐🟨💙🟨⭐🔺🔺💚🔻🔵💙🔺🟢",
+"vlang": "",
+"answer": "11",
+"wrong": [
+"19",
+"1",
+"13"
+]
+},
+{
+"lv": 3,
+"src": "homework p045",
+"kind": "choice",
+"prompt": {
+"en": "How many stars and circles in all?",
+"th": "มีรูปดาวและรูปวงกลมรวมกันกี่รูป",
+"zh": "星星和圆形一共有几个？"
+},
+"visual": "🟡🟢⭐⭐⭐🔺🔵🟢💙💛🔻🟢💜🟢⭐🔺⭐",
+"vlang": "",
+"answer": "11",
+"wrong": [
+"17",
+"14",
+"9"
+]
+},
+{
+"lv": 2,
+"src": "homework p077",
+"kind": "write",
+"prompt": {
+"en": "How many stars? Write the number.",
+"th": "มีรูปดาวกี่รูป เขียนคำตอบ",
+"zh": "有几个星星？写出数字。"
+},
+"visual": "🟩⭐⭐💚⭐⭐",
+"vlang": "",
+"target": "4",
+"mode": "answer",
+"script": "latin"
+},
+{
+"lv": 2,
+"src": "homework p077",
+"kind": "write",
+"prompt": {
+"en": "How many triangles? Write the number.",
+"th": "มีรูปสามเหลี่ยมกี่รูป เขียนคำตอบ",
+"zh": "有几个三角形？写出数字。"
+},
+"visual": "🟩⭐🔻🟨🔻💛🟡🟢🔺🔻🔺🔺🟡🟦",
+"vlang": "",
+"target": "6",
+"mode": "answer",
+"script": "latin"
+},
+{
+"lv": 2,
+"src": "homework p077",
+"kind": "write",
+"prompt": {
+"en": "How many squares? Write the number.",
+"th": "มีรูปสี่เหลี่ยมกี่รูป เขียนคำตอบ",
+"zh": "有几个正方形？写出数字。"
+},
+"visual": "🟩🟢🟩⭐🟩🟥💙🟥⭐🟩",
+"vlang": "",
+"target": "6",
+"mode": "answer",
+"script": "latin"
+},
+{
+"lv": 2,
+"src": "homework p077",
+"kind": "write",
+"prompt": {
+"en": "How many squares? Write the number.",
+"th": "มีรูปสี่เหลี่ยมกี่รูป เขียนคำตอบ",
+"zh": "有几个正方形？写出数字。"
+},
+"visual": "🟨🟦🟢🟨🟥🟨💚🟨🟢⭐🟦",
+"vlang": "",
+"target": "7",
+"mode": "answer",
+"script": "latin"
+},
+{
+"lv": 2,
+"src": "homework p077",
+"kind": "write",
+"prompt": {
+"en": "How many circles? Write the number.",
+"th": "มีรูปวงกลมกี่รูป เขียนคำตอบ",
+"zh": "有几个圆形？写出数字。"
+},
+"visual": "🔵🟢🟢🔴🔻💚🔵🟢🟢🟡💚🔵",
+"vlang": "",
+"target": "9",
+"mode": "answer",
+"script": "latin"
+},
+{
+"lv": 1,
+"src": "homework p053",
+"kind": "choice",
+"prompt": {
+"en": "Pick the answer written in Thai words.",
+"th": "เลือกคำตอบที่เป็นคำอ่าน",
+"zh": "选出用泰语写的答案。"
+},
+"visual": "1 + 2 = ?",
+"vlang": "",
+"answer": "สาม",
+"wrong": [
+"สี่",
+"หก",
+"ศูนย์"
+],
+"olang": "th"
+},
+{
+"lv": 1,
+"src": "homework p053",
+"kind": "choice",
+"prompt": {
+"en": "Pick the answer written in Thai words.",
+"th": "เลือกคำตอบที่เป็นคำอ่าน",
+"zh": "选出用泰语写的答案。"
+},
+"visual": "4 − 3 = ?",
+"vlang": "",
+"answer": "หนึ่ง",
+"wrong": [
+"สอง",
+"ศูนย์",
+"สี่"
+],
+"olang": "th"
+},
+{
+"lv": 1,
+"src": "homework p065",
+"kind": "choice",
+"prompt": {
+"en": "Pick the answer written in Thai words.",
+"th": "เลือกคำตอบที่เป็นคำอ่าน",
+"zh": "选出用泰语写的答案。"
+},
+"visual": "6 + 2 = ?",
+"vlang": "",
+"answer": "แปด",
+"wrong": [
+"เก้า",
+"ห้า",
+"เจ็ด"
+],
+"olang": "th"
+},
+{
+"lv": 1,
+"src": "homework p041",
+"kind": "choice",
+"prompt": {
+"en": "Pick the answer written in Thai words.",
+"th": "เลือกคำตอบที่เป็นคำอ่าน",
+"zh": "选出用泰语写的答案。"
+},
+"visual": "1 + 7 = ?",
+"vlang": "",
+"answer": "แปด",
+"wrong": [
+"เก้า",
+"สิบ",
+"ห้า"
+],
+"olang": "th"
+},
+{
+"lv": 1,
+"src": "homework p065",
+"kind": "choice",
+"prompt": {
+"en": "Pick the answer written in Thai words.",
+"th": "เลือกคำตอบที่เป็นคำอ่าน",
+"zh": "选出用泰语写的答案。"
+},
+"visual": "9 − 8 = ?",
+"vlang": "",
+"answer": "หนึ่ง",
+"wrong": [
+"สอง",
+"สาม",
+"สี่"
+],
+"olang": "th"
+},
+{
+"lv": 1,
+"src": "homework p041",
+"kind": "choice",
+"prompt": {
+"en": "Pick the answer written in Thai words.",
+"th": "เลือกคำตอบที่เป็นคำอ่าน",
+"zh": "选出用泰语写的答案。"
+},
+"visual": "2 + 6 = ?",
+"vlang": "",
+"answer": "แปด",
+"wrong": [
+"เก้า",
+"ห้า",
+"หก"
+],
+"olang": "th"
+},
+{
+"lv": 1,
+"src": "homework p041",
+"kind": "choice",
+"prompt": {
+"en": "Pick the answer written in Thai words.",
+"th": "เลือกคำตอบที่เป็นคำอ่าน",
+"zh": "选出用泰语写的答案。"
+},
+"visual": "8 − 6 = ?",
+"vlang": "",
+"answer": "สอง",
+"wrong": [
+"สาม",
+"ศูนย์",
+"หนึ่ง"
+],
+"olang": "th"
+},
+{
+"lv": 1,
+"src": "homework p065",
+"kind": "choice",
+"prompt": {
+"en": "Pick the answer written in Thai words.",
+"th": "เลือกคำตอบที่เป็นคำอ่าน",
+"zh": "选出用泰语写的答案。"
+},
+"visual": "5 + 4 = ?",
+"vlang": "",
+"answer": "เก้า",
+"wrong": [
+"สิบ",
+"สิบสอง",
+"หก"
+],
+"olang": "th"
+},
+{
+"lv": 1,
+"src": "homework p053",
+"kind": "choice",
+"prompt": {
+"en": "Pick the answer written in Thai words.",
+"th": "เลือกคำตอบที่เป็นคำอ่าน",
+"zh": "选出用泰语写的答案。"
+},
+"visual": "6 − 5 = ?",
+"vlang": "",
+"answer": "หนึ่ง",
+"wrong": [
+"สอง",
+"ศูนย์",
+"สี่"
+],
+"olang": "th"
+},
+{
+"lv": 2,
+"src": "homework p051",
+"kind": "choice",
+"prompt": {
+"en": "Work it out with Thai numbers.",
+"th": "หาคำตอบเป็นเลขไทย",
+"zh": "用泰文数字算一算。"
+},
+"visual": "๑๓ − ๖ = ?",
+"vlang": "th",
+"answer": "๗",
+"wrong": [
+"๘",
+"๕",
+"๖"
+],
+"olang": "th"
+},
+{
+"lv": 2,
+"src": "homework p065",
+"kind": "choice",
+"prompt": {
+"en": "Pick the answer written in Thai words.",
+"th": "เลือกคำตอบที่เป็นคำอ่าน",
+"zh": "选出用泰语写的答案。"
+},
+"visual": "5 + 9 = ?",
+"vlang": "",
+"answer": "สิบสี่",
+"wrong": [
+"สิบห้า",
+"สิบเอ็ด",
+"สิบสอง"
+],
+"olang": "th"
+},
+{
+"lv": 2,
+"src": "homework p053",
+"kind": "choice",
+"prompt": {
+"en": "Pick the answer written in Thai words.",
+"th": "เลือกคำตอบที่เป็นคำอ่าน",
+"zh": "选出用泰语写的答案。"
+},
+"visual": "18 − 9 = ?",
+"vlang": "",
+"answer": "เก้า",
+"wrong": [
+"สิบ",
+"สิบเอ็ด",
+"แปด"
+],
+"olang": "th"
+},
+{
+"lv": 2,
+"src": "homework p051",
+"kind": "choice",
+"prompt": {
+"en": "Work it out with Thai numbers.",
+"th": "หาคำตอบเป็นเลขไทย",
+"zh": "用泰文数字算一算。"
+},
+"visual": "๑๑ − ๓ = ?",
+"vlang": "th",
+"answer": "๘",
+"wrong": [
+"๙",
+"๑๐",
+"๖"
+],
+"olang": "th"
+},
+{
+"lv": 2,
+"src": "homework p053",
+"kind": "choice",
+"prompt": {
+"en": "Pick the answer written in Thai words.",
+"th": "เลือกคำตอบที่เป็นคำอ่าน",
+"zh": "选出用泰语写的答案。"
+},
+"visual": "16 − 8 = ?",
+"vlang": "",
+"answer": "แปด",
+"wrong": [
+"เก้า",
+"สิบเอ็ด",
+"ห้า"
+],
+"olang": "th"
+},
+{
+"lv": 2,
+"src": "homework p041",
+"kind": "choice",
+"prompt": {
+"en": "Pick the answer written in Thai words.",
+"th": "เลือกคำตอบที่เป็นคำอ่าน",
+"zh": "选出用泰语写的答案。"
+},
+"visual": "12 − 3 = ?",
+"vlang": "",
+"answer": "เก้า",
+"wrong": [
+"สิบ",
+"เจ็ด",
+"แปด"
+],
+"olang": "th"
+},
+{
+"lv": 2,
+"src": "homework p051",
+"kind": "choice",
+"prompt": {
+"en": "Work it out with Thai numbers.",
+"th": "หาคำตอบเป็นเลขไทย",
+"zh": "用泰文数字算一算。"
+},
+"visual": "๔ + ๗ = ?",
+"vlang": "th",
+"answer": "๑๑",
+"wrong": [
+"๑๒",
+"๑๔",
+"๑"
+],
+"olang": "th"
+},
+{
+"lv": 2,
+"src": "homework p051",
+"kind": "choice",
+"prompt": {
+"en": "Work it out with Thai numbers.",
+"th": "หาคำตอบเป็นเลขไทย",
+"zh": "用泰文数字算一算。"
+},
+"visual": "๖ + ๔ = ?",
+"vlang": "th",
+"answer": "๑๐",
+"wrong": [
+"๑๑",
+"๒๐",
+"๑๒"
+],
+"olang": "th"
+},
+{
+"lv": 2,
+"src": "homework p051",
+"kind": "choice",
+"prompt": {
+"en": "Work it out with Thai numbers.",
+"th": "หาคำตอบเป็นเลขไทย",
+"zh": "用泰文数字算一算。"
+},
+"visual": "๑๖ − ๗ = ?",
+"vlang": "th",
+"answer": "๙",
+"wrong": [
+"๑๐",
+"๗",
+"๑๑"
+],
+"olang": "th"
+},
+{
+"lv": 2,
+"src": "homework p051",
+"kind": "choice",
+"prompt": {
+"en": "Work it out with Thai numbers.",
+"th": "หาคำตอบเป็นเลขไทย",
+"zh": "用泰文数字算一算。"
+},
+"visual": "๖ + ๗ = ?",
+"vlang": "th",
+"answer": "๑๓",
+"wrong": [
+"๑๔",
+"๑๖",
+"๑๑"
+],
+"olang": "th"
+},
+{
+"lv": 2,
+"src": "homework p065",
+"kind": "choice",
+"prompt": {
+"en": "Pick the answer written in Thai words.",
+"th": "เลือกคำตอบที่เป็นคำอ่าน",
+"zh": "选出用泰语写的答案。"
+},
+"visual": "8 + 5 = ?",
+"vlang": "",
+"answer": "สิบสาม",
+"wrong": [
+"สิบสี่",
+"สาม",
+"สิบสอง"
+],
+"olang": "th"
+}
+]
+}

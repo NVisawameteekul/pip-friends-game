@@ -25,7 +25,7 @@ const W = 360, H = 480, ROAD = 214, KART_Y = H * 0.76;
 const dots = n => '●'.repeat(n) + '○'.repeat(5 - n);
 const faces = {};
 function face(id) {
-  if (!faces[id]) { const im = new Image(); im.src = `assets/cards/${id}.webp`; faces[id] = im; }
+  if (!faces[id]) { const im = new Image(); im.src = `assets/kart/${id}.webp`; faces[id] = im; }
   return faces[id];
 }
 
@@ -37,7 +37,7 @@ function menu(ctx) {
   const draw = () => {
     main.innerHTML = `<div class="back-row"><div class="grow"><div class="kicker">${icon('flag')}${t('navKart')}</div><h1>${t('kartCard')}</h1></div></div>
       <div class="section-head"><h2>${t('kartPick')}</h2></div>
-      <section class="drivers">${DRIVERS.map(d => `<button class="card driver" data-driver="${d.id}" aria-pressed="${d.id === driver}"><img src="assets/cards/${d.id}.webp" alt=""><b>${esc(L(d.name))}</b><small class="muted">${t('speed')} ${dots(d.speed)}<br>${t('handling')} ${dots(d.handling)}</small></button>`).join('')}</section>
+      <section class="drivers">${DRIVERS.map(d => `<button class="card driver" data-driver="${d.id}" aria-pressed="${d.id === driver}"><img src="assets/kart/${d.id}.webp" alt=""><b>${esc(L(d.name))}</b><small class="muted">${t('speed')} ${dots(d.speed)}<br>${t('handling')} ${dots(d.handling)}</small></button>`).join('')}</section>
       <div class="section-head"><h2>${t('kartTrack')}</h2></div>
       <section class="island-list" style="margin-top:0">${ISLANDS.map(x => `<button class="card island-card driver-track" data-track="${x.n}" aria-pressed="${x.n === track}" style="${x.n === track ? 'outline:3px solid var(--gold-deep)' : ''}"><img src="${x.img}" alt="" loading="lazy"><span><small class="muted">${t('island', x.n)}</small><br><b>${esc(L(x.name))}</b>${state.kart.best[x.n] ? `<br><small class="muted">${t('kartBest', state.kart.best[x.n])}</small>` : ''}</span></button>`).join('')}</section>
       <div class="row" style="margin-top:18px"><button class="btn big" id="kart-go">${icon('flag')}${t('kartGo')}</button></div>
@@ -123,7 +123,7 @@ function race(ctx, driver, trackNo) {
     g.fillStyle = '#fff8'; g.fillRect(-7, -15, 14, 4);
     g.beginPath(); g.arc(0, 2, 9.5, 0, 7); g.fillStyle = '#fff4d6'; g.fill();
     const im = face(id);
-    if (im.complete && im.naturalWidth) { g.save(); g.clip(); g.drawImage(im, im.naturalWidth * 0.3, im.naturalHeight * 0.03, im.naturalWidth * 0.4, im.naturalWidth * 0.4, -9.5, -7.5, 19, 19); g.restore(); }
+    if (im.complete && im.naturalWidth) { g.save(); g.clip(); g.drawImage(im, -9.5, -7.5, 19, 19); g.restore(); }
     g.lineWidth = 2; g.strokeStyle = '#fff'; g.stroke();
     g.restore();
   }
