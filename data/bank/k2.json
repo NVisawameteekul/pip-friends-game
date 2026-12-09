@@ -8138,7 +8138,7 @@
 "src": "homework p015",
 "kind": "choice",
 "prompt": {
-"en": "How many less is 4 than 13?",
+"en": "How many fewer is 4 than 13?",
 "th": "4 น้อยกว่า 13 อยู่เท่าไร",
 "zh": "4比13少几？"
 },
@@ -8174,7 +8174,7 @@
 "src": "homework p015",
 "kind": "choice",
 "prompt": {
-"en": "How many less is 10 than 19?",
+"en": "How many fewer is 10 than 19?",
 "th": "10 น้อยกว่า 19 อยู่เท่าไร",
 "zh": "10比19少几？"
 },
@@ -8228,7 +8228,7 @@
 "src": "homework p015",
 "kind": "choice",
 "prompt": {
-"en": "How many less is 1 than 10?",
+"en": "How many fewer is 1 than 10?",
 "th": "1 น้อยกว่า 10 อยู่เท่าไร",
 "zh": "1比10少几？"
 },
@@ -8246,7 +8246,7 @@
 "src": "homework p017",
 "kind": "choice",
 "prompt": {
-"en": "How many less is 17 than 24?",
+"en": "How many fewer is 17 than 24?",
 "th": "17 น้อยกว่า 24 อยู่เท่าไร",
 "zh": "17比24少几？"
 },
