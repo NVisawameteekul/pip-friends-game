@@ -26,7 +26,7 @@ const opt = (x, lang, row) => PIC_ONLY.test(x)
   : `<span class="w${[...x].length > 7 ? ' long' : ''}"${lang ? ` lang="${lang}"` : ''}>${esc(x)}</span>`;
 const rowStyle = list => list.some(x => PIC_ONLY.test(x) && picCount(x) > 2);
 function fromBankItem(q) {
-  const L = getLang(), prompt = q.prompt[L] || q.prompt.en, extra = q.say ? { say: q.say } : {};
+  const L = getLang(), prompt = q.prompt[L] || q.prompt.en, extra = q.say ? { say: q.say, sayAfter: q.kind === 'order' || !!q.sayAfter } : {};   // a sentence to build is read after it is built
   if (q.kind === 'write') return write(prompt, vis(q.visual, q.vlang), q.target, q.mode, q.script, extra);
   if (q.kind === 'order') { const row = rowStyle(q.tiles); return order(prompt, vis(q.visual, q.vlang), q.tiles.map(x => ({ html: opt(x, q.olang || q.vlang, row), v: x })), extra); }
   const row = rowStyle([q.answer, ...q.wrong]);
