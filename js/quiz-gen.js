@@ -17,6 +17,7 @@ export async function loadWords() {
   return W;
 }
 // A question written out in a bank file (from the worksheets and books).
+const visImg = q => (q.img ? `<img class="qimg${q.imgClass ? " " + q.imgClass : ""}" src="${esc(q.img)}" alt="">` : '') + vis(q.visual, q.vlang);
 const vis = (text, lang) => text ? `<span class="visual word${[...text].length > 8 ? ' long' : ''}"${lang ? ` lang="${lang}"` : ''}>${esc(text)}</span>` : '';
 const PIC_ONLY = /^[\p{Extended_Pictographic}\p{Emoji_Modifier}\u200d\ufe0f\u20e3\s]+$/u;
 const picCount = x => [...x.replace(/\s|\ufe0f|\u200d/g, '')].length;
@@ -27,10 +28,11 @@ const opt = (x, lang, row) => PIC_ONLY.test(x)
 const rowStyle = list => list.some(x => PIC_ONLY.test(x) && picCount(x) > 2);
 function fromBankItem(q) {
   const L = getLang(), prompt = q.prompt[L] || q.prompt.en, extra = q.say ? { say: q.say, sayAfter: q.kind === 'order' || !!q.sayAfter } : {};   // a sentence to build is read after it is built
-  if (q.kind === 'write') return write(prompt, vis(q.visual, q.vlang), q.target, q.mode, q.script, extra);
-  if (q.kind === 'order') { const row = rowStyle(q.tiles); return order(prompt, vis(q.visual, q.vlang), q.tiles.map(x => ({ html: opt(x, q.olang || q.vlang, row), v: x })), extra); }
+  if (q.kind === 'write') return write(prompt, visImg(q), q.target, q.mode, q.script, extra);
+  if (q.kind === 'order') { const row = rowStyle(q.tiles); return order(prompt, visImg(q), q.tiles.map(x => ({ html: opt(x, q.olang || q.vlang, row), v: x })), extra); }
   const row = rowStyle([q.answer, ...q.wrong]);
-  return choice(prompt, vis(q.visual, q.vlang), opt(q.answer, q.olang || q.vlang, row), q.wrong.map(x => opt(x, q.olang || q.vlang, row)), extra);
+  const all = [q.answer, ...q.wrong], wide = all.some(x => !PIC_ONLY.test(x) && ([...x].length > (/[\u3400-\u9fff]/.test(x) ? 5 : 12)));
+  return choice(prompt, visImg(q), opt(q.answer, q.olang || q.vlang, row), q.wrong.map(x => opt(x, q.olang || q.vlang, row)), wide ? { ...extra, cols: 1 } : extra);   // sentences get a whole row each
 }
 const bankGen = subject => lv => {
   const all = BANK[subject] || [], mine = all.filter(q => q.lv === lv);
