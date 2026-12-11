@@ -107,3 +107,5 @@ The story text has been trimmed: "said Pip" style lines are left out wherever th
 - Writing questions (`js/write.js`) give a finger-writing pad sized to the screen. Tracing compares the strokes with the letter; one-digit answers are recognised. After three tries the answer is shown and the game moves on.
 
 Storybook narration plays at 1.2x in English, 1.15x in Thai and 1.1x in Chinese (`RATE` in `js/audio.js`).
+
+`assets/photos/temple.webp` is a photo-realistic picture of a Thai temple made with Artlist's AI image tool for the "temple" questions (AI-made, not a photograph).

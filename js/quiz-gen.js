@@ -22,9 +22,9 @@ const vis = (text, lang) => text ? `<span class="visual word${[...text].length >
 const PIC_ONLY = /^[\p{Extended_Pictographic}\p{Emoji_Modifier}\u200d\ufe0f\u20e3\s]+$/u;
 const picCount = x => [...x.replace(/\s|\ufe0f|\u200d/g, '')].length;
 // options of one question share one style, so a row of 3 stars and a row of 2 look alike
-const opt = (x, lang, row) => PIC_ONLY.test(x)
+const opt = (x, lang, row, long) => PIC_ONLY.test(x)
   ? (row ? `<span class="emo-row">${esc(x)}</span>` : emo(x))
-  : `<span class="w${[...x].length > 7 ? ' long' : ''}"${lang ? ` lang="${lang}"` : ''}>${esc(x)}</span>`;
+  : `<span class="w${(long ?? [...x].length > 7) ? ' long' : ''}"${lang ? ` lang="${lang}"` : ''}>${esc(x)}</span>`;
 const rowStyle = list => list.some(x => PIC_ONLY.test(x) && picCount(x) > 2);
 function fromBankItem(q) {
   const L = getLang(), prompt = q.prompt[L] || q.prompt.en, extra = q.say ? { say: q.say, sayAfter: q.kind === 'order' || !!q.sayAfter } : {};   // a sentence to build is read after it is built
@@ -32,7 +32,8 @@ function fromBankItem(q) {
   if (q.kind === 'order') { const row = rowStyle(q.tiles); return order(prompt, visImg(q), q.tiles.map(x => ({ html: opt(x, q.olang || q.vlang, row), v: x })), extra); }
   const row = rowStyle([q.answer, ...q.wrong]);
   const all = [q.answer, ...q.wrong], wide = all.some(x => !PIC_ONLY.test(x) && ([...x].length > (/[\u3400-\u9fff]/.test(x) ? 5 : 12)));
-  return choice(prompt, visImg(q), opt(q.answer, q.olang || q.vlang, row), q.wrong.map(x => opt(x, q.olang || q.vlang, row)), wide ? { ...extra, cols: 1 } : extra);   // sentences get a whole row each
+  const long = !wide && all.some(x => [...x].length > 7);   // one size for every option
+  return choice(prompt, visImg(q), opt(q.answer, q.olang || q.vlang, row, long), q.wrong.map(x => opt(x, q.olang || q.vlang, row, long)), wide ? { ...extra, cols: 1 } : extra);   // sentences get a whole row each
 }
 const bankGen = subject => lv => {
   const all = BANK[subject] || [], mine = all.filter(q => q.lv === lv);
