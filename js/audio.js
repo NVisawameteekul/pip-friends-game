@@ -61,6 +61,19 @@ const SYNTH = {
   splash: t => noise(t, 0.5, { vol: 0.28, freq: 1800, to: 400, q: 0.5 }),
   bump: t => { tone(120, t, 0.18, { type: 'sine', vol: 0.4, to: 60 }); noise(t, 0.08, { vol: 0.2, freq: 900 }); },
   engine: t => tone(90, t, 0.12, { type: 'sawtooth', vol: 0.05 }),
+  // thick lava: slow low blorps rising in pitch, a warm rumble underneath and a little hiss
+  lava: t => {
+    noise(t, 1.6, { vol: 0.22, freq: 160, q: 0.7, type: 'lowpass' });
+    for (let i = 0; i < 6; i++) { const s = t + 0.1 + i * 0.22 + Math.random() * 0.1, f = 70 + Math.random() * 60; tone(f, s, 0.22, { vol: 0.32, to: f * 2.4 }); }
+    for (let i = 0; i < 4; i++) noise(t + 0.3 + Math.random() * 1.1, 0.12, { vol: 0.07, freq: 5200, q: 1.5 });
+  },
+  // volcano: deep ground rumble that swells, a big boom, then falling rocks and crackle
+  volcano: t => {
+    noise(t, 2.4, { vol: 0.35, freq: 90, q: 0.6, type: 'lowpass' });
+    tone(48, t, 1.4, { vol: 0.28, to: 36 });
+    tone(70, t + 0.9, 1.2, { vol: 0.5, to: 28 }); noise(t + 0.9, 0.9, { vol: 0.45, freq: 260, to: 70, q: 0.4, type: 'lowpass' });
+    for (let i = 0; i < 10; i++) noise(t + 1.2 + Math.random() * 1.2, 0.06, { vol: 0.16, freq: 700 + Math.random() * 1600, q: 1.2 });
+  },
 };
 const sfxCache = {};
 export function sfx(name) {

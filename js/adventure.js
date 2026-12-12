@@ -79,6 +79,7 @@ export async function islandPage({ main, go, stale }, n) {
       return `<button class="card episode" data-go="episode/${c}" ${ok ? '' : 'style="opacity:.55"'}><img src="assets/book/${state.reader.style}/${m.cover}.webp" alt="" loading="lazy"><span><small class="muted">${t('chapter', c)}</small><br><b>${esc(chapterTitle(m))}</b></span>${ok ? (done(c) ? stars(state.adv[c]) : `<span class="pill">${icon('play')}${t('startChapter')}</span>`) : icon('lock')}</button>`;
     }).join('')}</section>`;
   music(x.music);
+  if (x.n === 2) setTimeout(() => { if (!stale()) sfx('volcano'); }, 600);   // Lava Land greets you with a rumble
 }
 
 export async function episodePage({ main, go, setCleanup, stale }, n) {

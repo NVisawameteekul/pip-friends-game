@@ -24,8 +24,8 @@ async function loadTiming(lang) {
 const TTS = { narrator: [1, 0.92], pip: [1.35, 1], coral: [1.55, 0.98], otto: [1.45, 1.08], nori: [1.75, 1], moku: [0.8, 0.84], philosopher: [0.7, 0.86], suriya: [0.6, 0.95], chandra: [0.85, 0.9], dusk: [0.65, 0.84], flara: [1.25, 1.02], pajinko: [1.15, 1.1], grumble: [0.5, 0.9], glim: [0.9, 1], parrot: [1.3, 1.1], turtle: [0.6, 0.76], spider: [1.1, 0.86], bram: [0.75, 0.95], king: [0.7, 0.9], queen: [1.2, 0.9] };
 const HAN = /[\u3400-\u9fff]/;
 // story sound effects: the first cue word found in a paragraph plays its effect once
-const CUES = [[/\b(swords?|clang|clash|shields?|spears?)\b/i, 'clash'], [/\b(fire|flames?|lava|blaz\w*|erupt\w*)\b/i, 'fire'], [/\b(magic\w*|spell|sparkl\w*|shimmer\w*|glow\w*)\b/i, 'magic'], [/\b(splash\w*|plunged|dived?)\b/i, 'splash'], [/\b(whoosh\w*|zoom\w*|swoosh\w*|gust)\b/i, 'whoosh']];
-const cueFor = text => (CUES.find(([re]) => re.test(text)) || [])[1];
+const CUES = [[/\b(volcano\w*|erupt\w*)\b/i, 'volcano'], [/\b(lava|magma|molten)\b/i, 'lava'], [/\b(swords?|clang|clash|shields?|spears?)\b/i, 'clash'], [/\b(fire|flames?|blaz\w*)\b/i, 'fire'], [/\b(magic\w*|spell|sparkl\w*|shimmer\w*|glow\w*)\b/i, 'magic'], [/\b(splash\w*|plunged|dived?)\b/i, 'splash'], [/\b(whoosh\w*|zoom\w*|swoosh\w*|gust)\b/i, 'whoosh']];
+const cueFor = (text, ch) => (ch === 3 && /\b(BOOM|RUMBL\w*)\b/.test(text) ? 'volcano' : (CUES.find(([re]) => re.test(text)) || [])[1]);   // chapter 3 is Lava Land
 
 /** Lines of one page in a language: [{ s, text, py, para }] */
 export function linesFor(page, lang) {
@@ -103,7 +103,7 @@ export function mountPages(host, opts) {
   }
   function focus(a, b) {
     hl = [a, b]; mark();
-    const page = chapter.pages[idx], key = idx + ':' + a, cue = cueFor(page.en.slice(a, b + 1).map(l => l[1]).join(' '));
+    const page = chapter.pages[idx], key = idx + ':' + a, cue = cueFor(page.en.slice(a, b + 1).map(l => l[1]).join(' '), chapter.chapter);
     if (cue && cued !== key) { cued = key; setTimeout(() => { if (alive && playing) sfx(cue); }, 500); }
   }
   function halt() { clearInterval(timer); timer = 0; stopVoice(); }

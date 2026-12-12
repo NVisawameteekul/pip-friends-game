@@ -14,7 +14,7 @@ const DRIVERS = [
 ];
 const THEMES = [
   { ground: '#f0d98f', road: '#8a7f78', deco: ['🌴', '🐚', '🌴'], hazard: ['🥥', '🦀'] },
-  { ground: '#5a2b22', road: '#3f3a40', deco: ['🌋', '🔥', '🪨'], hazard: ['🪨', '🔥'] },
+  { ground: '#5a2b22', road: '#3f3a40', deco: ['🌋', '🔥', '♨️'], hazard: ['🌑', '🔥'] },
   { ground: '#4e8a4a', road: '#7b6f63', deco: ['🌲', '🍄', '🌳'], hazard: ['🪵', '🍄'] },
   { ground: '#2e7d55', road: '#7a715f', deco: ['🌿', '🌺', '🦜'], hazard: ['🪵', '🐢'] },
   { ground: '#9db8c3', road: '#6c7a84', deco: ['⛵', '🪷', '☁️'], hazard: ['🪨', '💧'] },
@@ -81,11 +81,13 @@ function race(ctx, driver, trackNo) {
   let dist = 0, x = W / 2, v = 0, input = 0, dragX = null, starsGot = 0, boost = 0, spin = 0, clock = -3.2, last = 0, raf = 0, over = false, count = 4, finished = 0, lastBump = 0;
   const keys = new Set();
 
+  let nextLava = 3;
   function step(dt) {
     clock += dt;
     const c = Math.ceil(-clock);
-    if (c !== count && c >= 0 && c <= 3) { count = c; sfx(c === 0 ? 'unlock' : 'tap'); }
+    if (c !== count && c >= 0 && c <= 3) { count = c; sfx(c === 0 ? 'unlock' : 'tap'); if (c === 0 && trackNo === 2) sfx('volcano'); }
     if (clock < 0) return;
+    if (trackNo === 2 && clock > nextLava) { sfx('lava'); nextLava = clock + 5 + Math.random() * 4; }   // Lava Land: the lava keeps bubbling
     // player
     let dir = input + (keys.has('ArrowLeft') || keys.has('a') ? -1 : 0) + (keys.has('ArrowRight') || keys.has('d') ? 1 : 0);
     if (dragX != null) dir = Math.max(-1, Math.min(1, (dragX - x) / 18));
@@ -102,7 +104,7 @@ function race(ctx, driver, trackNo) {
       it.taken = true;
       if (it.kind === 'star') { starsGot++; $('#k-stars').textContent = starsGot; sfx('place'); }
       else if (it.kind === 'boost') { boost = 1.6; sfx('whoosh'); }
-      else { spin = 0.7; v *= 0.4; sfx('clash'); }
+      else { spin = 0.7; v *= 0.4; sfx(trackNo === 2 && it.e === '🔥' ? 'fire' : 'clash'); }
     }
     // rivals: steady pace with a little rubber band so the race stays close
     for (const r of rivals) {
