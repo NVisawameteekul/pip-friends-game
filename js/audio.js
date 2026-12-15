@@ -162,7 +162,7 @@ export function stopVoice() {
   duck(false);
 }
 // Storybook narration plays a little faster than it was recorded (pitch is kept).
-const RATE = { en: 1.2, th: 1.15, zh: 1.1 };
+const RATE = { en: 1.2, th: 1, zh: 1.1 };   // the 14 Dec Thai cast already reads about 1.17x faster than the first Thai recording
 /** Play a chapter recording from `time` seconds. Resolves false when voice is off or the file cannot play. */
 export async function playTrack(src, time) {
   if (!on('voice')) return false;
